@@ -1,7 +1,7 @@
 {
- "_aide": "Pour activer un réseau : collez simplement le lien de la page entre les guillemets. Laissez vide tant que le compte n'existe pas.",
- "youtube_chaine_id": "",
- "youtube_video_une": "UjlQDNuTVz0",
+ "_aide": "Pour activer un réseau : collez simplement le lien de la page entre les guillemets. Laissez vide tant que le compte n'existe pas. Vidéo YouTube de l'accueil : la dernière vidéo publiée s'affiche automatiquement (pour imposer une vidéo précise, mettre son identifiant dans youtube_video_une).",
+ "youtube_chaine_id": "UCkONwLNu9T09gyN_RNSu8Qg",
+ "youtube_video_une": "",
  "reseaux": {
   "facebook": "https://www.facebook.com/sogipservices/",
   "instagram": "",
