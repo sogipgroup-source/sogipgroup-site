@@ -1,0 +1,22 @@
+[build]
+  publish = "."
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[redirects]]
+  from = "/soleil-guinee.html"
+  to = "/sogip-energie.html"
+  status = 301
+[[redirects]]
+  from = "/cef-conseil.html"
+  to = "/sogip-academy.html"
+  status = 301
+[[redirects]]
+  from = "/telechargements.html"
+  to = "/documentation.html"
+  status = 301
+[[headers]]
+  for = "/docs/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

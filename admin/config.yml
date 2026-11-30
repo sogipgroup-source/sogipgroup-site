@@ -1,0 +1,35 @@
+backend:
+  name: git-gateway
+  branch: main
+locale: fr
+media_folder: assets/img/uploads
+public_folder: assets/img/uploads
+collections:
+  - name: boutiques
+    label: Boutiques et contenus
+    files:
+      - name: btp
+        label: SOGIP BTP · Matériaux
+        file: data/btp.json
+        fields:
+          - {label: Produits, name: produits, widget: list, fields: [{label: Nom, name: nom}, {label: Catégorie, name: categorie}, {label: Description, name: description, widget: text}, {label: Prix, name: prix}, {label: Photo, name: image, widget: image, required: false}]}
+      - name: energie
+        label: Soleil Guinée · Produits solaires
+        file: data/energie.json
+        fields:
+          - {label: Produits, name: produits, widget: list, fields: [{label: Nom, name: nom}, {label: Catégorie, name: categorie}, {label: Description, name: description, widget: text}, {label: Prix, name: prix}, {label: Photo, name: image, widget: image, required: false}]}
+      - name: biens
+        label: LeProprio · Annonces immobilières
+        file: data/biens.json
+        fields:
+          - {label: Biens, name: biens, widget: list, fields: [{label: Titre, name: titre}, {label: Type, name: type, widget: select, options: [Villa, Appartement, Terrain, Local commercial]}, {label: Statut, name: statut, widget: select, options: [À vendre, À louer]}, {label: Quartier, name: quartier}, {label: Chambres, name: chambres, widget: number, value_type: int, default: 0}, {label: Description, name: description, widget: text}, {label: Prix, name: prix}, {label: Photo, name: image, widget: image, required: false}]}
+      - name: formations
+        label: CEF Conseil · Formations
+        file: data/formations.json
+        fields:
+          - {label: Formations, name: formations, widget: list, fields: [{label: Titre, name: titre}, {label: Catégorie, name: categorie}, {label: Mode, name: mode, widget: select, options: [En ligne, Présentiel, Hybride]}, {label: Durée, name: duree}, {label: Prix (€), name: prix, widget: number, value_type: int}, {label: Description, name: desc, widget: text}]}
+      - name: emplois
+        label: Recrutement · Offres d'emploi
+        file: data/emplois.json
+        fields:
+          - {label: Offres, name: offres, widget: list, fields: [{label: Titre du poste, name: titre}, {label: Filiale, name: filiale}, {label: Contrat, name: contrat}, {label: Lieu, name: lieu, default: Conakry}, {label: Description, name: description, widget: text}]}

@@ -1,0 +1,22 @@
+SOGIP Group — comment ajouter du contenu
+========================================
+
+1. RÉSEAUX SOCIAUX (data/config.json)
+   Collez le lien de chaque compte quand il est créé. L'icône devient active partout sur le site.
+   YouTube : "youtube_chaine_id" = identifiant de la chaîne (commence par UC...).
+   Les dernières vidéos publiées s'affichent alors automatiquement sur l'accueil.
+   "youtube_video_une" (facultatif) = identifiant d'une vidéo précise à mettre en avant.
+
+2. PRODUITS (data/btp.json, data/energie.json)
+   { "nom": "Ciment CPJ 42.5", "categorie": "Ciment", "description": "Sac de 50 kg",
+     "prix": "85 000 GNF", "image": "ciment.webp", "une": true }
+
+3. BIENS LEPROPRIO (data/biens.json)
+   { "titre": "Villa 4 chambres", "statut": "À vendre", "type": "Villa", "quartier": "Kipé",
+     "chambres": 4, "prix": "...", "description": "...", "image": "...", "une": true }
+
+4. FORMATIONS (data/formations.json) : ajouter "une": true pour la mettre à la une.
+
+"une": true  => l'élément apparaît dans le carrousel « À la une » de l'accueil.
+Sans aucun élément "une", le carrousel affiche automatiquement les derniers ajouts.
+Tant que tout est vide, la section reste cachée.
