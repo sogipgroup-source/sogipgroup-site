@@ -111,3 +111,26 @@ var auto=setInterval(function(){if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-
 // contact : sujet présélectionné
 var sj=new URLSearchParams(location.search).get('sujet'),sel=q('select[name=sujet]');if(sj&&sel){var m={devis:'Demande de devis',projet:'Soumettre un projet',partenariat:'Partenariat'}[sj];if(m)sel.value=m}
 })();
+// ===== V13 : hub réseaux sociaux (onglets + aperçu + ouverture de l'application)
+(function(){var hub=document.querySelector('[data-hub]');if(!hub)return;
+var ICO={};document.querySelectorAll('footer [data-net]').forEach(function(a){ICO[a.dataset.net]=a.innerHTML});
+var NAMES={facebook:'Facebook',youtube:'YouTube',instagram:'Instagram',linkedin:'LinkedIn',tiktok:'TikTok'};
+var ORDER=['facebook','youtube','instagram','linkedin','tiktok'];
+fetch('data/config.json').then(function(r){return r.json()}).then(function(c){var R=c.reseaux||{};var id=(c.youtube_chaine_id||'').trim();
+if(!R.facebook)R.facebook='https://www.facebook.com/sogipservices/';if(!R.youtube&&id)R.youtube='https://www.youtube.com/channel/'+id;
+var nets=ORDER.filter(function(n){return R[n]});var box=hub.querySelector('.hview'),open=hub.querySelector('.hopen'),bar=document.querySelector('[data-hubnets]');
+function show(n){[].forEach.call(bar.children,function(b){b.classList.toggle('on',b.dataset.n===n)});var u=R[n];open.href=u;open.innerHTML='Ouvrir dans '+NAMES[n]+' <span>↗</span>';open.className='hopen n-'+n;
+var w=Math.min(500,box.clientWidth||500);
+if(n==='facebook'){box.innerHTML='<iframe title="Facebook SOGIP Group" src="https://www.facebook.com/plugins/page.php?href='+encodeURIComponent(u)+'&tabs=timeline&width='+w+'&height=380&small_header=true&adapt_container_width=true&hide_cover=false" width="'+w+'" height="380" style="border:none;overflow:hidden;max-width:100%" scrolling="no" frameborder="0" allowfullscreen="true" loading="lazy" allow="encrypted-media"></iframe>'}
+else if(n==='youtube'&&id){box.innerHTML='<div class="hyt"><iframe src="https://www.youtube.com/embed/videoseries?list=UU'+id.replace(/^UC/,'')+'" title="SOGIP Group sur YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>'}
+else{box.innerHTML='<a class="hcardnet n-'+n+'" href="'+u+'" target="_blank" rel="noopener"><i>'+(ICO[n]||'')+'</i><b>SOGIP Group</b><span>sur '+NAMES[n]+'</span><em>Voir la page ↗</em></a>'}}
+bar.innerHTML=nets.map(function(n){return '<button type="button" class="hn n-'+n+'" data-n="'+n+'" aria-label="'+NAMES[n]+'">'+(ICO[n]||'')+'<span>'+NAMES[n]+'</span></button>'}).join('');
+[].forEach.call(bar.children,function(b){b.onclick=function(){show(b.dataset.n)}});show(nets[0]);
+}).catch(function(){});})();
+// ===== V13 : pied de page (ordre des réseaux, lien YouTube, crédit MIB) — appliqué à toutes les pages
+(function(){var O=['facebook','youtube','instagram','linkedin','tiktok'];
+document.querySelectorAll('.socials').forEach(function(s){var a=[].slice.call(s.querySelectorAll('[data-net]'));a.sort(function(x,y){return O.indexOf(x.dataset.net)-O.indexOf(y.dataset.net)}).forEach(function(n){s.appendChild(n)})});
+var yt=document.querySelector('footer .socials [data-net=youtube]');if(yt){yt.href='https://www.youtube.com/@SogipGroup';yt.classList.remove('off');yt.setAttribute('target','_blank');yt.title='YouTube'}
+var ul=[].slice.call(document.querySelectorAll('footer ul')).filter(function(u){return /WhatsApp/.test(u.textContent)})[0];
+if(ul&&!/YouTube/.test(ul.textContent)){var li=document.createElement('li');li.innerHTML='<a href="https://www.youtube.com/@SogipGroup" target="_blank" rel="noopener">YouTube</a>';ul.appendChild(li)}
+var w=document.querySelector('footer .wrap');if(w&&!w.querySelector('.credit')){var c=document.createElement('div');c.className='credit';c.innerHTML='<a href="https://mibcreativeagency.com" target="_blank" rel="noopener">Site réalisé par <b>MIB Creative Agency</b> ↗</a>';w.appendChild(c)}})();
