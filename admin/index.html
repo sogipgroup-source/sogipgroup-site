@@ -2,7 +2,6 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Administration · SOGIP Group</title><meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="/assets/sg.png"><link rel="stylesheet" href="/assets/gf/fonts.css">
-<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <style>
 :root{--navy:#0B2545;--navy2:#123F73;--ink:#0E1B2C;--gold:#C9A24B;--gold2:#E2BC62;--bg:#F3F6FA;--card:#fff;--line:#E3EAF3;--mut:#6B7A90;--ok:#12A150;--warn:#E8930C;--bad:#D93B3B;--blue:#1E6FB8;--r:16px}
 *{box-sizing:border-box;margin:0;padding:0}html,body{height:100%}
@@ -126,7 +125,14 @@ main{flex:1;margin-left:262px;min-width:0}
 .note{background:#FFF8E6;border:1px solid #F1DDA6;color:#6B5212;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.5;margin-bottom:16px}
 @media(max-width:900px){aside{transform:translateX(-100%)}aside.open{transform:none;box-shadow:0 0 0 100vmax rgba(6,22,44,.45)}main{margin-left:0}#burger{display:block}.bar{padding:12px 16px}.page{padding:18px 16px 90px}.two{grid-template-columns:1fr}.bar .btn span{display:none}}
 </style></head><body>
-<div id="login" class="hide"><div class="lbox"><img src="/assets/group.png" alt="SOGIP Group"><h1>Espace administration</h1><p>Gérez les annonces, produits, formations et textes du site SOGIP Group.</p><button class="btn bp wide" id="lgn">Se connecter</button><p style="margin:18px 0 0;font-size:12.5px">Accès réservé à l'équipe SOGIP Group.</p></div></div>
+<div id="login" class="hide"><div class="lbox"><img src="/assets/group.png" alt="SOGIP Group"><h1 id="lt">Espace administration</h1><p id="lp">Connectez-vous pour gérer le site SOGIP Group.</p>
+<form id="lf" autocomplete="on" style="text-align:left"><div class="f" id="lfe"><label for="le">E-mail</label><input id="le" type="text" inputmode="email" autocomplete="username" autocapitalize="off" placeholder="votre@email.com"></div>
+<div class="f"><label for="lpw" id="lpwl">Mot de passe</label><input id="lpw" type="password" autocomplete="current-password" placeholder="••••••••"></div>
+<div class="f hide" id="lf2"><label for="lpw2">Confirmez le mot de passe</label><input id="lpw2" type="password" autocomplete="new-password" placeholder="••••••••"></div>
+<div id="lerr" style="color:var(--bad);font-size:13.5px;margin:-4px 0 12px;display:none"></div>
+<button class="btn bp wide" id="lgn" type="submit">Se connecter</button></form>
+<p style="margin:16px 0 0;font-size:13px"><a id="lforgot" style="color:var(--blue);cursor:pointer">Mot de passe oublié ?</a></p>
+<p style="margin:12px 0 0;font-size:12.5px">Accès réservé à l'équipe SOGIP Group.</p></div></div>
 <div id="app" class="hide">
 <aside id="side"><div class="brand"><img src="/assets/group.png" alt="SOGIP Group"><small>Administration</small></div><nav id="nav"></nav>
 <div class="who"><b id="who"></b><a id="out">Se déconnecter</a> · <a href="/" target="_blank">Voir le site ↗</a></div></aside>
@@ -199,8 +205,15 @@ C.energie.f=C.btp.f.map(function(x){return x.row?{row:x.row.map(function(y){retu
 var ORDER=['biens','btp','energie','formations','emplois','actualites','realisations'];
 var DATA={},SHA={};
 // ---------- backend ----------
-function user(){return window.netlifyIdentity&&netlifyIdentity.currentUser()}
-function token(){if(LOCAL)return Promise.resolve('local');var u=user();return u?u.jwt():Promise.reject(new Error('Session expirée, reconnectez-vous.'))}
+var ID='/.netlify/identity',SK='sogip_admin_session';
+function sess(){try{return JSON.parse(localStorage.getItem(SK)||'null')}catch(e){return null}}
+function setSess(t,email){var o={access:t.access_token,refresh:t.refresh_token,exp:Date.now()+((t.expires_in||3600)-120)*1000,email:email||(sess()||{}).email||''};try{localStorage.setItem(SK,JSON.stringify(o))}catch(e){}return o}
+function clearSess(){try{localStorage.removeItem(SK)}catch(e){}}
+function user(){var s=sess();return s?{email:s.email,user_metadata:{}}:null}
+function idErr(j,def){var m=(j&&(j.error_description||j.msg||j.error))||def||'Erreur';if(/invalid_grant|No user found|Invalid Password|invalid/i.test(m))return 'E-mail ou mot de passe incorrect.';if(/not confirmed/i.test(m))return "Ce compte n'est pas encore activé : ouvrez le lien de l'e-mail d'invitation pour choisir votre mot de passe.";if(/expired|not found|Invalid token/i.test(m))return 'Ce lien a expiré ou a déjà été utilisé. Demandez une nouvelle invitation.';if(/short|at least/i.test(m))return 'Le mot de passe est trop court (6 caractères minimum).';return m}
+function tokenReq(body){return fetch(ID+'/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(idErr(j,'Connexion impossible'));return j})})}
+function token(){if(LOCAL)return Promise.resolve('local');var s=sess();if(!s)return Promise.reject(new Error('Session expirée, reconnectez-vous.'));if(Date.now()<s.exp)return Promise.resolve(s.access);
+ return tokenReq('grant_type=refresh_token&refresh_token='+encodeURIComponent(s.refresh)).then(function(t){return setSess(t).access}).catch(function(){clearSess();location.reload();throw new Error('Session expirée, reconnectez-vous.')})}
 function b64enc(str){return btoa(unescape(encodeURIComponent(str)))}
 function b64dec(b){return decodeURIComponent(escape(atob(b.replace(/\n/g,''))))}
 function api(path,opt){return token().then(function(t){opt=opt||{};opt.headers=Object.assign({'Authorization':'Bearer '+t,'Content-Type':'application/json'},opt.headers||{});return fetch(GW+path,opt)})}
@@ -321,13 +334,28 @@ function start(){$('#login').classList.add('hide');$('#app').classList.remove('h
 window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(h&&h!==cur&&(C[h]||['dash','textes','reseaux','aide'].indexOf(h)>=0))go(h)});
 $('#burger').onclick=function(){$('#side').classList.toggle('open')};
 document.addEventListener('click',function(e){var s=$('#side');if(s.classList.contains('open')&&!s.contains(e.target)&&e.target.id!=='burger')s.classList.remove('open')});
-$('#out').onclick=function(){if(LOCAL)return;netlifyIdentity.logout()};
-$('#lgn').onclick=function(){netlifyIdentity.open('login')};
+$('#out').onclick=function(){if(LOCAL)return;clearSess();location.replace('/admin/')};
+// ----- connexion / invitation / mot de passe oublié (sans widget) -----
+var mode='login',vtoken=null;
+function lerr(m){var e=$('#lerr');e.textContent=m||'';e.style.display=m?'block':'none'}
+function setMode(m){mode=m;lerr('');$('#lfe').classList.toggle('hide',m==='invite'||m==='reset');$('#lf2').classList.toggle('hide',!(m==='invite'||m==='reset'));$('#lpw').parentNode.classList.toggle('hide',m==='forgot');
+ $('#lt').textContent={login:'Espace administration',invite:'Bienvenue !',reset:'Nouveau mot de passe',forgot:'Mot de passe oublié'}[m];
+ $('#lp').textContent={login:'Connectez-vous pour gérer le site SOGIP Group.',invite:'Choisissez votre mot de passe pour activer votre accès administrateur.',reset:'Choisissez un nouveau mot de passe.',forgot:'Indiquez votre e-mail : vous recevrez un lien pour choisir un nouveau mot de passe.'}[m];
+ $('#lgn').textContent={login:'Se connecter',invite:'Activer mon accès',reset:'Enregistrer le mot de passe',forgot:'Envoyer le lien'}[m];$('#lforgot').textContent=m==='login'?'Mot de passe oublié ?':'← Retour à la connexion';$('#lpwl').textContent=(m==='invite'||m==='reset')?'Choisissez un mot de passe (6 caractères min.)':'Mot de passe';$('#lpw').autocomplete=(m==='invite'||m==='reset')?'new-password':'current-password'}
+$('#lforgot').onclick=function(){setMode(mode==='login'?'forgot':'login')};
+$('#lf').onsubmit=function(ev){ev.preventDefault();lerr('');var b=$('#lgn'),em=$('#le').value.trim().toLowerCase(),pw=$('#lpw').value;var lab=b.textContent;function done(){b.disabled=false;b.textContent=lab}b.disabled=true;b.textContent='Patientez…';
+ if(mode==='login'){if(!em||!pw){done();return lerr('Entrez votre e-mail et votre mot de passe.')}
+  tokenReq('grant_type=password&username='+encodeURIComponent(em)+'&password='+encodeURIComponent(pw)).then(function(t){setSess(t,em);done();start()}).catch(function(e){done();lerr(e.message)})}
+ else if(mode==='forgot'){if(!em){done();return lerr('Entrez votre e-mail.')}fetch(ID+'/recover',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em})}).then(function(){done();setMode('login');toast('Si cet e-mail a un accès, un lien vient de lui être envoyé (pensez à regarder les spams).','ok')}).catch(function(){done();lerr('Envoi impossible, vérifiez internet.')})}
+ else{if(pw.length<6){done();return lerr('Le mot de passe doit faire au moins 6 caractères.')}if(pw!==$('#lpw2').value){done();return lerr('Les deux mots de passe ne sont pas identiques.')}
+  var p=mode==='invite'?fetch(ID+'/verify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'signup',token:vtoken,password:pw})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(idErr(j,'Activation impossible'));return j})})
+   :Promise.resolve(vtoken).then(function(t){return fetch(ID+'/user',{method:'PUT',headers:{'Content-Type':'application/json','Authorization':'Bearer '+t.access_token},body:JSON.stringify({password:pw})}).then(function(r){if(!r.ok)return r.json().then(function(j){throw new Error(idErr(j,'Modification impossible'))});return t})});
+  p.then(function(t){var tk=t.access_token?t:null;if(!tk)throw new Error('Activation impossible');return fetch(ID+'/user',{headers:{'Authorization':'Bearer '+tk.access_token}}).then(function(r){return r.json()}).then(function(u){setSess(tk,u.email);history.replaceState(null,'','/admin/');done();toast('✓ Accès activé. Bienvenue !','ok');start()})}).catch(function(e){done();lerr(e.message)})}};
 if(LOCAL){start();return}
-if(!window.netlifyIdentity){$('#login').classList.remove('hide');$('#lgn').onclick=function(){location.reload()};toast('Connexion indisponible. Vérifiez internet puis réessayez.','err');return}
-netlifyIdentity.on('init',function(u){if(u)start();else $('#login').classList.remove('hide')});
-netlifyIdentity.on('login',function(){netlifyIdentity.close();start()});
-netlifyIdentity.on('logout',function(){location.reload()});
-netlifyIdentity.init({locale:'fr'});
+var hm=location.hash.match(/(invite|recovery|confirmation)_token=([^&]+)/);
+if(hm&&hm[1]==='invite'){vtoken=decodeURIComponent(hm[2]);$('#login').classList.remove('hide');setMode('invite')}
+else if(hm&&hm[1]==='recovery'){$('#login').classList.remove('hide');busy('Vérification du lien…');fetch(ID+'/verify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'recovery',token:decodeURIComponent(hm[2])})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(idErr(j));return j})}).then(function(t){busy(false);vtoken=t;setMode('reset')}).catch(function(e){busy(false);setMode('login');lerr(e.message)})}
+else if(hm&&hm[1]==='confirmation'){busy('Activation…');fetch(ID+'/verify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'signup',token:decodeURIComponent(hm[2])})}).then(function(r){return r.json()}).then(function(){busy(false);history.replaceState(null,'','/admin/');$('#login').classList.remove('hide');setMode('login');toast('Compte activé. Connectez-vous.','ok')}).catch(function(){busy(false);$('#login').classList.remove('hide');setMode('login')})}
+else if(sess()){start()}else{$('#login').classList.remove('hide');setMode('login')}
 })();
 </script></body></html>
