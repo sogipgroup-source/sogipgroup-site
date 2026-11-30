@@ -432,3 +432,48 @@ body:not(.f-btp):not(.f-sg) .cartbtn{display:none}
 .follow .so{background:#0B2545;border-color:#0B2545;color:#fff}.follow a.so[data-net=facebook]{background:#1877F2;border-color:#1877F2}
 .c4.wa4 svg{color:#fff;stroke:#fff}
 .svs{padding-right:66px}
+/* ===== V13 */
+/* Héros : image visible, voile bleu nuit à gauche, texte blanc */
+.hero.img:before,.phero.img:before,.f-sg .phero.img:before,.f-lp .phero.img:before,.f-cef .phero.img:before,.f-btp .phero.img:before,.lp .phero.img:before{background:linear-gradient(100deg,rgba(6,22,44,.94) 0%,rgba(8,28,56,.82) 38%,rgba(11,36,70,.38) 68%,rgba(11,36,70,.12) 100%)!important}
+.hero.img,.phero.img{background-color:#06162C!important}
+.hero.img h1,.phero.img h1{color:#fff!important}
+.hero.img p,.phero.img p{color:#D5DEEA!important}
+.hero.img .h1s span,.hero.img h1 span{color:var(--gold2,#E2BC62)!important}
+.hero.img .eyebrow,.phero.img .eyebrow,.phero.img .eyebrow[style]{background:rgba(255,255,255,.08)!important;border-color:rgba(226,188,98,.45)!important;color:#E9CF8F!important}
+.hero.img .btn-o,.phero.img .btn-o{border-color:rgba(255,255,255,.75)!important;color:#fff!important;background:rgba(255,255,255,.06)}
+.hero.img .btn-o:hover,.phero.img .btn-o:hover{background:#fff!important;color:var(--navy)!important}
+.phero.img .crumb,.phero.img .crumb a{color:#C9D3E3!important}
+.hero.img:after,.phero.img:after{opacity:.5}
+.hero.img .hcard{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.22)!important;color:#fff;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.hero.img .hcard .l,.hero.img .hcard .k span{color:#C9D3E3!important}
+.hero.img .hcard .k>div{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.16)!important}
+.hero.img .hcard .k b{color:#E9CF8F!important}
+@media(max-width:900px){.hero.img:before,.phero.img:before,.f-sg .phero.img:before,.f-lp .phero.img:before,.f-cef .phero.img:before,.f-btp .phero.img:before,.lp .phero.img:before{background:linear-gradient(180deg,rgba(6,22,44,.9) 0%,rgba(8,28,56,.8) 60%,rgba(11,36,70,.6) 100%)!important}}
+/* WhatsApp au-dessus du badge Netlify */
+.wa{bottom:78px!important}
+.totop{bottom:154px!important}
+@media(max-width:900px){.wa{bottom:72px!important;width:56px;height:56px}.totop{bottom:140px!important}}
+/* Hub réseaux */
+.hubnets{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px 9px 12px;border-radius:40px;border:1px solid #D6E6F5;background:#fff;color:#0B2545;font:600 14px/1 inherit;cursor:pointer;transition:.2s}
+.hn svg{width:18px;height:18px}
+.hn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(11,37,69,.5)}
+.hn.on{color:#fff;border-color:transparent}
+.hn.on.n-facebook{background:#1877F2}.hn.on.n-youtube{background:#FF0033}.hn.on.n-instagram{background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)}.hn.on.n-linkedin{background:#0A66C2}.hn.on.n-tiktok{background:#111}
+.hub{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:500px;margin:0 auto;width:100%}
+.hview{width:100%;height:380px;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -30px rgba(11,37,69,.45);display:flex;align-items:center;justify-content:center}
+.hview iframe{display:block;border:0}
+.hyt{width:100%;height:100%;background:#000;display:flex;align-items:center}.hyt iframe{width:100%;aspect-ratio:16/9;height:auto}
+.hcardnet{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;text-decoration:none}
+.hcardnet i svg{width:64px;height:64px}.hcardnet b{font-size:24px;margin-top:8px}.hcardnet span{opacity:.85}
+.hcardnet em{font-style:normal;margin-top:14px;padding:10px 20px;border-radius:30px;background:rgba(255,255,255,.18);font-weight:600}
+.hcardnet.n-instagram{background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)}.hcardnet.n-linkedin{background:#0A66C2}.hcardnet.n-tiktok{background:#111}
+.hopen{display:inline-flex;gap:8px;align-items:center;padding:12px 22px;border-radius:40px;font-weight:700;color:#fff;background:#0B2545;text-decoration:none;transition:.2s}
+.hopen:hover{transform:translateY(-2px)}
+.hopen.n-facebook{background:#1877F2}.hopen.n-youtube{background:#FF0033}.hopen.n-instagram{background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)}.hopen.n-linkedin{background:#0A66C2}.hopen.n-tiktok{background:#111}
+@media(max-width:600px){.hview{height:340px}}
+/* Crédit MIB */
+footer .credit{text-align:center;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}
+footer .credit a{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;padding:7px 16px;border-radius:30px;border:1px solid rgba(226,188,98,.35);color:#C9D3E3;text-decoration:none;transition:.2s}
+footer .credit a b{color:#E2BC62;font-weight:600}
+footer .credit a:hover{background:rgba(226,188,98,.12);color:#fff}
