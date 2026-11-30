@@ -477,3 +477,5 @@ footer .credit{text-align:center;margin-top:18px;padding-top:16px;border-top:1px
 footer .credit a{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;padding:7px 16px;border-radius:30px;border:1px solid rgba(226,188,98,.35);color:#C9D3E3;text-decoration:none;transition:.2s}
 footer .credit a b{color:#E2BC62;font-weight:600}
 footer .credit a:hover{background:rgba(226,188,98,.12);color:#fff}
+.wa{bottom:92px!important}.totop{bottom:166px!important}
+@media(max-width:900px){.wa{bottom:88px!important}.totop{bottom:154px!important}}
