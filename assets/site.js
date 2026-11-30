@@ -1,3 +1,10 @@
+// ===== V14 : filtre des contenus (masqués, programmés, expirés) — avant tout le reste
+(function(){var of=window.fetch;if(!of)return;var T=new Date().toISOString().slice(0,10);window.__SD={};
+function ok(x){return !(x&&typeof x==='object'&&(x.masque||(x.debut&&x.debut>T)||(x.fin&&x.fin<T)))}
+window.fetch=function(u){var p=of.apply(this,arguments);var m=typeof u==='string'&&u.match(/data\/(biens|btp|energie|formations|emplois|actualites|realisations)\.json/);
+if(!m)return p;return p.then(function(r){return r.clone().json().then(function(d){Object.keys(d).forEach(function(k){if(Array.isArray(d[k]))d[k]=d[k].filter(ok)});window.__SD[m[1]]=d;return new Response(JSON.stringify(d),{status:200,headers:{'Content-Type':'application/json'}})}).catch(function(){return r})})}})();
+// liens d'invitation / mot de passe oublié -> espace admin
+if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash)&&location.pathname.indexOf('/admin')!==0)location.replace('/admin/'+location.hash);
 (function(){
 var WA='224620521249';
 var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
@@ -40,7 +47,7 @@ $$('.lpsearch select').forEach(function(s){s.onchange=rb});$('#go').onclick=func
 $$('.type').forEach(function(t){t.onclick=function(){$('#f-type').value=t.dataset.t;$$('.type').forEach(function(x){x.classList.toggle('on',x===t)});rb();bx.scrollIntoView({behavior:'smooth'})}})}
 // formations
 var fx=$('[data-formations]');if(fx){var F=[],cat='Toutes',g2=$('.grid',fx),cp=$('.chips',fx);function rf(){var L=F.filter(function(f){return cat==='Toutes'||f.categorie===cat});
-g2.innerHTML=!L.length?'<div class="empty" style="grid-column:1/-1">Nouveau catalogue bientôt en ligne. Faites une demande pour être informé des prochaines sessions.</div>':L.map(function(f){var msg=encodeURIComponent('Bonjour SOGIP Academy, je souhaite m\'inscrire à la formation : '+f.titre);return '<div class="fm"><div class="top2"><span class="mode">'+esc(f.mode)+'</span><small>⏱ '+esc(f.duree)+'</small></div><h3>'+esc(f.titre)+'</h3><p>'+esc(f.desc)+'</p><div class="row"><div><span class="pr">'+f.prix+' €</span></div><a class="btn btn-n btn-sm" target="_blank" href="https://wa.me/'+WA+'?text='+msg+'">S\'inscrire</a></div></div>'}).join('')}
+g2.innerHTML=!L.length?'<div class="empty" style="grid-column:1/-1">Nouveau catalogue bientôt en ligne. Faites une demande pour être informé des prochaines sessions.</div>':L.map(function(f){var msg=encodeURIComponent('Bonjour SOGIP Academy, je souhaite m\'inscrire à la formation : '+f.titre);return '<div class="fm"><div class="top2"><span class="mode">'+esc(f.mode)+'</span><small>⏱ '+esc(f.duree)+'</small></div><h3>'+esc(f.titre)+'</h3>'+(f.session?'<p style="color:#1E6FB8;font-weight:600;margin-top:6px">📅 '+esc(f.session)+'</p>':'')+'<p>'+esc(f.desc)+'</p><div class="row"><div><span class="pr">'+esc(f.prix||'')+'</span></div><a class="btn btn-n btn-sm" target="_blank" href="https://wa.me/'+WA+'?text='+msg+'">S\'inscrire</a></div></div>'}).join('')}
 fetch('data/formations.json').then(function(r){return r.json()}).then(function(d){F=d.formations||[];var cs=['Toutes'].concat(F.map(function(f){return f.categorie}).filter(function(v,i,a){return a.indexOf(v)===i}));
 cp.innerHTML=cs.map(function(c){return '<span class="chip'+(c===cat?' on':'')+'">'+esc(c)+'</span>'}).join('');$$('.chip',cp).forEach(function(ch){ch.onclick=function(){cat=ch.textContent;$$('.chip',cp).forEach(function(x){x.classList.toggle('on',x===ch)});rf()}});rf()})}
 // offres d'emploi
@@ -134,3 +141,29 @@ var yt=document.querySelector('footer .socials [data-net=youtube]');if(yt){yt.hr
 var ul=[].slice.call(document.querySelectorAll('footer ul')).filter(function(u){return /WhatsApp/.test(u.textContent)})[0];
 if(ul&&!/YouTube/.test(ul.textContent)){var li=document.createElement('li');li.innerHTML='<a href="https://www.youtube.com/@SogipGroup" target="_blank" rel="noopener">YouTube</a>';ul.appendChild(li)}
 var w=document.querySelector('footer .wrap');if(w&&!w.querySelector('.credit')){var c=document.createElement('div');c.className='credit';c.innerHTML='<a href="https://mibcreativeagency.com" target="_blank" rel="noopener">Site réalisé par <b>MIB Creative Agency</b> ↗</a>';w.appendChild(c)}})();
+
+// ===== V14 : actualités, réalisations, galerie photos LeProprio, textes et coordonnées modifiables
+(function(){function q(s,c){return (c||document).querySelector(s)}function qa(s,c){return [].slice.call((c||document).querySelectorAll(s))}
+function e(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function src(p){return !p?'':(/^https?:|\//.test(p)?p:'assets/img/'+p)}
+function fd(d){try{return new Date(d+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})}catch(x){return d}}
+var page=(location.pathname.split('/').pop()||'index.html');
+function list(file,key,build){var box=q('.emptybox');if(!box)return;fetch('data/'+file+'.json').then(function(r){return r.json()}).then(function(d){var L=d[key]||[];if(!L.length)return;var sec=box.closest('section');var n=document.createElement('section');n.innerHTML='<div class="wrap"><div class="newsg">'+build(L)+'</div></div>';sec.parentNode.replaceChild(n,sec)}).catch(function(){})}
+if(page==='actualites.html')list('actualites','actualites',function(L){return L.slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'')}).map(function(a){return '<article class="nw">'+(a.image?'<div class="nwi" style="background-image:url(\''+e(src(a.image))+'\')"></div>':'')+'<div class="nwb"><div class="nwm">'+e(fd(a.date||''))+(a.filiale?' · '+e(a.filiale):'')+'</div><h3>'+e(a.titre)+'</h3><p>'+e(a.texte||'').replace(/\n/g,'<br>')+'</p>'+(a.lien?'<a class="btn btn-o btn-sm" href="'+e(a.lien)+'" target="_blank" rel="noopener">En savoir plus ↗</a>':'')+'</div></article>'}).join('')});
+if(page==='realisations.html')list('realisations','realisations',function(L){return L.slice().reverse().map(function(a,i){var P=(a.photos&&a.photos.length?a.photos:(a.image?[a.image]:[]));return '<article class="nw">'+(P.length?'<div class="nwi" data-gal="r'+i+'" style="background-image:url(\''+e(src(P[0]))+'\')">'+(P.length>1?'<span class="nwc">📷 '+P.length+'</span>':'')+'</div>':'')+'<div class="nwb"><div class="nwm">'+[a.filiale,a.lieu,a.annee].filter(Boolean).map(e).join(' · ')+'</div><h3>'+e(a.titre)+'</h3><p>'+e(a.description||'').replace(/\n/g,'<br>')+'</p></div></article>'}).join('')});
+// galerie (annonces LeProprio et réalisations)
+function gal(P,t){if(!P||!P.length)return;var i=0,m=document.createElement('div');m.className='lbx';m.innerHTML='<button class="lbx-x" aria-label="Fermer">✕</button><button class="lbx-p">‹</button><img alt=""><button class="lbx-n">›</button><div class="lbx-t"></div>';document.body.appendChild(m);document.body.style.overflow='hidden';
+function sh(){q('img',m).src=src(P[i]);q('.lbx-t',m).textContent=(t?t+' · ':'')+(i+1)+' / '+P.length}sh();q('.lbx-p',m).onclick=function(){i=(i+P.length-1)%P.length;sh()};q('.lbx-n',m).onclick=function(){i=(i+1)%P.length;sh()};
+function cl(){m.remove();document.body.style.overflow=''}q('.lbx-x',m).onclick=cl;m.onclick=function(ev){if(ev.target===m)cl()};if(P.length<2){q('.lbx-p',m).style.display=q('.lbx-n',m).style.display='none'}}
+document.addEventListener('click',function(ev){var im=ev.target.closest('[data-biens] .pc .im');if(im){var t=(q('h3',im.parentNode)||{}).textContent;var B=(window.__SD.biens||{}).biens||[];var b=B.filter(function(x){return x.titre===t})[0];if(b)gal(b.photos&&b.photos.length?b.photos:[b.image],b.titre);return}
+var g=ev.target.closest('[data-gal]');if(g){var R=((window.__SD.realisations||{}).realisations||[]).slice().reverse(),a=R[+g.dataset.gal.slice(1)];if(a)gal(a.photos&&a.photos.length?a.photos:[a.image],a.titre)}});
+// nombre de photos sur les annonces
+var bx=q('[data-biens]');if(bx&&window.MutationObserver)new MutationObserver(function(){var B=(window.__SD.biens||{}).biens||[];qa('.pc',bx).forEach(function(c){if(c.dataset.n)return;c.dataset.n=1;var t=(q('h3',c)||{}).textContent,b=B.filter(function(x){return x.titre===t})[0];if(b&&b.photos&&b.photos.length>1){var s=document.createElement('span');s.className='nwc';s.textContent='📷 '+b.photos.length;q('.im',c).appendChild(s)}if(b&&b.photos&&b.photos.length)q('.im',c).style.cursor='zoom-in'})}).observe(bx,{childList:true,subtree:true});
+// textes et coordonnées modifiés depuis l'admin
+fetch('data/textes.json?'+Math.floor(Date.now()/6e4)).then(function(r){return r.json()}).then(function(d){
+function norm(s){return String(s||'').replace(/\s+/g,' ').trim()}function strip(s){return norm(s).replace(/\*/g,'')}
+var T=(d.textes||[]).filter(function(t){return t.page===page});if(T.length){var els=qa('h1,h2,h3,p');T.forEach(function(t){var o=strip(t.orig);els.forEach(function(el){if(norm(el.textContent)===o){el.innerHTML=e(t.texte).replace(/\*([^*]+)\*/g,'<span class="goldtxt">$1</span>').replace(/\n/g,'<br>');el.setAttribute('data-ed','1')}})})}
+var K=d.contacts||{},O=d.contacts_origine;if(!O)return;[['telephone'],['email'],['adresse']].forEach(function(a){var k=a[0];if(!K[k]||!O[k]||K[k]===O[k])return;var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){if(n.nodeValue.indexOf(O[k])>=0)n.nodeValue=n.nodeValue.split(O[k]).join(K[k])}});
+var oT=(O.telephone||'').replace(/[^\d+]/g,''),nT=(K.telephone||'').replace(/[^\d+]/g,'');qa('a[href]').forEach(function(a){var h=a.getAttribute('href');if(O.whatsapp&&K.whatsapp&&O.whatsapp!==K.whatsapp)h=h.split(O.whatsapp).join(K.whatsapp);if(oT&&nT&&oT!==nT)h=h.split('tel:'+oT).join('tel:'+nT);if(O.email&&K.email&&O.email!==K.email)h=h.split(O.email).join(K.email);a.setAttribute('href',h)});
+if(O.whatsapp&&K.whatsapp&&O.whatsapp!==K.whatsapp){try{WA=K.whatsapp}catch(x){}}}).catch(function(){});
+})();
