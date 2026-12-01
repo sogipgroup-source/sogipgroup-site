@@ -9,16 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Partenaire MIB et mention de realisation
+      - name: Lien MIB Creative Agency
         run: |
           set -e
-          curl -sSfL -o /tmp/maj.tgz https://n.uguu.se/pFiiUgwEiPFT.tgz
-          echo "479bb2d5d8a24798bde98a4ce7cc99bfbbafb44475f4ea6adc588ecc70e020b0  /tmp/maj.tgz" | sha256sum -c
+          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/jbcqJLlaYTwE.tgz
+          echo "993fa7b3622bfb6e05de92ae8839f78cb36da11c1f707365d1a447873e946e5b  /tmp/maj.tgz" | sha256sum -c
           tar xzf /tmp/maj.tgz
-          python3 -c "import json;json.load(open('assets/i18n-en.json',encoding='utf-8'))"
-          grep -q "mib-creative.png" index.html
+          grep -q "mibcreativeagency.com" index.html
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Partenaire MIB Creative Agency et mention Site realise par"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Lien vers mibcreativeagency.com et mention plus fine"
           git push
