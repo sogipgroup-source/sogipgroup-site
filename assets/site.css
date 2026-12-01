@@ -521,3 +521,6 @@ footer .credit a:hover{background:rgba(226,188,98,.12);color:#fff}
 
 /* V23 credit fin */
 footer .credit{margin-top:14px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);font-size:10.5px;letter-spacing:.05em;color:rgba(255,255,255,.42);text-align:center;font-weight:400}footer .credit b{font-weight:500;color:rgba(255,255,255,.58)}
+/* V24 credit plus fin + lien */
+footer .credit{margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,.06);font-size:9.5px;letter-spacing:.06em;color:rgba(255,255,255,.38)}footer .credit a{color:rgba(255,255,255,.55);font-weight:500;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.18);transition:.2s}footer .credit a:hover{color:#E2BC62;border-color:#E2BC62}
+footer .credit a{display:inline!important;padding:0!important;margin:0!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.2)!important;border-radius:0!important;background:none!important;font-size:inherit!important;line-height:inherit!important;height:auto!important;box-shadow:none!important}footer .credit a:hover{border-bottom-color:#E2BC62!important}
