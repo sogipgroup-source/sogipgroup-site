@@ -123,13 +123,15 @@ var sj=new URLSearchParams(location.search).get('sujet'),sel=q('select[name=suje
 var ICO={};document.querySelectorAll('footer [data-net]').forEach(function(a){ICO[a.dataset.net]=a.innerHTML});
 var NAMES={facebook:'Facebook',youtube:'YouTube',instagram:'Instagram',linkedin:'LinkedIn',tiktok:'TikTok'};
 var ORDER=['facebook','youtube','instagram','linkedin','tiktok'];
-fetch('data/config.json').then(function(r){return r.json()}).then(function(c){var R=c.reseaux||{};var id=(c.youtube_chaine_id||'').trim();
+fetch('data/config.json').then(function(r){return r.json()}).then(function(c){var R=c.reseaux||{};var id=(c.youtube_chaine_id||'').trim();var lpm=String(c.linkedin_post_une||'').match(/(activity|share|ugcPost)[:-](\d{10,})/);var LP=lpm?'urn:li:'+lpm[1]+':'+lpm[2]:'';
 if(!R.facebook)R.facebook='https://www.facebook.com/sogipservices/';if(!R.youtube&&id)R.youtube='https://www.youtube.com/channel/'+id;
 var nets=ORDER.filter(function(n){return R[n]});var box=hub.querySelector('.hview'),open=hub.querySelector('.hopen'),bar=document.querySelector('[data-hubnets]');
 function show(n){[].forEach.call(bar.children,function(b){b.classList.toggle('on',b.dataset.n===n)});var u=R[n];open.href=u;open.innerHTML='Ouvrir dans '+NAMES[n]+' <span>↗</span>';open.className='hopen n-'+n;
 var w=Math.min(500,box.clientWidth||500);
 if(n==='facebook'){box.innerHTML='<iframe title="Facebook SOGIP Group" src="https://www.facebook.com/plugins/page.php?href='+encodeURIComponent(u)+'&tabs=timeline&width='+w+'&height=380&small_header=true&adapt_container_width=true&hide_cover=false" width="'+w+'" height="380" style="border:none;overflow:hidden;max-width:100%" scrolling="no" frameborder="0" allowfullscreen="true" loading="lazy" allow="encrypted-media"></iframe>'}
 else if(n==='youtube'&&id){box.innerHTML='<div class="hyt"><iframe src="https://www.youtube.com/embed/videoseries?list=UU'+id.replace(/^UC/,'')+'" title="SOGIP Group sur YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>'}
+else if(n==='instagram'&&/instagram\.com\/[\w.]+/.test(u)){var ig=u.match(/instagram\.com\/([\w.]+)/)[1];box.innerHTML='<iframe title="SOGIP Group sur Instagram" src="https://www.instagram.com/'+ig+'/embed/" width="'+w+'" height="470" style="border:none;max-width:100%;background:#fff;border-radius:14px" scrolling="no" loading="lazy"></iframe>'}
+else if(n==='linkedin'&&LP){box.innerHTML='<iframe title="SOGIP Group sur LinkedIn" src="https://www.linkedin.com/embed/feed/update/'+LP+'" width="'+w+'" height="470" style="border:none;max-width:100%;background:#fff;border-radius:14px" loading="lazy" allowfullscreen></iframe>'}
 else{box.innerHTML='<a class="hcardnet n-'+n+'" href="'+u+'" target="_blank" rel="noopener"><i>'+(ICO[n]||'')+'</i><b>SOGIP Group</b><span>sur '+NAMES[n]+'</span><em>Voir la page ↗</em></a>'}}
 bar.innerHTML=nets.map(function(n){return '<button type="button" class="hn n-'+n+'" data-n="'+n+'" aria-label="'+NAMES[n]+'">'+(ICO[n]||'')+'<span>'+NAMES[n]+'</span></button>'}).join('');
 [].forEach.call(bar.children,function(b){b.onclick=function(){show(b.dataset.n)}});show(nets[0]);
@@ -198,3 +200,11 @@ go();v.addEventListener('canplay',go);v.addEventListener('loadeddata',go);
 ['touchend','click','scroll'].forEach(function(e){window.addEventListener(e,go,{passive:true})});
 document.addEventListener('visibilitychange',function(){if(document.hidden)v.pause();else go()});
 }catch(e){}})();
+
+// ===== V19 : liens réseaux sociaux (pied de page) lus depuis data/config.json
+(function(){var N={facebook:'Facebook',youtube:'YouTube',instagram:'Instagram',linkedin:'LinkedIn',tiktok:'TikTok'};
+fetch('data/config.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(c){var R=c.reseaux||{};
+document.querySelectorAll('a[data-net]').forEach(function(a){var n=a.dataset.net,u=(R[n]||'').trim();if(!u)return;if(n==='youtube')u=u.replace(/\?sub_confirmation=1$/,'');a.href=u;a.classList.remove('off');a.target='_blank';a.rel='noopener';a.title=N[n]||n});
+var ul=[].slice.call(document.querySelectorAll('footer ul')).filter(function(x){return /WhatsApp/.test(x.textContent)})[0];
+if(ul)['instagram','linkedin','tiktok'].forEach(function(n){var u=(R[n]||'').trim();if(u&&ul.textContent.indexOf(N[n])<0){var li=document.createElement('li');li.innerHTML='<a href="'+u.replace(/"/g,'&quot;')+'" target="_blank" rel="noopener">'+N[n]+'</a>';ul.appendChild(li)}});
+}).catch(function(){})})();
