@@ -1,12 +1,13 @@
 {
- "_aide": "Pour activer un réseau : collez simplement le lien de la page entre les guillemets. Laissez vide tant que le compte n'existe pas. Vidéo YouTube de l'accueil : la dernière vidéo publiée s'affiche automatiquement (pour imposer une vidéo précise, mettre son identifiant dans youtube_video_une).",
+ "_aide": "Pour activer un réseau : collez simplement le lien de la page entre les guillemets. Laissez vide tant que le compte n'existe pas. Vidéo YouTube de l'accueil : la dernière vidéo publiée s'affiche automatiquement (pour imposer une vidéo précise, mettre son identifiant dans youtube_video_une). LinkedIn : collez dans linkedin_post_une le lien du post à afficher sur le site.",
  "youtube_chaine_id": "UCkONwLNu9T09gyN_RNSu8Qg",
  "youtube_video_une": "",
  "reseaux": {
   "facebook": "https://www.facebook.com/sogipservices/",
-  "instagram": "",
-  "linkedin": "",
+  "instagram": "https://www.instagram.com/sogip_group/",
+  "linkedin": "https://www.linkedin.com/in/sogip-group-06248a453/",
   "youtube": "https://www.youtube.com/@SogipGroup?sub_confirmation=1",
   "tiktok": ""
- }
+ },
+ "linkedin_post_une": "https://www.linkedin.com/feed/update/urn:li:activity:7533339435698950144/"
 }
