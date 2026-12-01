@@ -9,17 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Telecharger et verifier (v21 video mobile 1080x1920)
+      - name: Photo du fondateur et page Facebook
         run: |
           set -e
-          mkdir -p /tmp/x
-          dl(){ curl -fsSL --retry 3 -o "$2" "$1"; echo "$3  $2" | sha256sum -c -; }
-          dl https://n.uguu.se/nVfxFVrsoTJb.mp4 assets/video/hero-m3.mp4 5c1a6840efe1776d0a70519ea55f804b83b3d2beb9a506b34484813a16bc0108
-          dl https://n.uguu.se/iGLsaqurWppb.jpg assets/video/hero-m3-poster.jpg 256a6917818d05e05e3510d90e629b2378ec5bfeaccd05d7936a7e76b3390ab5
-          dl https://n.uguu.se/mSuNGHHuuTBD.txt /tmp/x/patch21.py 27ad7088fb54df367e3be50dce4d520d38b60025b8aba19973c2a14c4ea4ef52
-          python3 /tmp/x/patch21.py .
+          curl -fsSL --retry 3 -o assets/img/fondateur-hd.webp https://h.uguu.se/NsJTMxsobKMK.webp
+          echo "c0d2addd0757db4dcf4ee93b933b03019f7870b28b9e4833c1f7c12319a77c92  assets/img/fondateur-hd.webp" | sha256sum -c -
+          grep -rl --exclude-dir=.git --exclude-dir=.github 'facebook.com/sogipservices/' . | xargs -r sed -i 's#https://www.facebook.com/sogipservices/#https://www.facebook.com/SOGIPGROUP/#g'
+          ! grep -rq --exclude-dir=.git --exclude-dir=.github 'sogipservices' .
       - name: Enregistrer
         run: |
-          git add -A assets index.html
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Accueil : video mobile 1080x1920 plus nette"
+          git add -A
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Nouvelle photo du fondateur et page Facebook SOGIPGROUP"
           git push
