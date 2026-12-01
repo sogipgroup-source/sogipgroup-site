@@ -9,19 +9,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Telecharger et verifier (v18 video mobile HD)
+      - name: Telecharger et verifier (v21 video mobile 1080x1920)
         run: |
           set -e
           mkdir -p /tmp/x
           dl(){ curl -fsSL --retry 3 -o "$2" "$1"; echo "$3  $2" | sha256sum -c -; }
-          dl https://h.uguu.se/TWzGXdddnHYu.mp4 assets/video/hero-m2.mp4 c3a072fd55555af213e7d4113ce16d829f33e2aac95cadd4cb281bd77745aa6f
-          dl https://n.uguu.se/yEMJMgvkXXfX.jpg assets/video/hero-m2-poster.jpg c8e35e46635ec1a400e91234834d809435c3471a700914f913e3365c35f6895b
-          dl https://h.uguu.se/DFqqzYtMKRtJ.txt /tmp/x/v18.js 805c323f6d1c2814f3364d681788d025e2ddbc307d4f24817dd0dc411fbe5852
-          dl https://h.uguu.se/ayMTMhrwAOkk.txt /tmp/x/v18.css bcb46f702a1d9ce30c98bfa19e8d07f7abb3dd81a4a03217d6f14e4de33d98b7
-          dl https://d.uguu.se/FVGZyirZwLUu.txt /tmp/x/patch18.py ac013644944b8fce3c9421603901bf5e13b434af0ee978637eac87d39b708fdd
-          python3 /tmp/x/patch18.py . /tmp/x
+          dl https://n.uguu.se/nVfxFVrsoTJb.mp4 assets/video/hero-m3.mp4 5c1a6840efe1776d0a70519ea55f804b83b3d2beb9a506b34484813a16bc0108
+          dl https://n.uguu.se/iGLsaqurWppb.jpg assets/video/hero-m3-poster.jpg 256a6917818d05e05e3510d90e629b2378ec5bfeaccd05d7936a7e76b3390ab5
+          dl https://n.uguu.se/mSuNGHHuuTBD.txt /tmp/x/patch21.py 27ad7088fb54df367e3be50dce4d520d38b60025b8aba19973c2a14c4ea4ef52
+          python3 /tmp/x/patch21.py .
       - name: Enregistrer
         run: |
           git add -A assets index.html
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Accueil : video HD integree a la page (iPhone)"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Accueil : video mobile 1080x1920 plus nette"
           git push
