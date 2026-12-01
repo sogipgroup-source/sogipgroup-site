@@ -190,16 +190,16 @@ var C={
    {k:'une',l:'Mettre à la une',t:'toggle',h:"Apparaît dans « À la une » sur l'accueil"},{k:'masque',l:'Masquer temporairement',t:'toggle'}]},
  emplois:{file:'data/emplois.json',key:'offres',nom:"Offres d'emploi",one:'offre',ic:'💼',title:'titre',sub:function(x){return [x.filiale,x.contrat,x.lieu].filter(Boolean).join(' · ')},img:null,dates:true,
   lead:"Les offres apparaissent sur la page Recrutement et se retirent automatiquement à la date limite.",
-  f:[{k:'titre',l:'Intitulé du poste',t:'text',req:1,ph:'Ex. Conducteur de travaux'},{row:[{k:'filiale',l:'Entité',t:'select',o:FIL,def:'SOGIP Group'},{k:'contrat',l:'Contrat',t:'select',o:['CDI','CDD','Stage','Prestation','Temps partiel'],def:'CDI'}]},
+  f:[{k:'titre',l:'Intitulé du poste',t:'text',req:1,ph:'Ex. Conducteur de travaux'},{row:[{k:'filiale',l:'Expertise',t:'select',o:FIL,def:'SOGIP Group'},{k:'contrat',l:'Contrat',t:'select',o:['CDI','CDD','Stage','Prestation','Temps partiel'],def:'CDI'}]},
    {k:'lieu',l:'Lieu',t:'text',ph:'Conakry',def:'Conakry'},{k:'description',l:'Description du poste',t:'textarea',ph:'Missions, profil recherché, comment postuler…'},
    {k:'_dates',t:'dates',plans:[['2 semaines',14,'d'],['1 mois',1,'m'],['2 mois',2,'m']],endLabel:'Date limite de candidature'},{k:'masque',l:'Masquer temporairement',t:'toggle'}]},
  actualites:{file:'data/actualites.json',key:'actualites',nom:'Actualités',one:'actualité',ic:'📰',title:'titre',sub:function(x){return [fdate(x.date),x.filiale].filter(Boolean).join(' · ')},img:function(x){return x.image},
   lead:'Nouvelles, événements, signatures de contrats, inaugurations… Elles apparaissent sur la page Actualités, la plus récente en premier.',
-  f:[{k:'titre',l:'Titre',t:'text',req:1},{row:[{k:'date',l:'Date',t:'date',def:'today'},{k:'filiale',l:'Entité',t:'select',o:FIL,def:'SOGIP Group'}]},{k:'image',l:'Photo',t:'photo'},
+  f:[{k:'titre',l:'Titre',t:'text',req:1},{row:[{k:'date',l:'Date',t:'date',def:'today'},{k:'filiale',l:'Expertise',t:'select',o:FIL,def:'SOGIP Group'}]},{k:'image',l:'Photo',t:'photo'},
    {k:'texte',l:'Texte',t:'textarea',ph:'Racontez la nouvelle en quelques lignes.'},{k:'lien',l:'Lien (facultatif)',t:'url',ph:'https://… (vidéo, article, publication Facebook)'},{k:'masque',l:'Masquer',t:'toggle'}]},
  realisations:{file:'data/realisations.json',key:'realisations',nom:'Réalisations',one:'réalisation',ic:'🏗️',title:'titre',sub:function(x){return [x.filiale,x.lieu,x.annee].filter(Boolean).join(' · ')},img:function(x){return (x.photos&&x.photos[0])||x.image},
   lead:'Les projets terminés, présentés sur la page Réalisations avec leurs photos.',
-  f:[{k:'titre',l:'Nom du projet',t:'text',req:1,ph:'Ex. Construction du siège de …'},{row:[{k:'filiale',l:'Filiale',t:'select',o:FIL,def:'SOGIP BTP'},{k:'annee',l:'Année',t:'text',ph:'2025'}]},
+  f:[{k:'titre',l:'Nom du projet',t:'text',req:1,ph:'Ex. Construction du siège de …'},{row:[{k:'filiale',l:'Expertise',t:'select',o:FIL,def:'SOGIP BTP'},{k:'annee',l:'Année',t:'text',ph:'2025'}]},
    {k:'lieu',l:'Lieu',t:'text',ph:'Ex. Kaloum, Conakry'},{k:'description',l:'Description',t:'textarea'},{k:'photos',l:'Photos',t:'photos',max:8},{k:'masque',l:'Masquer',t:'toggle'}]}
 };
 C.energie.f=C.btp.f.map(function(x){return x.row?{row:x.row.map(function(y){return Object.assign({},y,y.k==='categorie'?{ph:'Ex. Panneaux, Batteries, Onduleurs'}:{})})}:x});
