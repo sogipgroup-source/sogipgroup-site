@@ -182,3 +182,6 @@ v.addEventListener('playing',function(){v.classList.add('on')});
 w.appendChild(v);var p=v.play();if(p&&p.catch)p.catch(function(){});
 document.addEventListener('visibilitychange',function(){if(document.hidden)v.pause();else{var q=v.play();if(q&&q.catch)q.catch(function(){})}});
 }catch(e){}})();
+
+/* V16 hero video mobile : relance si l'iPhone bloque la lecture auto */
+(function(){try{var v=document.querySelector('.hero .hvid video');if(!v)return;function go(){if(v.paused&&!document.hidden){var p=v.play();if(p&&p.catch)p.catch(function(){})}}['touchstart','touchend','scroll','click'].forEach(function(e){window.addEventListener(e,go,{passive:true})});v.addEventListener('canplay',go);setTimeout(go,1200);setTimeout(go,3500);}catch(e){}})();
