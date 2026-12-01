@@ -493,3 +493,14 @@ footer .credit a:hover{background:rgba(226,188,98,.12);color:#fff}
 .lbx-x{top:16px;right:16px}.lbx-p{left:12px;top:50%;transform:translateY(-50%)}.lbx-n{right:12px;top:50%;transform:translateY(-50%)}
 .lbx-t{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#C9D3E3;font-size:14px}
 @media(max-width:600px){.lbx{padding:60px 10px}}
+/* V15 hero video */
+.hero.hvid-on{background-image:none!important;background-color:#0B2446!important}
+.hero .hvid{position:absolute;inset:0;z-index:0;overflow:hidden;background:#0B2446 center/cover no-repeat}
+.hero .hvid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
+.hero .hvid video.on{opacity:1}
+.hero.hvid-on:before{z-index:1!important;background:linear-gradient(100deg,rgba(6,22,44,.84) 0%,rgba(8,30,60,.66) 42%,rgba(11,36,70,.18) 100%)!important}
+.hero.hvid-on:after{opacity:.18}
+.hero.hvid-on h1{color:#fff!important}
+.hero.hvid-on p{color:rgba(236,242,250,.92)!important}
+.hero.hvid-on .eyebrow{color:#E2BC62!important}
+@media(max-width:760px){.hero.hvid-on:before{background:linear-gradient(180deg,rgba(6,22,44,.58) 0%,rgba(6,22,44,.66) 55%,rgba(6,22,44,.8) 100%)!important}}
