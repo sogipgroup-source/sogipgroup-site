@@ -96,7 +96,7 @@ var ks=document.querySelectorAll('.hcard .k b');if(ks.length&&'IntersectionObser
 // ===== config réseaux + YouTube + Facebook + À la une
 (function(){function q(s,c){return (c||document).querySelector(s)}function qa(s,c){return [].slice.call((c||document).querySelectorAll(s))}
 function e(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var FB='https://www.facebook.com/sogipservices/';
+var FB='https://www.facebook.com/SOGIPGROUP/';
 function fb(url){qa('[data-fb]').forEach(function(b){if(b.dataset.done)return;b.dataset.done=1;var w=Math.min(500,b.clientWidth||500);
 b.innerHTML='<iframe title="Facebook SOGIP Group" src="https://www.facebook.com/plugins/page.php?href='+encodeURIComponent(url)+'&tabs=timeline&width='+w+'&height=560&small_header=false&adapt_container_width=true&hide_cover=false" width="'+w+'" height="560" style="border:none;overflow:hidden;max-width:100%" scrolling="no" frameborder="0" allowfullscreen="true" loading="lazy" allow="encrypted-media"></iframe>'})}
 fetch('data/config.json').then(function(r){return r.json()}).then(function(c){var R=c.reseaux||{};
@@ -124,7 +124,7 @@ var ICO={};document.querySelectorAll('footer [data-net]').forEach(function(a){IC
 var NAMES={facebook:'Facebook',youtube:'YouTube',instagram:'Instagram',linkedin:'LinkedIn',tiktok:'TikTok'};
 var ORDER=['facebook','youtube','instagram','linkedin','tiktok'];
 fetch('data/config.json').then(function(r){return r.json()}).then(function(c){var R=c.reseaux||{};var id=(c.youtube_chaine_id||'').trim();var lpm=String(c.linkedin_post_une||'').match(/(activity|share|ugcPost)[:-](\d{10,})/);var LP=lpm?'urn:li:'+lpm[1]+':'+lpm[2]:'';
-if(!R.facebook)R.facebook='https://www.facebook.com/sogipservices/';if(!R.youtube&&id)R.youtube='https://www.youtube.com/channel/'+id;
+if(!R.facebook)R.facebook='https://www.facebook.com/SOGIPGROUP/';if(!R.youtube&&id)R.youtube='https://www.youtube.com/channel/'+id;
 var nets=ORDER.filter(function(n){return R[n]});var box=hub.querySelector('.hview'),open=hub.querySelector('.hopen'),bar=document.querySelector('[data-hubnets]');
 function show(n){[].forEach.call(bar.children,function(b){b.classList.toggle('on',b.dataset.n===n)});var u=R[n];open.href=u;open.innerHTML='Ouvrir dans '+NAMES[n]+' <span>↗</span>';open.className='hopen n-'+n;
 var w=Math.min(500,box.clientWidth||500);
