@@ -509,7 +509,9 @@ footer .credit a:hover{background:rgba(226,188,98,.12);color:#fff}
 @media(max-width:760px){.hero.hvid-on:before{background:linear-gradient(180deg,rgba(6,22,44,.42) 0%,rgba(6,22,44,.48) 55%,rgba(6,22,44,.66) 100%)!important}.hero.hvid-on h1,.hero.hvid-on p{text-shadow:0 2px 16px rgba(0,0,0,.45)}}
 /* V18 hero video */
 .hero.hvid-on .hvid{background-image:url(video/hero-poster.jpg)}
-@media(max-width:760px){.hero.hvid-on .hvid{background-image:url(video/hero-m2-poster.jpg)}}
+@media(max-width:760px){.hero.hvid-on .hvid{background-image:url(video/hero-m3-poster.jpg)}}
 
 /* V20 chiffres accueil */
 .hcard .k b small{display:block;font-size:.42em;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-bottom:2px;line-height:1.1}
+/* V21 hero video mobile : la video occupe le premier ecran (nette, sans zoom excessif) */
+@media(max-width:760px){.hero.hvid-on .hvid{bottom:auto;height:100vh;height:100svh;max-height:100%;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}}
