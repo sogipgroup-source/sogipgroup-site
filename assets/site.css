@@ -507,3 +507,12 @@ footer .credit a:hover{background:rgba(226,188,98,.12);color:#fff}
 
 /* V16 hero mobile */
 @media(max-width:760px){.hero.hvid-on:before{background:linear-gradient(180deg,rgba(6,22,44,.42) 0%,rgba(6,22,44,.48) 55%,rgba(6,22,44,.66) 100%)!important}.hero.hvid-on h1,.hero.hvid-on p{text-shadow:0 2px 16px rgba(0,0,0,.45)}}
+/* V17 hero diaporama */
+.hero .hvid .hkb{position:absolute;inset:0;overflow:hidden}
+.hero .hvid .hkb img{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;opacity:0;transition:opacity 1.3s ease;will-change:transform,opacity}
+.hero .hvid .hkb img.on{opacity:1}
+.hero .hvid .hkb img.za{animation:hkbA 5.2s linear both}
+.hero .hvid .hkb img.zb{animation:hkbB 5.2s linear both}
+@keyframes hkbA{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.1) translate3d(-1.5%,-1%,0)}}
+@keyframes hkbB{from{transform:scale(1.1) translate3d(1.5%,1%,0)}to{transform:scale(1) translate3d(0,0,0)}}
+.hero .hvid video{z-index:1}

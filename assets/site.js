@@ -185,3 +185,21 @@ document.addEventListener('visibilitychange',function(){if(document.hidden)v.pau
 
 /* V16 hero video mobile : relance si l'iPhone bloque la lecture auto */
 (function(){try{var v=document.querySelector('.hero .hvid video');if(!v)return;function go(){if(v.paused&&!document.hidden){var p=v.play();if(p&&p.catch)p.catch(function(){})}}['touchstart','touchend','scroll','click'].forEach(function(e){window.addEventListener(e,go,{passive:true})});v.addEventListener('canplay',go);setTimeout(go,1200);setTimeout(go,3500);}catch(e){}})();
+/* V17 hero : diaporama anime si la video ne peut pas demarrer (iPhone en economie d'energie, etc.) */
+(function(){try{
+var h=document.querySelector('.hero.hvid-on'),w=h&&h.querySelector('.hvid');if(!w)return;
+var v=w.querySelector('video'),m=window.matchMedia('(max-width:760px)').matches;
+var L=m?[0,1,2,3,5,6,7,8]:[0,1,2,3,4,5,6,7,8],P='assets/video/kb/'+(m?'m':'d'),started=false;
+function start(){if(started||(v&&v.classList.contains('on')))return;started=true;
+var box=document.createElement('div');box.className='hkb';w.insertBefore(box,w.firstChild);
+var imgs=L.map(function(n,i){var im=document.createElement('img');im.alt='';im.decoding='async';if(i<2)im.src=P+n+'.jpg';else im.setAttribute('data-src',P+n+'.jpg');box.appendChild(im);return im});
+var i=0;function show(k){var im=imgs[k];if(!im.src)im.src=im.getAttribute('data-src');var nx=imgs[(k+1)%imgs.length];if(!nx.src)nx.src=nx.getAttribute('data-src');
+imgs.forEach(function(x,j){if(j!==k)x.classList.remove('on')});im.classList.remove('z'+(k%2?'a':'b'));void im.offsetWidth;im.classList.add('on','z'+(k%2?'b':'a'))}
+show(0);setInterval(function(){if(v&&v.classList.contains('on'))return;i=(i+1)%imgs.length;show(i)},3400);
+w.classList.add('kb-on')}
+if(/[?&]kb=1/.test(location.search)){if(v){v.pause();v.remove();v=null}start();return}
+if(!v){start();return}
+var t=setTimeout(start,1800);
+v.addEventListener('playing',function(){clearTimeout(t)});
+v.addEventListener('error',start);
+}catch(e){}})();
