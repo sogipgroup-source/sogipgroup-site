@@ -9,15 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Photo du fondateur et page Facebook
+      - name: Pied de page - copyright
         run: |
           set -e
-          curl -fsSL --retry 3 -o assets/img/fondateur-hd.webp https://h.uguu.se/NsJTMxsobKMK.webp
-          echo "c0d2addd0757db4dcf4ee93b933b03019f7870b28b9e4833c1f7c12319a77c92  assets/img/fondateur-hd.webp" | sha256sum -c -
-          grep -rl --exclude-dir=.git --exclude-dir=.github 'facebook.com/sogipservices/' . | xargs -r sed -i 's#https://www.facebook.com/sogipservices/#https://www.facebook.com/SOGIPGROUP/#g'
-          ! grep -rq --exclude-dir=.git --exclude-dir=.github 'sogipservices' .
+          F=$(grep -rl --exclude-dir=.git --exclude-dir=.github 'SOGIP-SARLU\.' . || true)
+          [ -n "$F" ] && sed -i 's/Tous droits réservés\. SOGIP-SARLU\./Tous droits réservés./g; s/All rights reserved\. SOGIP-SARLU\./All rights reserved./g' $F
+          python3 -c "import json;json.load(open('assets/i18n-en.json',encoding='utf-8'))"
+          ! grep -rq --exclude-dir=.git --exclude-dir=.github 'réservés. SOGIP-SARLU' .
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Nouvelle photo du fondateur et page Facebook SOGIPGROUP"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Pied de page : Tous droits reserves (sans SOGIP-SARLU)"
           git push
