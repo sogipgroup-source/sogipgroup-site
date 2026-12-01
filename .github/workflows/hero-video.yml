@@ -1,4 +1,4 @@
-name: Video accueil HD
+name: Mise a jour du site
 on:
   push:
     paths: ['.github/workflows/hero-video.yml']
@@ -9,15 +9,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Pied de page - copyright
+      - name: Expertises et formulaires
         run: |
           set -e
-          F=$(grep -rl --exclude-dir=.git --exclude-dir=.github 'SOGIP-SARLU\.' . || true)
-          [ -n "$F" ] && sed -i 's/Tous droits réservés\. SOGIP-SARLU\./Tous droits réservés./g; s/All rights reserved\. SOGIP-SARLU\./All rights reserved./g' $F
+          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/UHrGQLHBtylR.tgz
+          echo "94c58aa1d7cdb4a0ecb515c9319a2cad9bc03a85b2324be43f69a75e9c884e36  /tmp/maj.tgz" | sha256sum -c
+          tar xzf /tmp/maj.tgz
           python3 -c "import json;json.load(open('assets/i18n-en.json',encoding='utf-8'))"
-          ! grep -rq --exclude-dir=.git --exclude-dir=.github 'réservés. SOGIP-SARLU' .
+          grep -q "formsubmit.co" _worker.js
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Pied de page : Tous droits reserves (sans SOGIP-SARLU)"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Expertises au lieu de filiales + formulaires vers sogipgroup@gmail.com"
           git push
