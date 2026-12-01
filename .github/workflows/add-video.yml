@@ -9,23 +9,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Telecharger et verifier
+      - name: Telecharger et verifier (v17 diaporama)
         run: |
           set -e
-          mkdir -p assets/video /tmp/x
+          mkdir -p assets/video/kb /tmp/x
           dl(){ curl -fsSL --retry 3 -o "$2" "$1"; echo "$3  $2" | sha256sum -c -; }
-          dl https://h.uguu.se/xSntUrVqdhHe.mp4 assets/video/hero.mp4 a1eaa05d09f38b5f97d6bc5aa5a829837c9381187958e60bdbecb0cd431406fb
-          dl https://d.uguu.se/EkLYUrAofZiV.mp4 assets/video/hero-m.mp4 46a5a3bdbb40e12c944826c1f322e72457cb398adf00ebe6949f4b9cdf331561
-          dl https://n.uguu.se/TQsqrghVzPmb.jpg assets/video/hero-poster.jpg e97a49185082e71a35c3ea72d5292012b84de72e04bd538bc5ddc0c4be70a11b
-          dl https://d.uguu.se/edLeSSRJUvTs.jpg assets/video/hero-m-poster.jpg eebfabbefa524898118adbb7621dde356896cfdae9084c4455d05f99facd7d97
-          dl https://n.uguu.se/hekYooUAfFJA.txt /tmp/x/v15.css ef4d498de67c5a7b0e77da76589f1965f7008a8e1dc2fe999b9fdc04dce4a3ce
-          dl https://h.uguu.se/sdNGudqtCybP.txt /tmp/x/v15.js a9c669ad6cdbdb0995df01b4666a3835851eff942bdacef111001a4f4fca5ac5
-          grep -q "V15 hero video" assets/site.css || cat /tmp/x/v15.css >> assets/site.css
-          grep -q "V15 hero video" assets/site.js || cat /tmp/x/v15.js >> assets/site.js
+          dl https://n.uguu.se/YFEgbhptNkHP.tgz /tmp/x/kb.tgz da6b655d0cfca95a72a1d85dea00bb407845fc2760df6b0166f7519924cfb9a0
+          dl https://h.uguu.se/OtdgMdUmHhPW.txt /tmp/x/v17.css acae599dc59c6d73dc5292b9169bcfada8bcb3f9f426ae6ddc3933105585fb31
+          dl https://n.uguu.se/NxtAXskqpUlg.txt /tmp/x/v17.js ce09a8f876ea9ea5519aaa61e3e374b53f985f408812df5431d32516d0512184
+          tar -xzf /tmp/x/kb.tgz -C assets/video/kb
+          grep -q "V17 hero" assets/site.css || cat /tmp/x/v17.css >> assets/site.css
+          grep -q "V17 hero" assets/site.js || cat /tmp/x/v17.js >> assets/site.js
       - name: Enregistrer
         run: |
           git config user.name "SOGIP Site"
           git config user.email "sogipgroup@gmail.com"
           git add assets
-          git diff --cached --quiet || git commit -m "Accueil : video en arriere-plan"
+          git diff --cached --quiet || git commit -m "Accueil : diaporama anime si la video est bloquee"
           git push
