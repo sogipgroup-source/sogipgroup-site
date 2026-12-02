@@ -9,15 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Cartes a la une
+      - name: Optimisation vitesse securite accessibilite
         run: |
           set -e
-          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/gTkxteZLxfZb.tgz
-          echo "c7d761c97a1e197375f8dcb0ca5657c292fda63451bda6e26ae2e73a500d0cba  /tmp/maj.tgz" | sha256sum -c
+          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/TWhvjZiuyoiy.tgz
+          echo "c10c4296dd530810bb1cf8659468a109e3ee6e51a39a0e87a3a8287192a3111d  /tmp/maj.tgz" | sha256sum -c
           tar xzf /tmp/maj.tgz
-          grep -q 'udesc' assets/site.js
+          test -f assets/video/hero-m3-poster.webp
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Accueil : cartes a la une plus raffinees"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Optimisation : video allegee et differee, YouTube au clic, cache, securite, accessibilite, mentions legales"
           git push
