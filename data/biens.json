@@ -2,10 +2,10 @@
  "biens": [
   {
    "id": "mx5x9x2i2nts",
-   "statut": "À vendre",
+   "statut": "À louer",
    "type": "Résidentiel",
    "debut": "2026-12-02",
-   "fin": "2027-01-02",
+   "fin": "2027-06-02",
    "titre": "Logement à louer – Lambanyi, Ratoma",
    "quartier": "Lambanyi, Ratoma",
    "whatsapp": "620 47 90 34",
@@ -15,12 +15,12 @@
     "assets/img/uploads/residentiel-lambanyi-ratoma-mx5x9v5s-2.jpg"
    ],
    "chambres": 4,
-   "prix": "3 000 000",
+   "prix": "2  999 000 000",
    "une": true,
    "accueil": true,
    "image": "assets/img/uploads/residentiel-lambanyi-ratoma-mx5x9shb-1.jpg",
    "salons": 0,
-   "devise": "USD"
+   "devise": "GNF"
   }
  ]
 }
