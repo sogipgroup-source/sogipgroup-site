@@ -1,3 +1,24 @@
 {
- "biens": []
+ "biens": [
+  {
+   "id": "mx5x9x2i2nts",
+   "statut": "À louer",
+   "type": "Résidentiel",
+   "debut": "2026-12-02",
+   "fin": "2027-01-02",
+   "titre": "Logement à louer – Lambanyi, Ratoma",
+   "quartier": "Lambanyi, Ratoma",
+   "whatsapp": "620 47 90 34",
+   "description": "ANNONCE TEST (à supprimer). Villa moderne de 4 chambres avec salon, cuisine équipée, 3 salles de bain, cour et parking. Quartier calme, accès facile.",
+   "photos": [
+    "assets/img/uploads/residentiel-lambanyi-ratoma-mx5x9shb-1.jpg",
+    "assets/img/uploads/residentiel-lambanyi-ratoma-mx5x9v5s-2.jpg"
+   ],
+   "chambres": 4,
+   "prix": "2  999 000 000",
+   "une": true,
+   "accueil": true,
+   "image": "assets/img/uploads/residentiel-lambanyi-ratoma-mx5x9shb-1.jpg"
+  }
+ ]
 }
