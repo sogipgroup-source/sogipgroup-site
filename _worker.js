@@ -75,7 +75,7 @@ const LABELS = {
   nom: 'Nom et prénom', telephone: 'Téléphone', email: 'E-mail', sujet: 'Sujet', message: 'Message', profil: 'Profil',
   transaction: 'Transaction', categorie: 'Catégorie', formule: 'Formule souhaitée', quartier: 'Quartier / ville', besoin: 'Besoin',
   annonce: 'Annonce concernée', motif: 'Motif', organisation: 'Organisation', entreprise: 'Entreprise', type: 'Type', poste: 'Poste souhaité',
-  prix: 'Prix', devise: 'Devise', chambres: 'Chambres', salons: 'Salons', filiale: 'Expertise', formation: 'Formation', budget: 'Budget', ville: 'Ville', delai: 'Délai', projet: 'Projet', fonction: 'Fonction', pays: 'Pays'
+  prix: 'Prix', devise: 'Devise', chambres: 'Chambres', surface: 'Surface (m²)', salons: 'Salons', filiale: 'Expertise', formation: 'Formation', budget: 'Budget', ville: 'Ville', delai: 'Délai', projet: 'Projet', fonction: 'Fonction', pays: 'Pays'
 };
 const MAX_PHOTOS = 20, MAX_IMG = 4 * 1024 * 1024;
 
