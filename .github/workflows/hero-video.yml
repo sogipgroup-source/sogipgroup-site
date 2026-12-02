@@ -9,15 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: A la une et Accueil
+      - name: Prix devise et 20 photos
         run: |
           set -e
-          curl -sSfL -o /tmp/maj.tgz https://n.uguu.se/NAyslSLRSxtW.tgz
-          echo "52b391c7d333c0d51345bb785047b440f6eb9b1d2898a8eaf6cc6f5e98969b8e  /tmp/maj.tgz" | sha256sum -c
+          curl -sSfL -o /tmp/maj.tgz https://d.uguu.se/JWyfwDtbVBlO.tgz
+          echo "9d95c87fb70dcf00852dde3500e4a795bbb0fed6eda83d5909cbe197faad7581  /tmp/maj.tgz" | sha256sum -c
           tar xzf /tmp/maj.tgz
-          grep -q 'data-une="top"' index.html
+          grep -q 'name="devise"' leproprio.html
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Accueil : A la une en haut, selection Accueil plus bas"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "LeProprio : prix avec espaces automatiques, devise, chambres et salons, 20 photos"
           git push
