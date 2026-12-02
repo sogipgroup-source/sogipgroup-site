@@ -9,15 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Optimisation vitesse securite accessibilite
+      - name: Optimisation 2
         run: |
           set -e
-          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/TWhvjZiuyoiy.tgz
-          echo "c10c4296dd530810bb1cf8659468a109e3ee6e51a39a0e87a3a8287192a3111d  /tmp/maj.tgz" | sha256sum -c
+          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/DekUWkFZsFVK.tgz
+          echo "f7cb157c217c6fe9b7e9f8c275af1ec32e190bfaf979cc36c95aacfdabd3d6c7  /tmp/maj.tgz" | sha256sum -c
           tar xzf /tmp/maj.tgz
-          test -f assets/video/hero-m3-poster.webp
+          grep -q 'g3.woff2' index.html
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Optimisation : video allegee et differee, YouTube au clic, cache, securite, accessibilite, mentions legales"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Optimisation 2 : police prechargee, images d'attente WebP, contraste menu"
           git push
