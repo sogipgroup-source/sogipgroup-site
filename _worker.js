@@ -8,9 +8,36 @@ const REDIR = {
 const MAIL_URL = 'https://script.google.com/macros/s/AKfycbzEu6Ocvj_gdzweg_Mj1MxJfYsBX6iMT2f3THbyQL592ELIxiVKA28PZSmOavi9XJ4vyg/exec';
 const BOX = 'sogipgroup@gmail.com';
 
+// En-têtes de sécurité et de mise en cache appliqués à tout le site
+const SEC = {
+  'Strict-Transport-Security': 'max-age=31536000',
+  'X-Content-Type-Options': 'nosniff',
+  'X-Frame-Options': 'SAMEORIGIN',
+  'Referrer-Policy': 'strict-origin-when-cross-origin',
+  'Cross-Origin-Opener-Policy': 'same-origin-allow-popups',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=()',
+  'Content-Security-Policy': "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+};
+function finish(res, url) {
+  const r = new Response(res.body, res);
+  for (const k in SEC) r.headers.set(k, SEC[k]);
+  const p = url.pathname;
+  if (res.status === 200 && p.startsWith('/assets/') && !r.headers.get('Cache-Control')?.includes('no-')) {
+    if (/\.(webp|png|jpe?g|svg|gif|ico|avif|woff2?|ttf|otf)$/i.test(p)) r.headers.set('Cache-Control', 'public, max-age=2592000');
+    else if (/\.(css|js|json)$/i.test(p)) r.headers.set('Cache-Control', 'public, max-age=3600, stale-while-revalidate=604800');
+  }
+  return r;
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.pathname.startsWith('/.netlify/')) return route(req, env, url);
+    return finish(await route(req, env, url), url);
+  }
+};
+
+async function route(req, env, url) {
     if (url.pathname.startsWith('/.netlify/')) {
       const h = new Headers(req.headers);
       ['host', 'origin', 'referer', 'cf-connecting-ip', 'cf-ipcountry', 'cf-ray', 'cf-visitor', 'x-forwarded-proto', 'x-real-ip'].forEach(k => h.delete(k));
@@ -33,8 +60,7 @@ export default {
       return r2;
     }
     return res;
-  }
-};
+}
 
 // Vidéos : lecture par morceaux (indispensable pour iPhone / Safari)
 async function video(req, env, url) {
@@ -44,7 +70,7 @@ async function video(req, env, url) {
   const h = new Headers({
     'Content-Type': a.headers.get('Content-Type') || 'video/mp4',
     'Accept-Ranges': 'bytes',
-    'Cache-Control': 'public, max-age=86400'
+    'Cache-Control': 'public, max-age=604800'
   });
   const m = /bytes=(\d*)-(\d*)/.exec(req.headers.get('Range') || '');
   if (!m) { h.set('Content-Length', size); return new Response(req.method === 'HEAD' ? null : buf, { status: 200, headers: h }); }

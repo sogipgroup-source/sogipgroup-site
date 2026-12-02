@@ -100,11 +100,13 @@ var FB='https://www.facebook.com/SOGIPGROUP/';
 function fb(url){qa('[data-fb]').forEach(function(b){if(b.dataset.done)return;b.dataset.done=1;var w=Math.min(500,b.clientWidth||500);
 b.innerHTML='<iframe title="Facebook SOGIP Group" src="https://www.facebook.com/plugins/page.php?href='+encodeURIComponent(url)+'&tabs=timeline&width='+w+'&height=560&small_header=false&adapt_container_width=true&hide_cover=false" width="'+w+'" height="560" style="border:none;overflow:hidden;max-width:100%" scrolling="no" frameborder="0" allowfullscreen="true" loading="lazy" allow="encrypted-media"></iframe>'})}
 fetch('data/config.json').then(function(r){return r.json()}).then(function(c){var R=c.reseaux||{};
-qa('[data-net]').forEach(function(a){var u=R[a.dataset.net];if(u){a.href=u;a.classList.remove('off');a.title=a.getAttribute('aria-label')}else if(a.dataset.net!=='facebook'){a.removeAttribute('href')}});
+qa('[data-net]').forEach(function(a){var u=R[a.dataset.net];if(u){a.href=u;a.classList.remove('off');a.title=a.getAttribute('aria-label')}else if(a.dataset.net!=='facebook'){var sp=document.createElement('span');sp.className=a.className;sp.dataset.net=a.dataset.net;sp.innerHTML=a.innerHTML;sp.setAttribute('role','img');sp.setAttribute('aria-label',(a.getAttribute('aria-label')||a.dataset.net)+' (bientôt)');sp.title=a.getAttribute('data-fr-title')||'';a.parentNode.replaceChild(sp,a)}});
 fb(R.facebook||FB);
 var id=(c.youtube_chaine_id||'').trim(),v=(c.youtube_video_une||'').trim(),ys=q('[data-yt]');
 if(ys&&(id||v)){var src=v?'https://www.youtube.com/embed/'+encodeURIComponent(v):'https://www.youtube.com/embed/videoseries?list=UU'+encodeURIComponent(id.replace(/^UC/,''));
-q('.ytf',ys).innerHTML='<iframe src="'+src+'" title="SOGIP Group sur YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+var yf=q('.ytf',ys),th=v?'https://i.ytimg.com/vi/'+encodeURIComponent(v)+'/hqdefault.jpg':'assets/video/hero-poster.webp';
+yf.innerHTML='<button type="button" class="ytfac" aria-label="Lire la vidéo de présentation" style="background-image:url('+th+')"><span class="ytpl"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span><span class="ytlb">Regarder la présentation</span></button>';
+q('.ytfac',yf).onclick=function(){yf.innerHTML='<iframe src="'+src+(src.indexOf('?')<0?'?':'&')+'autoplay=1" title="SOGIP Group sur YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>'};
 var b=q('.ytbtn',ys);if(R.youtube)b.href=R.youtube;else if(id)b.href='https://www.youtube.com/channel/'+id+'?sub_confirmation=1';else b.style.display='none';ys.hidden=false}
 }).catch(function(){fb(FB)});
 // À la une
@@ -190,6 +192,9 @@ document.addEventListener('visibilitychange',function(){if(document.hidden)v.pau
 /* V18 hero video (balise video directement dans la page) */
 (function(){try{
 var v=document.querySelector('.hero.hvid-on .hvid video');if(!v)return;
+var ds=v.querySelectorAll('source[data-src]');if(ds.length){var cn=navigator.connection||{};if(cn.saveData||/(^|-)2g$/.test(cn.effectiveType||''))return;
+var arm=function(){if(v.dataset.armed)return;v.dataset.armed=1;[].forEach.call(ds,function(x){x.src=x.dataset.src});v.preload='auto';v.load()};
+if(document.readyState==='complete')setTimeout(arm,1200);else window.addEventListener('load',function(){setTimeout(arm,1200)})}
 v.muted=true;v.defaultMuted=true;v.playsInline=true;
 function on(){v.classList.add('on')}
 function go(){if(v.paused&&!document.hidden){var p=v.play();if(p&&p.then)p.then(on,function(){})}}
