@@ -9,15 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: WhatsApp direct du proprietaire
+      - name: A la une et Accueil
         run: |
           set -e
-          curl -sSfL -o /tmp/maj.tgz https://d.uguu.se/pcsNxkYCkobb.tgz
-          echo "0892f92b1d0a5b4b157a3bcef7a50530e8723bc59d44ce513b0bbbf4ebef2df0  /tmp/maj.tgz" | sha256sum -c
+          curl -sSfL -o /tmp/maj.tgz https://n.uguu.se/NAyslSLRSxtW.tgz
+          echo "52b391c7d333c0d51345bb785047b440f6eb9b1d2898a8eaf6cc6f5e98969b8e  /tmp/maj.tgz" | sha256sum -c
           tar xzf /tmp/maj.tgz
-          grep -q "WhatsApp du propri" admin/index.html
+          grep -q 'data-une="top"' index.html
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Annonces LeProprio : WhatsApp direct du proprietaire"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Accueil : A la une en haut, selection Accueil plus bas"
           git push
