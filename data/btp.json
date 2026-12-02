@@ -1,13 +1,3 @@
 {
- "produits": [
-  {
-   "id": "mx5xuozlnswh",
-   "image": "assets/img/uploads/ciment-jp5-mx5xw95t.jpg",
-   "nom": "CIMENT JP5",
-   "categorie": "CIMENT",
-   "prix": "85 000",
-   "une": true,
-   "accueil": true
-  }
- ]
+ "produits": []
 }
