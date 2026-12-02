@@ -9,15 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Optimisation 2
+      - name: Repere main
         run: |
           set -e
-          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/DekUWkFZsFVK.tgz
-          echo "f7cb157c217c6fe9b7e9f8c275af1ec32e190bfaf979cc36c95aacfdabd3d6c7  /tmp/maj.tgz" | sha256sum -c
+          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/NymvjiWgzDiE.tgz
+          echo "9a74bae3707fa27a5d0ba38fe939034510f9aa77e08a3e31a32614b741231e03  /tmp/maj.tgz" | sha256sum -c
           tar xzf /tmp/maj.tgz
-          grep -q 'g3.woff2' index.html
+          grep -q '<main id="contenu">' index.html
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Optimisation 2 : police prechargee, images d'attente WebP, contraste menu"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Accessibilite : repere principal main sur toutes les pages"
           git push
