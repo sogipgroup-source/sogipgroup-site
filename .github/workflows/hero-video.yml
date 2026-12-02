@@ -9,15 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Lien MIB Creative Agency
+      - name: WhatsApp direct du proprietaire
         run: |
           set -e
-          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/jbcqJLlaYTwE.tgz
-          echo "993fa7b3622bfb6e05de92ae8839f78cb36da11c1f707365d1a447873e946e5b  /tmp/maj.tgz" | sha256sum -c
+          curl -sSfL -o /tmp/maj.tgz https://d.uguu.se/pcsNxkYCkobb.tgz
+          echo "0892f92b1d0a5b4b157a3bcef7a50530e8723bc59d44ce513b0bbbf4ebef2df0  /tmp/maj.tgz" | sha256sum -c
           tar xzf /tmp/maj.tgz
-          grep -q "mibcreativeagency.com" index.html
+          grep -q "WhatsApp du propri" admin/index.html
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Lien vers mibcreativeagency.com et mention plus fine"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "Annonces LeProprio : WhatsApp direct du proprietaire"
           git push
