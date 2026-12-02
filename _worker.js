@@ -75,9 +75,9 @@ const LABELS = {
   nom: 'Nom et prénom', telephone: 'Téléphone', email: 'E-mail', sujet: 'Sujet', message: 'Message', profil: 'Profil',
   transaction: 'Transaction', categorie: 'Catégorie', formule: 'Formule souhaitée', quartier: 'Quartier / ville', besoin: 'Besoin',
   annonce: 'Annonce concernée', motif: 'Motif', organisation: 'Organisation', entreprise: 'Entreprise', type: 'Type', poste: 'Poste souhaité',
-  filiale: 'Expertise', formation: 'Formation', budget: 'Budget', ville: 'Ville', delai: 'Délai', projet: 'Projet', fonction: 'Fonction', pays: 'Pays'
+  prix: 'Prix', devise: 'Devise', chambres: 'Chambres', salons: 'Salons', filiale: 'Expertise', formation: 'Formation', budget: 'Budget', ville: 'Ville', delai: 'Délai', projet: 'Projet', fonction: 'Fonction', pays: 'Pays'
 };
-const MAX_PHOTOS = 8, MAX_IMG = 4 * 1024 * 1024;
+const MAX_PHOTOS = 20, MAX_IMG = 4 * 1024 * 1024;
 
 async function form(req, env, url) {
   let fd;
@@ -96,6 +96,11 @@ async function form(req, env, url) {
     }
     const s = String(v).trim().slice(0, 5000);
     if (s) champs.push([k, s]);
+  }
+  if (champs.some(c => c[0] === 'prix')) {
+    const dv = (champs.find(c => c[0] === 'devise') || [])[1] || 'GNF';
+    champs.forEach(c => { if (c[0] === 'prix') { const d = c[1].replace(/\D/g, ''); c[1] = d ? d.replace(/\B(?=(\d{3})+(?!\d))/g, ' ') : c[1]; } });
+    if (champs.find(c => c[0] === 'devise')) champs.find(c => c[0] === 'devise')[1] = { GNF: 'GNF (franc guinéen)', USD: '$ (dollar)', EUR: '€ (euro)' }[dv] || dv;
   }
   const get = k => (champs.find(c => c[0] === k) || [])[1] || '';
   const annonce = nomForm === 'leproprio-annonce';
@@ -199,6 +204,11 @@ function grille(imgs) {
   return h + '</table>';
 }
 function mailEquipe({ url, rubrique, titre, champs, imgs, annonce, fichiers }) {
+  if (champs.some(c => c[0] === 'prix')) {
+    const dv = (champs.find(c => c[0] === 'devise') || [])[1] || 'GNF';
+    champs.forEach(c => { if (c[0] === 'prix') { const d = c[1].replace(/\D/g, ''); c[1] = d ? d.replace(/\B(?=(\d{3})+(?!\d))/g, ' ') : c[1]; } });
+    if (champs.find(c => c[0] === 'devise')) champs.find(c => c[0] === 'devise')[1] = { GNF: 'GNF (franc guinéen)', USD: '$ (dollar)', EUR: '€ (euro)' }[dv] || dv;
+  }
   const get = k => (champs.find(c => c[0] === k) || [])[1] || '';
   const msg = get('message');
   let corps = annonce

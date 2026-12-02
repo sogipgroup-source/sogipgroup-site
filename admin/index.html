@@ -161,15 +161,16 @@ var PREV={};// local previews of just-uploaded images
 // ---------- collections ----------
 var TYPES=['Résidentiel','Commercial','Industriel','Terrain'];
 var C={
- biens:{file:'data/biens.json',key:'biens',nom:'Annonces LeProprio',one:'annonce',ic:'🏠',title:'titre',sub:function(x){return [x.statut,x.type,x.quartier,x.prix].filter(Boolean).join(' · ')},img:function(x){return (x.photos&&x.photos[0])||x.image},dates:true,
+ biens:{file:'data/biens.json',key:'biens',nom:'Annonces LeProprio',one:'annonce',ic:'🏠',title:'titre',sub:function(x){return [x.statut,x.type,x.quartier,x.prix?(/^[\d ]+$/.test(grp(x.prix))?grp(x.prix)+' '+(x.devise||'GNF'):x.prix):''].filter(Boolean).join(' · ')},img:function(x){return (x.photos&&x.photos[0])||x.image},dates:true,
   lead:"Les annonces s'affichent sur la page LeProprio. Fixez une date de fin : l'annonce disparaît toute seule du site ce jour-là.",
   f:[{k:'titre',l:"Titre de l'annonce",t:'text',req:1,ph:'Ex. Villa 4 chambres avec piscine'},
    {row:[{k:'statut',l:'Transaction',t:'select',o:['À vendre','À louer'],def:'À vendre'},{k:'type',l:'Catégorie',t:'select',o:TYPES,def:'Résidentiel'}]},
-   {row:[{k:'quartier',l:'Quartier / ville',t:'text',req:1,ph:'Ex. Kipé, Ratoma',list:'quartier'},{k:'chambres',l:'Chambres',t:'number',ph:'0'}]},
-   {k:'prix',l:'Prix',t:'text',ph:'Ex. 2 500 000 000 GNF ou 15 000 000 GNF / mois'},
+   {k:'quartier',l:'Quartier / ville',t:'text',req:1,ph:'Ex. Kipé, Ratoma',list:'quartier'},
+   {row:[{k:'chambres',l:'Chambres',t:'number',ph:'0'},{k:'salons',l:'Salons',t:'number',ph:'0'}]},
+   {row:[{k:'prix',l:'Prix',t:'text',ph:'Ex. 15000000 (les espaces se mettent tout seuls)'},{k:'devise',l:'Devise',t:'select',o:['GNF','USD','EUR'],def:'GNF'}]},
    {k:'whatsapp',l:'WhatsApp du propriétaire',t:'text',ph:'Ex. 620 47 90 34',h:"Le bouton WhatsApp de l'annonce mène directement à ce numéro. Laissez vide pour recevoir les messages sur le WhatsApp de SOGIP."},
    {k:'description',l:'Description',t:'textarea',ph:'Surface, nombre de pièces, équipements, environnement, documents disponibles…'},
-   {k:'photos',l:'Photos',t:'photos',max:8,help:'La première photo est la photo principale. Les photos sont automatiquement allégées.'},
+   {k:'photos',l:'Photos',t:'photos',max:20,help:'La première photo est la photo principale. Les photos sont automatiquement allégées.'},
    {k:'_dates',t:'dates',plans:[['1 semaine',7,'d'],['Bronze · 1 mois',1,'m'],['Argent · 3 mois',3,'m'],['Gold · 6 mois',6,'m']]},
    {k:'une',l:'Mettre à la une',t:'toggle',h:"Tout en haut de l'accueil, juste sous la grande image"},{k:'accueil',l:"Afficher sur l'accueil",t:'toggle',h:"Dans la sélection plus bas sur la page d'accueil"},
    {k:'masque',l:'Masquer temporairement',t:'toggle',h:"L'annonce reste enregistrée mais n'apparaît plus sur le site"}]},
@@ -308,12 +309,14 @@ function apiA(path,opt){return token().then(function(t){opt=opt||{};opt.headers=
 function loadPend(){return apiA('').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){PEND=j.annonces||[];refreshNav();return PEND}).catch(function(){PEND=PEND||[];return PEND})}
 function pimg(id,n){var k=id+':'+n;if(PIMG[k])return Promise.resolve(PIMG[k]);return apiA('/'+id+'/photo/'+n).then(function(r){if(!r.ok)throw new Error('Photo indisponible');return r.blob()}).then(function(b){return new Promise(function(res){var fr=new FileReader();fr.onload=function(){PIMG[k]=fr.result;res(fr.result)};fr.readAsDataURL(b)})})}
 function waL(t){var d=String(t||'').replace(/\D/g,'');if(d.indexOf('00')===0)d=d.slice(2);if(d.length===9&&d.charAt(0)==='6')d='224'+d;return d.length>=9?'https://wa.me/'+d:''}
+function grp(s){return String(s==null?'':s).replace(/\d[\d .\u00a0\u202f]*\d|\d/g,function(m){var d=m.replace(/[ .\u00a0\u202f]/g,'');return d.length>3?d.replace(/\B(?=(\d{3})+(?!\d))/g,' '):m})}
+document.addEventListener('input',function(e){var t=e.target;if(t&&t.matches&&t.matches('input[data-k="prix"]')){var v=grp(t.value);if(v!==t.value)t.value=v}});
 function recuesView(){$('#ttl').textContent='Annonces reçues';$('#view').innerHTML='<div class="empty"><div class="spin" style="margin:auto"></div></div>';
  loadPend().then(function(L){
   var h='<p class="lead">Les annonces déposées par les propriétaires sur le site arrivent ici, et dans la boîte e-mail. Contactez l\'annonceur, puis « Vérifier et publier » : vous corrigez la fiche, et l\'annonce passe en ligne. Si l\'annonceur a laissé son e-mail, il est prévenu automatiquement.</p>';
   if(!L.length){$('#view').innerHTML=h+'<div class="empty"><i>📥</i><b>Aucune annonce en attente</b><p style="margin-top:8px">Les nouvelles annonces déposées sur le site apparaîtront ici.</p></div>';return}
   h+=L.map(function(x){var w=waL(x.telephone),ttl=[x.categorie,(x.transaction||'').toLowerCase()].filter(Boolean).join(' ')+(x.quartier?' · '+x.quartier:'');
-   var rows=[['Annonceur',x.nom],['Profil',x.profil],['Téléphone',x.telephone],['E-mail',x.email||'Non renseigné'],['Formule souhaitée',x.formule],['Reçue le',new Date(x.date).toLocaleString('fr-FR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})]].filter(function(r){return r[1]});
+   var rows=[['Annonceur',x.nom],['Profil',x.profil],['Téléphone',x.telephone],['E-mail',x.email||'Non renseigné'],['Prix',x.prix?grp(x.prix)+' '+(/USD|\$/.test(x.devise||'')?'$':/EUR|€/.test(x.devise||'')?'€':'GNF'):''],['Chambres / salons',[x.chambres&&x.chambres+' ch.',x.salons&&x.salons+' salon(s)'].filter(Boolean).join(' · ')],['Formule souhaitée',x.formule],['Reçue le',new Date(x.date).toLocaleString('fr-FR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})]].filter(function(r){return r[1]});
    var ph='';for(var i=0;i<(x.photos||0);i++)ph+='<div class="rph" data-img="'+x.id+':'+i+'"></div>';
    return '<div class="rc"><div class="rch"><span class="badge s-soon" style="position:static">⏳ En attente</span><h5>'+esc(ttl||'Annonce')+'</h5></div>'+(ph?'<div class="rphs">'+ph+'</div>':'<div class="rnoph">Aucune photo envoyée : demandez-en à l\'annonceur.</div>')+
     '<div class="rgrid">'+rows.map(function(r){return '<div><small>'+esc(r[0])+'</small><b>'+esc(r[1])+'</b></div>'}).join('')+'</div>'+(x.message?'<div class="rdesc">'+esc(x.message)+'</div>':'')+
@@ -326,7 +329,7 @@ function recuesView(){$('#ttl').textContent='Annonces reçues';$('#view').innerH
 function publierRecue(x){var n=x.photos||0,paths=[],base=[x.categorie,x.quartier].filter(Boolean).join(' ')||'annonce';busy(n?'Préparation des photos (0/'+n+')…':'Préparation…');
  var p=Promise.resolve();for(var i=0;i<n;i++)(function(i){p=p.then(function(){$('#busyt').textContent='Préparation des photos ('+(i+1)+'/'+n+')…';return pimg(x.id,i).then(function(du){var name='assets/img/uploads/'+slug(base)+'-'+Date.now().toString(36)+'-'+(i+1)+'.jpg';PREV[name]=du;return putFile(name,du.split(',')[1],null,'Photo annonce : '+name).then(function(){paths.push(name)})})})})(i);
  p.then(function(){busy(false);var fm=String(x.formule||''),mo=/Gold/.test(fm)?6:/Argent/.test(fm)?3:1;
-  var pre={titre:[({'Résidentiel':'Logement','Commercial':'Local commercial','Industriel':'Bien industriel','Terrain':'Terrain'})[x.categorie]||'Bien',(x.transaction||'').toLowerCase()].filter(Boolean).join(' ')+(x.quartier?' – '+x.quartier:''),statut:/louer/i.test(x.transaction||'')?'À louer':'À vendre',type:TYPES.indexOf(x.categorie)>=0?x.categorie:'Résidentiel',quartier:x.quartier||'',whatsapp:x.telephone||'',description:x.message||'',photos:paths,debut:TODAY,fin:addMonths(TODAY,mo),_pend:x.id,
+  var pre={titre:[({'Résidentiel':'Logement','Commercial':'Local commercial','Industriel':'Bien industriel','Terrain':'Terrain'})[x.categorie]||'Bien',(x.transaction||'').toLowerCase()].filter(Boolean).join(' ')+(x.quartier?' – '+x.quartier:''),statut:/louer/i.test(x.transaction||'')?'À louer':'À vendre',type:TYPES.indexOf(x.categorie)>=0?x.categorie:'Résidentiel',quartier:x.quartier||'',chambres:x.chambres||'',salons:x.salons||'',prix:grp(x.prix||''),devise:/USD|\$/.test(x.devise||'')?'USD':/EUR|€/.test(x.devise||'')?'EUR':'GNF',whatsapp:x.telephone||'',description:x.message||'',photos:paths,debut:TODAY,fin:addMonths(TODAY,mo),_pend:x.id,
    _info:'📥 Annonce reçue de <b>'+esc(x.nom||'')+'</b> · '+esc(x.telephone||'')+(x.formule?' · formule '+esc(x.formule):'')+'<br>Vérifiez le titre, ajoutez le prix, corrigez la description, puis publiez.'+(x.email?' L\'annonceur sera prévenu par e-mail ('+esc(x.email)+').':' L\'annonceur n\'a pas laissé d\'e-mail : prévenez-le sur WhatsApp.')};
   go('biens');edit('biens',null,pre)}).catch(function(e){busy(false);toast(e.message||'Préparation impossible','err')})}
 function valider(id,x){apiA('/'+id+'/valider',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({titre:x.titre,quartier:x.quartier,photo:x.photos&&x.photos[0]})}).then(function(r){return r.json()}).then(function(j){
