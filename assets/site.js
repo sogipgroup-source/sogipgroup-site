@@ -108,13 +108,15 @@ q('.ytf',ys).innerHTML='<iframe src="'+src+'" title="SOGIP Group sur YouTube" al
 var b=q('.ytbtn',ys);if(R.youtube)b.href=R.youtube;else if(id)b.href='https://www.youtube.com/channel/'+id+'?sub_confirmation=1';else b.style.display='none';ys.hidden=false}
 }).catch(function(){fb(FB)});
 // À la une
-var U=q('[data-une]');if(U){var S=[['data/btp.json','produits','SOGIP BTP','sogip-btp.html#boutique'],['data/energie.json','produits','SOGIP Énergie','sogip-energie.html#boutique'],['data/biens.json','biens','LeProprio','leproprio.html#annonces'],['data/formations.json','formations','SOGIP Academy','sogip-academy.html#formations']];
+var UT=q('[data-une="top"]'),US=q('[data-une="sel"]');if(UT||US){var S=[['data/btp.json','produits','SOGIP BTP','sogip-btp.html#boutique'],['data/energie.json','produits','SOGIP Énergie','sogip-energie.html#boutique'],['data/biens.json','biens','LeProprio','leproprio.html#annonces'],['data/formations.json','formations','SOGIP Academy','sogip-academy.html#formations']];
 Promise.all(S.map(function(s){return fetch(s[0]).then(function(r){return r.json()}).then(function(d){return (d[s[1]]||[]).map(function(x,i){x._f=s[2];x._h=s[3];x._i=i;return x})}).catch(function(){return []})})).then(function(L){
-var all=[].concat.apply([],L);if(!all.length)return;var une=all.filter(function(x){return x.une});if(!une.length)une=L.map(function(l){return l.slice(-3).reverse()}).reduce(function(a,b){return a.concat(b)},[]).slice(0,10);
-q('.utr',U).innerHTML=une.map(function(x){var n=x.nom||x.titre||'',im=x.image?(x.image.indexOf('/')>=0?x.image:'assets/img/'+x.image):'';
+var all=[].concat.apply([],L);if(!all.length)return;var top=all.filter(function(x){return x.une}),sel=all.filter(function(x){return x.accueil&&!x.une});
+if(!sel.length)sel=L.map(function(l){return l.filter(function(x){return !x.une}).slice(-3).reverse()}).reduce(function(a,b){return a.concat(b)},[]).slice(0,10);
+function fill(U,list){if(!U||!list.length)return;q('.utr',U).innerHTML=list.map(function(x){var n=x.nom||x.titre||'',im=x.image||(x.photos&&x.photos[0])||'';if(im&&im.indexOf('/')<0)im='assets/img/'+im;
 return '<a class="uc" href="'+e(x._h)+'"><div class="uim">'+(im?'<img loading="lazy" src="'+e(im)+'" alt="'+e(n)+'">':'<span class="ph">✦</span>')+'<span class="uf">'+e(x._f)+'</span>'+(x.statut?'<span class="ust">'+e(x.statut)+'</span>':'')+'</div><div class="ubd"><h3>'+e(n)+'</h3>'+(x.quartier?'<small>📍 '+e(x.quartier)+'</small>':'')+(x.prix?'<b>'+e(x.prix)+'</b>':'')+'<span class="ugo">Voir →</span></div></a>'}).join('');
 U.hidden=false;var tr=q('.utr',U);q('.up',U).onclick=function(){tr.scrollBy({left:-tr.clientWidth*.8,behavior:'smooth'})};q('.un',U).onclick=function(){tr.scrollBy({left:tr.clientWidth*.8,behavior:'smooth'})};
-var auto=setInterval(function(){if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-5)tr.scrollTo({left:0,behavior:'smooth'});else tr.scrollBy({left:tr.clientWidth*.8,behavior:'smooth'})},5000);tr.addEventListener('pointerdown',function(){clearInterval(auto)})})}
+var auto=setInterval(function(){if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-5)tr.scrollTo({left:0,behavior:'smooth'});else tr.scrollBy({left:tr.clientWidth*.8,behavior:'smooth'})},5000);tr.addEventListener('pointerdown',function(){clearInterval(auto)})}
+fill(UT,top);fill(US,sel)})}
 // contact : sujet présélectionné
 var sj=new URLSearchParams(location.search).get('sujet'),sel=q('select[name=sujet]');if(sj&&sel){var m={devis:'Demande de devis',projet:'Soumettre un projet',partenariat:'Partenariat'}[sj];if(m)sel.value=m}
 })();
