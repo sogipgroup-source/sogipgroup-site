@@ -1,3 +1,21 @@
 {
- "biens": []
+ "biens": [
+  {
+   "id": "mx5wes0qntgz",
+   "statut": "À louer",
+   "type": "Résidentiel",
+   "debut": "2026-12-02",
+   "fin": "2027-01-02",
+   "titre": "Logement à louer – Kipé, Ratoma",
+   "quartier": "Kipé, Ratoma",
+   "description": "Ceci est une annonce TEST envoyée par MIB pour vérifier le système. Vous pouvez la refuser.",
+   "photos": [
+    "assets/img/uploads/residentiel-kipe-ratoma-mx5wen5b-1.jpg",
+    "assets/img/uploads/residentiel-kipe-ratoma-mx5wepoa-2.jpg"
+   ],
+   "chambres": 0,
+   "une": true,
+   "image": "assets/img/uploads/residentiel-kipe-ratoma-mx5wen5b-1.jpg"
+  }
+ ]
 }
