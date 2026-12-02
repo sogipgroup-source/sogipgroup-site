@@ -9,15 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Prix devise et 20 photos
+      - name: LeProprio galerie fiche terrains
         run: |
           set -e
-          curl -sSfL -o /tmp/maj.tgz https://d.uguu.se/JWyfwDtbVBlO.tgz
-          echo "9d95c87fb70dcf00852dde3500e4a795bbb0fed6eda83d5909cbe197faad7581  /tmp/maj.tgz" | sha256sum -c
+          curl -sSfL -o /tmp/maj.tgz https://h.uguu.se/vyRMNPjJCOYe.tgz
+          echo "4ad228c8005df41a28aaff4d5ec450752e1421d673a12c51f89e981e946fa6ec  /tmp/maj.tgz" | sha256sum -c
           tar xzf /tmp/maj.tgz
-          grep -q 'name="devise"' leproprio.html
+          grep -q 'lpOpen' assets/site.js
       - name: Enregistrer
         run: |
           git add -A
-          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "LeProprio : prix avec espaces automatiques, devise, chambres et salons, 20 photos"
+          git diff --cached --quiet || git -c user.name="github-actions" -c user.email="" commit -m "LeProprio : photos a faire defiler, fiche annonce detaillee, partage, terrains"
           git push
