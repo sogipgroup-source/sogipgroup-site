@@ -33,19 +33,13 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname.startsWith('/.netlify/')) return route(req, env, url);
-    return finish(beacon(await route(req, env, url), url), url);
+    return finish(await route(req, env, url), url);
   }
 };
 
-// Statistiques de visites (Cloudflare Web Analytics, sans cookies)
+// Statistiques de visites (Cloudflare Web Analytics, script ajouté automatiquement par Cloudflare Pages)
 const CF_ACCOUNT = 'a230903e1cd46130858ee8946a0a9b2e';
 const CF_SITE = '6cd2b8fe6cfe4e0d86153db2d85015ad';
-const CF_BEACON = '<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "b09e4b87a90a4c0abc64d412597e2acb"}\'></script>';
-function beacon(res, url) {
-  const ct = res.headers.get('Content-Type') || '';
-  if (res.status !== 200 || !ct.includes('text/html') || url.pathname.startsWith('/admin')) return res;
-  return new HTMLRewriter().on('body', { element(e) { e.append(CF_BEACON, { html: true }); } }).transform(res);
-}
 async function stats(env) {
   if (!env.CF_STATS_TOKEN) return json({ error: 'config' }, 503);
   const now = new Date(), deb = new Date(now.getTime() - 30 * 864e5);
