@@ -33,7 +33,10 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname.startsWith('/.netlify/')) return route(req, env, url);
-    return finish(await route(req, env, url), url);
+    const res = finish(await route(req, env, url), url);
+    if (res.status === 200 && env.PRESENCE && !url.pathname.startsWith('/admin') && (res.headers.get('content-type') || '').includes('text/html'))
+      return new HTMLRewriter().on('body', { element(el) { el.append(LIVE_JS, { html: true }); } }).transform(res);
+    return res;
   }
 };
 
@@ -73,22 +76,24 @@ async function stats(env) {
   });
 }
 
-// Visiteurs présents en ce moment : pages chargées dans les 5 dernières minutes (délai Cloudflare d'environ 1 minute)
-async function enDirect(env) {
-  if (!env.CF_STATS_TOKEN) return json({ error: 'config' }, 503);
-  const now = new Date(), d = new Date(now.getTime() - 5 * 6e4);
-  const q = `{ viewer { accounts(filter: {accountTag: "${CF_ACCOUNT}"}) {
-    v: rumPageloadEventsAdaptiveGroups(filter: {siteTag: "${CF_SITE}", datetime_geq: "${d.toISOString()}", datetime_lt: "${now.toISOString()}", requestPath_notlike: "/admin%"}, limit: 50, orderBy: [datetimeMinute_DESC]) { count sum { visits } dimensions { datetimeMinute requestPath countryName deviceType } }
-  } } }`;
-  const r = await fetch('https://api.cloudflare.com/client/v4/graphql', {
-    method: 'POST', headers: { 'Authorization': 'Bearer ' + env.CF_STATS_TOKEN, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ query: q })
-  });
-  const j = await r.json().catch(() => ({}));
-  const a = j && j.data && j.data.viewer && j.data.viewer.accounts && j.data.viewer.accounts[0];
-  if (!a) return json({ error: 'cloudflare', detail: (j.errors || []).map(x => x.message).join(' ; ') }, 502);
-  const L = a.v.map(x => ({ t: x.dimensions.datetimeMinute, p: x.dimensions.requestPath, pays: x.dimensions.countryName, app: x.dimensions.deviceType, vues: x.count, visites: x.sum.visits }));
-  return json({ visiteurs: L.reduce((s, x) => s + x.visites, 0), vues: L.reduce((s, x) => s + x.vues, 0), activite: L, maj: now.toISOString() });
+// Visiteurs en direct : chaque page du site ouvre une connexion vers le service « sogip-direct » (Durable Object).
+// L'admin reçoit la liste à jour à l'arrivée, au changement de page et au départ de chaque visiteur.
+const LIVE_JS = `<script>(function(){if(!window.WebSocket||navigator.webdriver)return;var w,t,n=0;function go(){try{w=new WebSocket((location.protocol=='https:'?'wss://':'ws://')+location.host+'/api/live/ws?p='+encodeURIComponent(location.pathname))}catch(e){return}w.onopen=function(){n=0;t=setInterval(function(){try{w.send('ping')}catch(e){}},25000)};w.onclose=function(){clearInterval(t);if(n++<5)setTimeout(go,3000*n)}}go();addEventListener('pagehide',function(){try{w&&w.close()}catch(e){}})})();</script>`;
+function appareil(ua) { return /iPad|Tablet/i.test(ua) ? 'tablet' : /Mobi|Android|iPhone/i.test(ua) ? 'mobile' : 'desktop'; }
+async function enDirect(req, env, url, role) {
+  if (!env.PRESENCE) return json({ error: 'config' }, 503);
+  if (req.headers.get('Upgrade') !== 'websocket') return json({ error: 'websocket attendu' }, 426);
+  const u = new URL('https://direct/');
+  if (role === 'admin') u.searchParams.set('role', 'admin');
+  else {
+    const cf = req.cf || {};
+    u.searchParams.set('p', (url.searchParams.get('p') || '/').slice(0, 200));
+    u.searchParams.set('c', cf.country || '');
+    u.searchParams.set('v', cf.city || '');
+    u.searchParams.set('d', appareil(req.headers.get('user-agent') || ''));
+  }
+  const stub = env.PRESENCE.get(env.PRESENCE.idFromName('sogip'));
+  return stub.fetch(new Request(u.toString(), req));
 }
 
 async function route(req, env, url) {
@@ -343,9 +348,11 @@ async function api(req, env, url) {
     if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
     return stats(env);
   }
-  if (p[1] === 'direct' && req.method === 'GET') {
-    if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
-    return enDirect(env);
+  if (p[1] === 'live' && p[2] === 'ws') return enDirect(req, env, url, 'visiteur');
+  if (p[1] === 'live' && p[2] === 'admin') {
+    const t = url.searchParams.get('t') || '';
+    if (!(await admin(new Request(req.url, { headers: { authorization: 'Bearer ' + t } })))) return json({ error: 'non autorisé' }, 401);
+    return enDirect(req, env, url, 'admin');
   }
   if (p[1] !== 'annonces') return json({ error: 'introuvable' }, 404);
   if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
