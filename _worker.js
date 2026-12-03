@@ -108,6 +108,7 @@ async function route(req, env, url) {
       return out;
     }
     if (url.pathname.startsWith('/api/')) return api(req, env, url);
+    if (url.pathname.startsWith('/direct/')) return new Response('Introuvable', { status: 404 });
     if (req.method === 'POST' && /^\/merci(\.html)?$/.test(url.pathname)) return form(req, env, url);
     const p = url.pathname.replace(/\.html$/, '');
     if (REDIR[p]) return Response.redirect(url.origin + REDIR[p], 301);
