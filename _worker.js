@@ -73,6 +73,24 @@ async function stats(env) {
   });
 }
 
+// Visiteurs présents en ce moment : pages chargées dans les 5 dernières minutes (délai Cloudflare d'environ 1 minute)
+async function enDirect(env) {
+  if (!env.CF_STATS_TOKEN) return json({ error: 'config' }, 503);
+  const now = new Date(), d = new Date(now.getTime() - 5 * 6e4);
+  const q = `{ viewer { accounts(filter: {accountTag: "${CF_ACCOUNT}"}) {
+    v: rumPageloadEventsAdaptiveGroups(filter: {siteTag: "${CF_SITE}", datetime_geq: "${d.toISOString()}", datetime_lt: "${now.toISOString()}", requestPath_notlike: "/admin%"}, limit: 50, orderBy: [datetimeMinute_DESC]) { count sum { visits } dimensions { datetimeMinute requestPath countryName deviceType } }
+  } } }`;
+  const r = await fetch('https://api.cloudflare.com/client/v4/graphql', {
+    method: 'POST', headers: { 'Authorization': 'Bearer ' + env.CF_STATS_TOKEN, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query: q })
+  });
+  const j = await r.json().catch(() => ({}));
+  const a = j && j.data && j.data.viewer && j.data.viewer.accounts && j.data.viewer.accounts[0];
+  if (!a) return json({ error: 'cloudflare', detail: (j.errors || []).map(x => x.message).join(' ; ') }, 502);
+  const L = a.v.map(x => ({ t: x.dimensions.datetimeMinute, p: x.dimensions.requestPath, pays: x.dimensions.countryName, app: x.dimensions.deviceType, vues: x.count, visites: x.sum.visits }));
+  return json({ visiteurs: L.reduce((s, x) => s + x.visites, 0), vues: L.reduce((s, x) => s + x.vues, 0), activite: L, maj: now.toISOString() });
+}
+
 async function route(req, env, url) {
     if (url.pathname.startsWith('/.netlify/')) {
       const h = new Headers(req.headers);
@@ -324,6 +342,10 @@ async function api(req, env, url) {
   if (p[1] === 'stats' && req.method === 'GET') {
     if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
     return stats(env);
+  }
+  if (p[1] === 'direct' && req.method === 'GET') {
+    if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
+    return enDirect(env);
   }
   if (p[1] !== 'annonces') return json({ error: 'introuvable' }, 404);
   if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
