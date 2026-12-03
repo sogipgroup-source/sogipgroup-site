@@ -43,7 +43,7 @@ const CF_SITE = '6cd2b8fe6cfe4e0d86153db2d85015ad';
 async function stats(env) {
   if (!env.CF_STATS_TOKEN) return json({ error: 'config' }, 503);
   const now = new Date(), deb = new Date(now.getTime() - 30 * 864e5);
-  const f = '{siteTag: $tag, datetime_geq: $s, datetime_leq: $e}';
+  const f = '{siteTag: $tag, datetime_geq: $s, datetime_leq: $e, requestPath_notlike: "/admin%"}';
   const q = `query($acc: String!, $tag: String!, $s: Time!, $e: Time!) { viewer { accounts(filter: {accountTag: $acc}) {
     jours: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 40, orderBy: [date_ASC]) { count sum { visits } dimensions { date } }
     pages: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 8, orderBy: [count_DESC]) { count dimensions { requestPath } }
