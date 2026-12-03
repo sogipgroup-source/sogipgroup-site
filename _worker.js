@@ -33,9 +33,43 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname.startsWith('/.netlify/')) return route(req, env, url);
-    return finish(await route(req, env, url), url);
+    return finish(beacon(await route(req, env, url), url), url);
   }
 };
+
+// Statistiques de visites (Cloudflare Web Analytics, sans cookies)
+const CF_ACCOUNT = 'a230903e1cd46130858ee8946a0a9b2e';
+const CF_SITE = '6cd2b8fe6cfe4e0d86153db2d85015ad';
+const CF_BEACON = '<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "b09e4b87a90a4c0abc64d412597e2acb"}\'></script>';
+function beacon(res, url) {
+  const ct = res.headers.get('Content-Type') || '';
+  if (res.status !== 200 || !ct.includes('text/html') || url.pathname.startsWith('/admin')) return res;
+  return new HTMLRewriter().on('body', { element(e) { e.append(CF_BEACON, { html: true }); } }).transform(res);
+}
+async function stats(env) {
+  if (!env.CF_STATS_TOKEN) return json({ error: 'config' }, 503);
+  const now = new Date(), deb = new Date(now.getTime() - 30 * 864e5);
+  const f = '{siteTag: $tag, datetime_geq: $s, datetime_leq: $e}';
+  const q = `query($acc: String!, $tag: String!, $s: Time!, $e: Time!) { viewer { accounts(filter: {accountTag: $acc}) {
+    jours: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 40, orderBy: [date_ASC]) { count sum { visits } dimensions { date } }
+    pages: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 8, orderBy: [count_DESC]) { count dimensions { requestPath } }
+    pays: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 8, orderBy: [count_DESC]) { count sum { visits } dimensions { countryName } }
+    appareils: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 5, orderBy: [count_DESC]) { count dimensions { deviceType } }
+  } } }`;
+  const r = await fetch('https://api.cloudflare.com/client/v4/graphql', {
+    method: 'POST', headers: { 'Authorization': 'Bearer ' + env.CF_STATS_TOKEN, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query: q, variables: { acc: CF_ACCOUNT, tag: CF_SITE, s: deb.toISOString(), e: now.toISOString() } })
+  });
+  const j = await r.json().catch(() => ({}));
+  const a = j && j.data && j.data.viewer && j.data.viewer.accounts && j.data.viewer.accounts[0];
+  if (!a) return json({ error: 'cloudflare', detail: (j.errors || []).map(x => x.message).join(' ; ') }, 502);
+  return json({
+    jours: a.jours.map(x => ({ d: x.dimensions.date, vues: x.count, visites: x.sum.visits })),
+    pages: a.pages.map(x => ({ p: x.dimensions.requestPath, vues: x.count })),
+    pays: a.pays.map(x => ({ p: x.dimensions.countryName, visites: x.sum.visits })),
+    appareils: a.appareils.map(x => ({ t: x.dimensions.deviceType, vues: x.count }))
+  });
+}
 
 async function route(req, env, url) {
     if (url.pathname.startsWith('/.netlify/')) {
@@ -284,6 +318,10 @@ async function api(req, env, url) {
     if (!v) return json({ error: 'introuvable' }, 404);
     await env.ANNONCES.delete('ok:' + p[2]);
     return json(v);
+  }
+  if (p[1] === 'stats' && req.method === 'GET') {
+    if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
+    return stats(env);
   }
   if (p[1] !== 'annonces') return json({ error: 'introuvable' }, 404);
   if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
