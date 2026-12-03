@@ -255,9 +255,9 @@ function statsView(){$('#ttl').textContent='Statistiques';$('#view').innerHTML='
   var mx=Math.max.apply(null,J.map(function(x){return x.visites}).concat([1]));
   h+='<div class="box"><h4>📈 Visiteurs par jour (30 derniers jours)</h4>'+(J.length?'<div style="display:flex;align-items:flex-end;gap:3px;height:150px;padding-top:10px">'+J.map(function(x){var dt=new Date(x.d);return '<div title="'+dt.toLocaleDateString('fr-FR',{day:'numeric',month:'long'})+' : '+x.visites+' visiteur'+(x.visites>1?'s':'')+'" style="flex:1;min-width:4px;background:linear-gradient(var(--gold2),var(--gold));border-radius:4px 4px 0 0;height:'+Math.max(3,Math.round(x.visites/mx*100))+'%"></div>'}).join('')+'</div>':'<p style="color:var(--mut)">Pas encore de visites enregistrées. Les premiers chiffres apparaissent quelques heures après la mise en route.</p>')+'</div>';
   var lst=function(tt,L,lab,val){return '<div class="box"><h4>'+tt+'</h4>'+(L.length?L.map(function(x){return '<div class="row"><div style="flex:1;min-width:0">'+esc(lab(x))+'</div><b style="color:var(--navy)">'+fm(val(x))+'</b></div>'}).join(''):'<p style="color:var(--mut)">Aucune donnée pour le moment.</p>')+'</div>'};
-  h+=lst('📄 Pages les plus vues',d.pages||[],function(x){var p=x.p.replace(/\.html$/,'');return PAGES[p]||p},function(x){return x.vues});
-  h+=lst('🌍 Pays des visiteurs',d.pays||[],function(x){return PAYS[x.p]||x.p},function(x){return x.visites});
-  h+=lst('📱 Appareils utilisés',d.appareils||[],function(x){return APP[x.t]||x.t},function(x){return x.vues});
+  h+=lst('📄 Pages les plus vues (7 derniers jours)',d.pages||[],function(x){var p=x.p.replace(/\.html$/,'');return PAGES[p]||p},function(x){return x.vues});
+  h+=lst('🌍 Pays des visiteurs (7 derniers jours)',d.pays||[],function(x){return PAYS[x.p]||x.p},function(x){return x.visites});
+  h+=lst('📱 Appareils utilisés (7 derniers jours)',d.appareils||[],function(x){return APP[x.t]||x.t},function(x){return x.vues});
   h+='<p style="color:var(--mut);font-size:13px;margin-top:6px">Chiffres mis à jour en continu · visites mesurées dans le navigateur des visiteurs · sans cookies, dans le respect de la vie privée.</p>';
   $('#view').innerHTML=h}).catch(function(e){$('#view').innerHTML='<div class="empty"><p>'+esc(e.message)+'</p></div>'})}
 function dashView(){$('#ttl').textContent='Tableau de bord';var u=user(),nm=u&&u.user_metadata&&u.user_metadata.full_name||'';
