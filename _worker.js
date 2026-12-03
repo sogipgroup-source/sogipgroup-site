@@ -42,23 +42,31 @@ const CF_ACCOUNT = 'a230903e1cd46130858ee8946a0a9b2e';
 const CF_SITE = '6cd2b8fe6cfe4e0d86153db2d85015ad';
 async function stats(env) {
   if (!env.CF_STATS_TOKEN) return json({ error: 'config' }, 503);
-  const now = new Date(), deb = new Date(now.getTime() - 30 * 864e5);
-  const f = '{siteTag: $tag, datetime_geq: $s, datetime_leq: $e, requestPath_notlike: "/admin%"}';
-  const q = `query($acc: String!, $tag: String!, $s: Time!, $e: Time!) { viewer { accounts(filter: {accountTag: $acc}) {
-    jours: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 40, orderBy: [date_ASC]) { count sum { visits } dimensions { date } }
-    pages: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 8, orderBy: [count_DESC]) { count dimensions { requestPath } }
-    pays: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 8, orderBy: [count_DESC]) { count sum { visits } dimensions { countryName } }
-    appareils: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 5, orderBy: [count_DESC]) { count dimensions { deviceType } }
+  // Les 7 derniers jours sont lus à part : sur 30 jours, Cloudflare n'a pas encore les visites les plus récentes.
+  const now = new Date(), d7 = new Date(now.getTime() - 7 * 864e5), d30 = new Date(now.getTime() - 30 * 864e5);
+  const f = (s, e) => `{siteTag: "${CF_SITE}", datetime_geq: "${s.toISOString()}", datetime_lt: "${e.toISOString()}", requestPath_notlike: "/admin%"}`;
+  const jours = (s, e) => `rumPageloadEventsAdaptiveGroups(filter: ${f(s, e)}, limit: 40, orderBy: [date_ASC]) { count sum { visits } dimensions { date } }`;
+  const q = `{ viewer { accounts(filter: {accountTag: "${CF_ACCOUNT}"}) {
+    ancien: ${jours(d30, d7)}
+    recent: ${jours(d7, now)}
+    pages: rumPageloadEventsAdaptiveGroups(filter: ${f(d7, now)}, limit: 8, orderBy: [count_DESC]) { count dimensions { requestPath } }
+    pays: rumPageloadEventsAdaptiveGroups(filter: ${f(d7, now)}, limit: 8, orderBy: [count_DESC]) { count sum { visits } dimensions { countryName } }
+    appareils: rumPageloadEventsAdaptiveGroups(filter: ${f(d7, now)}, limit: 5, orderBy: [count_DESC]) { count dimensions { deviceType } }
   } } }`;
   const r = await fetch('https://api.cloudflare.com/client/v4/graphql', {
     method: 'POST', headers: { 'Authorization': 'Bearer ' + env.CF_STATS_TOKEN, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ query: q, variables: { acc: CF_ACCOUNT, tag: CF_SITE, s: deb.toISOString(), e: now.toISOString() } })
+    body: JSON.stringify({ query: q })
   });
   const j = await r.json().catch(() => ({}));
   const a = j && j.data && j.data.viewer && j.data.viewer.accounts && j.data.viewer.accounts[0];
   if (!a) return json({ error: 'cloudflare', detail: (j.errors || []).map(x => x.message).join(' ; ') }, 502);
+  const J = {};
+  for (const x of a.ancien.concat(a.recent)) {
+    const k = x.dimensions.date, o = J[k] || (J[k] = { d: k, vues: 0, visites: 0 });
+    o.vues += x.count; o.visites += x.sum.visits;
+  }
   return json({
-    jours: a.jours.map(x => ({ d: x.dimensions.date, vues: x.count, visites: x.sum.visits })),
+    jours: Object.values(J).sort((x, y) => x.d.localeCompare(y.d)),
     pages: a.pages.map(x => ({ p: x.dimensions.requestPath, vues: x.count })),
     pays: a.pays.map(x => ({ p: x.dimensions.countryName, visites: x.sum.visits })),
     appareils: a.appareils.map(x => ({ t: x.dimensions.deviceType, vues: x.count }))
