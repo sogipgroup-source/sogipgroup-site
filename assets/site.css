@@ -572,3 +572,35 @@ footer .credit a{display:inline!important;padding:0!important;margin:0!important
 
 /* V27 : lien actif du menu lisible */
 header a.on,nav.main a.on{color:#8F6716}
+
+/* SOGIP Academy : statuts, calendrier, formateurs */
+.fstat{display:inline-block;align-self:flex-start;width:fit-content;max-width:100%;margin-top:10px;padding:5px 12px;border-radius:30px;font-size:12.5px;font-weight:700;letter-spacing:.2px}
+.st-ok{background:#E6F6EC;color:#1A7F43}
+.st-soon{background:#FFF4DF;color:#9A6A00}
+.st-off{background:#F0F2F5;color:#6B7A8D}
+.fpl{color:#5A6B82;font-size:14px;margin-top:4px}
+.fclosed{font-size:13.5px;font-weight:700;color:#6B7A8D}
+.fwa{display:block;margin-top:12px;font-size:13.5px;color:#1E6FB8;text-decoration:none}
+.fwa:hover{text-decoration:underline}
+.cal{display:flex;flex-direction:column;gap:12px}
+.calr{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid #E6EBF2;border-radius:16px;padding:18px 22px;box-shadow:0 6px 18px rgba(11,37,69,.04)}
+.cald{flex:0 0 220px;font-weight:700;color:#0B2545;font-size:15px}
+.calt{flex:1;min-width:0}
+.calt b{display:block;color:#0B2545;font-size:16.5px}
+.calt small{display:block;color:#5A6B82;margin-top:3px}
+.trn{background:#fff;border:1px solid #E6EBF2;border-radius:20px;padding:26px;text-align:center;box-shadow:0 8px 24px rgba(11,37,69,.05)}
+.trp{width:110px;height:110px;margin:0 auto 18px;border-radius:50%;background:#F0F2F5 center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:40px;color:#9FB0C4}
+.trn h3{font-size:19px;color:#0B2545;margin:0}
+.trt{color:#C9972B;font-weight:600;font-size:14.5px;margin-top:6px}
+.trc{color:#5A6B82;font-size:14.5px;line-height:1.65;margin-top:14px;text-align:left}
+@media(max-width:700px){.calr{flex-direction:column;align-items:flex-start;gap:10px}.cald{flex:none}}
+.ftr{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;padding:10px 12px;background:#F7F9FC;border:1px solid #E6EBF2;border-radius:14px;cursor:pointer;text-align:left;font:inherit;transition:background .15s,border-color .15s}
+.ftr:hover{background:#EEF3FA;border-color:#CFDDEE}
+.ftrp{flex:0 0 42px;height:42px;border-radius:50%;background:#E6EBF2 center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:19px;color:#9FB0C4}
+.ftrn{flex:1;min-width:0}
+.ftrn small{display:block;font-size:11.5px;letter-spacing:.6px;text-transform:uppercase;color:#8A9AAE;font-weight:700}
+.ftrn b{display:block;color:#0B2545;font-size:14.5px;margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ftrv{flex:0 0 auto;font-size:12.5px;font-weight:700;color:#1E6FB8}
+.ftrh{display:flex;align-items:center;gap:18px;margin-top:4px}
+.ftrbig{flex:0 0 86px;height:86px;border-radius:50%;background:#F0F2F5 center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:34px;color:#9FB0C4}
+@media(max-width:480px){.ftrv{display:none}}

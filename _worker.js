@@ -150,6 +150,7 @@ const FORMS = {
   'devis-btp': ['SOGIP BTP', 'Demande de devis'],
   'devis-energie': ['SOGIP Énergie', 'Demande de devis'],
   'academy-demande': ['SOGIP Academy', 'Demande de formation'],
+  'academy-inscription': ['SOGIP Academy', 'Nouvelle inscription'],
   'leproprio-annonce': ['LeProprio', 'Nouvelle annonce à valider'],
   'leproprio-signalement': ['LeProprio', 'Signalement d\'une annonce'],
   'leproprio-accompagnement': ['LeProprio', 'Demande d\'accompagnement'],
@@ -190,7 +191,8 @@ async function form(req, env, url) {
   }
   const get = k => (champs.find(c => c[0] === k) || [])[1] || '';
   const annonce = nomForm === 'leproprio-annonce';
-  const id = annonce ? Date.now().toString(36) + Math.random().toString(36).slice(2, 7) : '';
+  const inscription = nomForm === 'academy-inscription';
+  const id = (annonce || inscription) ? Date.now().toString(36) + Math.random().toString(36).slice(2, 7) : '';
 
   // images (encodées une seule fois)
   const imgs = [];
@@ -208,18 +210,27 @@ async function form(req, env, url) {
     await env.ANNONCES.put('a:' + id, JSON.stringify(rec), ttl);
   }
 
+  // inscription à une formation : conservée pour l'espace admin
+  if (inscription && env.ANNONCES) {
+    const rec = { id, date: new Date().toISOString() };
+    champs.forEach(([k, v]) => { rec[k] = v; });
+    await env.ANNONCES.put('ins:' + id, JSON.stringify(rec), { expirationTtl: 60 * 60 * 24 * 365 });
+  }
+
   const nom = get('nom');
   const sujet = (annonce
     ? 'Nouvelle annonce LeProprio en attente – ' + [get('categorie'), get('transaction').toLowerCase()].filter(Boolean).join(' ') + (get('quartier') ? ' à ' + get('quartier') : '')
-    : titre + ' · ' + rubrique) + (nom ? ' – ' + nom : '');
+    : inscription
+      ? 'Nouvelle inscription – ' + (get('formation') || 'SOGIP Academy')
+      : titre + ' · ' + rubrique) + (nom ? ' – ' + nom : '');
   const html = mailEquipe({ url, rubrique, titre, champs, imgs, annonce, fichiers });
   const att = fichiers.length ? await Promise.all(fichiers.map(async f => ({ b64: b64(await f.arrayBuffer()), type: f.type || 'application/octet-stream', name: f.name || 'fichier' }))) : [];
   const ok = await envoyer({
     type: 'equipe', subject: sujet, html, replyTo: /@/.test(get('email')) ? get('email') : '',
     images: imgs.map(i => ({ b64: i.b64, type: i.type, name: i.name, cid: i.cid })).concat(att)
   });
-  if (!ok && !(annonce && env.ANNONCES)) return echec(url);
-  return Response.redirect(url.origin + '/merci.html' + (annonce ? '?t=annonce' : ''), 303);
+  if (!ok && !((annonce || inscription) && env.ANNONCES)) return echec(url);
+  return Response.redirect(url.origin + '/merci.html' + (annonce ? '?t=annonce' : inscription ? '?t=inscription' : ''), 303);
 }
 
 async function envoyer(payload) {
@@ -354,6 +365,25 @@ async function api(req, env, url) {
     const t = url.searchParams.get('t') || '';
     if (!(await admin(new Request(req.url, { headers: { authorization: 'Bearer ' + t } })))) return json({ error: 'non autorisé' }, 401);
     return enDirect(req, env, url, 'admin');
+  }
+  if (p[1] === 'inscriptions') {
+    if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
+    if (!env.ANNONCES) return json({ error: 'stockage', inscriptions: [] }, 200);
+    const iid = p[2];
+    if (!iid && req.method === 'GET') {
+      const L = [];
+      let cur;
+      do {
+        const r = await env.ANNONCES.list({ prefix: 'ins:', cursor: cur });
+        for (const k of r.keys) { const v = await env.ANNONCES.get(k.name, 'json'); if (v) L.push(v); }
+        cur = r.list_complete ? null : r.cursor;
+      } while (cur);
+      L.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+      return json({ inscriptions: L });
+    }
+    if (!/^[a-z0-9]{6,20}$/.test(iid || '')) return json({ error: 'identifiant' }, 400);
+    if (req.method === 'DELETE') { await env.ANNONCES.delete('ins:' + iid); return json({ ok: true }); }
+    return json({ error: 'méthode' }, 405);
   }
   if (p[1] !== 'annonces') return json({ error: 'introuvable' }, 404);
   if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);

@@ -184,14 +184,24 @@ var C={
  energie:{file:'data/energie.json',key:'produits',nom:'Boutique Soleil Guinée',one:'produit',ic:'☀️',title:'nom',sub:function(x){return [x.categorie,x.prix].filter(Boolean).join(' · ')},img:function(x){return x.image},
   lead:'Panneaux, batteries, onduleurs, kits solaires… : ces produits apparaissent dans la boutique de la page SOGIP Énergie.',
   f:null},
- formations:{file:'data/formations.json',key:'formations',nom:'Formations Academy',one:'formation',ic:'🎓',title:'titre',sub:function(x){return [x.categorie,x.mode,x.duree].filter(Boolean).join(' · ')},img:function(x){return x.image},dates:true,
-  lead:"Catalogue de SOGIP Academy · Cef Conseil. Avec une date de fin (fin des inscriptions), la formation disparaît toute seule.",
+ formations:{file:'data/formations.json',key:'formations',nom:'Formations Academy',one:'formation',ic:'🎓',title:'titre',sub:function(x){return [x.statut,x.categorie,x.mode,x.duree].filter(Boolean).join(' · ')},img:function(x){return x.image},dates:true,
+  lead:"Catalogue de SOGIP Academy · Cef Conseil. Le statut commande le bouton « S'inscrire » du site : sur « Inscriptions ouvertes » les gens peuvent s'inscrire, sur les autres statuts le bouton disparaît. Avec une date de fin, la formation se retire toute seule.",
   f:[{k:'titre',l:'Intitulé de la formation',t:'text',req:1,ph:'Ex. Gestion de projet BTP'},{row:[{k:'categorie',l:'Domaine',t:'text',ph:'Ex. BTP et génie civil',list:'cat'},{k:'mode',l:'Format',t:'select',o:['En ligne','Hybride','Présentiel'],def:'Hybride'}]},
    {row:[{k:'duree',l:'Durée',t:'text',ph:'Ex. 5 jours, 30 heures'},{k:'prix',l:'Prix',t:'text',ph:'Ex. 1 500 000 GNF'}]},
    {k:'session',l:'Prochaine session',t:'text',ph:'Ex. Du 12 au 16 janvier 2027'},
+   {k:'formateur',l:'Formateur',t:'text',ph:'Nom du formateur',list:'formateurs',h:"Ajoutez-le d'abord dans « Nos formateurs » : sa photo et son parcours s'afficheront sur la formation."},
+   {row:[{k:'statut',l:'Statut',t:'select',o:['Prévue','Inscriptions ouvertes','Inscriptions closes','Terminée'],def:'Inscriptions ouvertes'},{k:'places',l:'Places (facultatif)',t:'text',ph:'Ex. 20'}]},
    {k:'desc',l:'Description',t:'textarea',ph:"Objectifs, public visé, programme, attestation ou certificat délivré…"},{k:'image',l:'Photo (facultatif)',t:'photo'},
    {k:'_dates',t:'dates',plans:[['2 semaines',14,'d'],['1 mois',1,'m'],['3 mois',3,'m']],opt:1},
    {k:'une',l:'Mettre à la une',t:'toggle',h:"Tout en haut de l'accueil, juste sous la grande image"},{k:'accueil',l:"Afficher sur l'accueil",t:'toggle',h:"Dans la sélection plus bas sur la page d'accueil"},{k:'masque',l:'Masquer temporairement',t:'toggle'}]},
+ formateurs:{file:'data/formateurs.json',key:'formateurs',nom:'Nos formateurs',one:'formateur',ic:'👩‍🏫',title:'nom',sub:function(x){return [x.titre,x.specialites].filter(Boolean).join(' · ')},img:function(x){return x.photo},
+  lead:"L'équipe pédagogique de SOGIP Academy. Ces profils apparaissent sur la page SOGIP Academy : ils rassurent les futurs apprenants et donnent du crédit au cabinet.",
+  f:[{k:'nom',l:'Nom et prénom',t:'text',req:1,ph:'Ex. Mamadou Diallo'},
+   {k:'titre',l:'Titre ou fonction',t:'text',ph:'Ex. Ingénieur génie civil · 15 ans d\'expérience'},
+   {k:'specialites',l:'Spécialités',t:'text',ph:'Ex. Conduite de chantier, topographie, métré'},
+   {k:'parcours',l:'Parcours',t:'textarea',ph:'Diplômes, expériences marquantes, organismes où il a enseigné…'},
+   {k:'photo',l:'Photo',t:'photo'},
+   {k:'masque',l:'Masquer temporairement',t:'toggle'}]},
  emplois:{file:'data/emplois.json',key:'offres',nom:"Offres d'emploi",one:'offre',ic:'💼',title:'titre',sub:function(x){return [x.filiale,x.contrat,x.lieu].filter(Boolean).join(' · ')},img:null,dates:true,
   lead:"Les offres apparaissent sur la page Recrutement et se retirent automatiquement à la date limite.",
   f:[{k:'titre',l:'Intitulé du poste',t:'text',req:1,ph:'Ex. Conducteur de travaux'},{row:[{k:'filiale',l:'Expertise',t:'select',o:FIL,def:'SOGIP Group'},{k:'contrat',l:'Contrat',t:'select',o:['CDI','CDD','Stage','Prestation','Temps partiel'],def:'CDI'}]},
@@ -207,7 +217,7 @@ var C={
    {k:'lieu',l:'Lieu',t:'text',ph:'Ex. Kaloum, Conakry'},{k:'description',l:'Description',t:'textarea'},{k:'photos',l:'Photos',t:'photos',max:8},{k:'masque',l:'Masquer',t:'toggle'}]}
 };
 C.energie.f=C.btp.f.map(function(x){return x.row?{row:x.row.map(function(y){return Object.assign({},y,y.k==='categorie'?{ph:'Ex. Panneaux, Batteries, Onduleurs'}:{})})}:x});
-var ORDER=['biens','btp','energie','formations','emplois','actualites','realisations'];
+var ORDER=['biens','btp','energie','formations','formateurs','emplois','actualites','realisations'];
 var DATA={},SHA={};
 // ---------- backend ----------
 var ID='/.netlify/identity',SK='sogip_admin_session';
@@ -238,11 +248,11 @@ function confirmBox(t,p,yes){return new Promise(function(res){$('#cft').textCont
 function status(x){if(x.masque)return ['Masqué','s-off'];if(x.debut&&x.debut>TODAY)return ['Programmé · '+fdate(x.debut),'s-prog'];if(x.fin&&x.fin<TODAY)return ['Expiré','s-exp'];if(x.fin&&x.fin<=addDays(TODAY,7))return ['Expire le '+fdate(x.fin),'s-soon'];return ['En ligne','s-on']}
 function live(x){return status(x)[1]==='s-on'||status(x)[1]==='s-soon'}
 // ---------- navigation ----------
-var NAV=[['dash','📊','Tableau de bord'],['stats','📈','Statistiques'],['g','Contenus'],['recues','📥','Annonces reçues'],['biens'],['btp'],['energie'],['formations'],['emplois'],['actualites'],['realisations'],['g','Site'],['textes','✏️','Textes du site'],['reseaux','🔗','Contacts & réseaux'],['aide','❔','Aide']];
+var NAV=[['dash','📊','Tableau de bord'],['stats','📈','Statistiques'],['g','Contenus'],['recues','📥','Annonces reçues'],['inscriptions','🎓','Inscriptions reçues'],['biens'],['btp'],['energie'],['formations'],['formateurs'],['emplois'],['actualites'],['realisations'],['g','Site'],['textes','✏️','Textes du site'],['reseaux','🔗','Contacts & réseaux'],['aide','❔','Aide']];
 var cur='dash';
-function refreshNav(){$('#nav').innerHTML=NAV.map(function(n){if(n[0]==='g')return '<div class="grp">'+n[1]+'</div>';var c=C[n[0]];var ic=c?c.ic:n[1],nm=c?c.nom:n[2];var cnt=c&&DATA[n[0]]?'<span class="cnt">'+DATA[n[0]].filter(live).length+'</span>':(n[0]==='recues'&&PEND&&PEND.length?'<span class="cnt pend">'+PEND.length+'</span>':'');return '<a data-v="'+n[0]+'" class="'+(cur===n[0]?'on':'')+'"><i>'+ic+'</i>'+esc(nm)+cnt+'</a>'}).join('');$$('#nav a').forEach(function(a){a.onclick=function(){go(a.dataset.v)}})}
+function refreshNav(){$('#nav').innerHTML=NAV.map(function(n){if(n[0]==='g')return '<div class="grp">'+n[1]+'</div>';var c=C[n[0]];var ic=c?c.ic:n[1],nm=c?c.nom:n[2];var cnt=c&&DATA[n[0]]?'<span class="cnt">'+DATA[n[0]].filter(live).length+'</span>':(n[0]==='recues'&&PEND&&PEND.length?'<span class="cnt pend">'+PEND.length+'</span>':n[0]==='inscriptions'&&INS&&INS.length?'<span class="cnt pend">'+INS.length+'</span>':'');return '<a data-v="'+n[0]+'" class="'+(cur===n[0]?'on':'')+'"><i>'+ic+'</i>'+esc(nm)+cnt+'</a>'}).join('');$$('#nav a').forEach(function(a){a.onclick=function(){go(a.dataset.v)}})}
 function go(v){cur=v;location.hash=v;$('#side').classList.remove('open');refreshNav();$('#barbtn').innerHTML='';window.scrollTo(0,0);
- if(C[v])return listView(v);if(v==='recues')return recuesView();if(v==='textes')return textesView();if(v==='reseaux')return reseauxView();if(v==='aide')return aideView();if(v==='stats')return statsView();dashView()}
+ if(C[v])return listView(v);if(v==='recues')return recuesView();if(v==='inscriptions')return inscriptionsView();if(v==='textes')return textesView();if(v==='reseaux')return reseauxView();if(v==='aide')return aideView();if(v==='stats')return statsView();dashView()}
 // ---------- dashboard ----------
 var PAGES={'/':'Accueil','/index':'Accueil','/a-propos':'À propos','/leproprio':'LeProprio','/sogip-btp':'SOGIP BTP','/sogip-energie':'SOGIP Énergie','/sogip-academy':'SOGIP Academy','/contact':'Contact','/actualites':'Actualités','/realisations':'Réalisations','/recrutement':'Recrutement','/partenariats':'Partenariats','/investisseurs':'Investisseurs','/documentation':'Documentation'};
 var PAYS={'GN':'Guinée','FR':'France','US':'États-Unis','SN':'Sénégal','CI':"Côte d'Ivoire",'ML':'Mali','CA':'Canada','BE':'Belgique','DE':'Allemagne','GB':'Royaume-Uni','MA':'Maroc','CN':'Chine','SL':'Sierra Leone','LR':'Liberia','ES':'Espagne','IT':'Italie','NL':'Pays-Bas','AE':'Émirats arabes unis','TR':'Turquie'};
@@ -308,6 +318,7 @@ function edit(c,item,pre){var d=C[c],isNew=!item,x=item?JSON.parse(JSON.stringif
  if(pre)Object.assign(x,pre);
  if(c==='biens'&&!x.photos&&x.image)x.photos=[x.image];if(c==='realisations'&&!x.photos&&x.image)x.photos=[x.image];
  var lists={};(DATA[c]||[]).forEach(function(y){['quartier','categorie'].forEach(function(k){if(y[k]){lists[k]=lists[k]||{};lists[k][y[k]]=1}})});
+ (DATA.formateurs||[]).forEach(function(t){if(t.nom){lists.formateurs=lists.formateurs||{};lists.formateurs[t.nom]=1}});
  function field(fl){var v=x[fl.k];var id='f_'+fl.k;
   if(fl.t==='text'||fl.t==='number'||fl.t==='url'||fl.t==='date'){var dl=fl.list&&lists[fl.list==='cat'?'categorie':fl.list]?'<datalist id="dl_'+fl.k+'">'+Object.keys(lists[fl.list==='cat'?'categorie':fl.list]).map(function(o){return '<option value="'+esc(o)+'">'}).join('')+'</datalist>':'';
    return '<div class="f"><label for="'+id+'">'+esc(fl.l)+(fl.req?' *':'')+'</label><input id="'+id+'" data-k="'+fl.k+'" type="'+fl.t+'" value="'+esc(v==null?'':v)+'" placeholder="'+esc(fl.ph||'')+'"'+(dl?' list="dl_'+fl.k+'"':'')+'>'+dl+(fl.h?'<small>'+esc(fl.h)+'</small>':'')+'</div>'}
@@ -365,6 +376,32 @@ function recuesView(){$('#ttl').textContent='Annonces reçues';$('#view').innerH
   $$('[data-ref]').forEach(function(b){b.onclick=function(){var x=L.filter(function(y){return y.id===b.dataset.ref})[0];confirmBox('Refuser cette annonce ?','L\'annonce de '+(x.nom||'cet annonceur')+' sera supprimée. Elle ne sera pas publiée.','Refuser').then(function(ok){if(!ok)return;busy('Suppression…');apiA('/'+x.id,{method:'DELETE'}).then(function(){busy(false);toast('Annonce refusée et supprimée.','ok');recuesView()}).catch(function(e){busy(false);toast('Suppression impossible','err')})})}});
   $$('[data-pub]').forEach(function(b){b.onclick=function(){publierRecue(L.filter(function(y){return y.id===b.dataset.pub})[0])}});
  })}
+var INS=null;
+function apiI(path,opt){return token().then(function(t){opt=opt||{};opt.headers=Object.assign({'Authorization':'Bearer '+t},opt.headers||{});return fetch('/api/inscriptions'+(path||''),opt)})}
+function loadIns(){return apiI('').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){INS=j.inscriptions||[];refreshNav();return INS}).catch(function(){INS=INS||[];return INS})}
+function insCSV(L){var cols=[['date','Reçue le'],['formation','Formation'],['nom','Nom et prénom'],['telephone','Téléphone'],['email','E-mail'],['profession','Profession'],['organisation','Organisation'],['mode','Mode'],['message','Message']];
+ var q=function(v){return '"'+String(v==null?'':v).replace(/"/g,'""')+'"'};
+ var lines=[cols.map(function(c){return q(c[1])}).join(';')];
+ L.forEach(function(x){lines.push(cols.map(function(c){return q(c[0]==='date'?new Date(x.date).toLocaleString('fr-FR'):x[c[0]])}).join(';'))});
+ var blob=new Blob(['﻿'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download='inscriptions-sogip-academy.csv';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
+function inscriptionsView(){$('#ttl').textContent='Inscriptions reçues';$('#view').innerHTML='<div class="empty"><div class="spin" style="margin:auto"></div></div>';
+ loadIns().then(function(L){
+  var h='<p class="lead">Les personnes qui s\'inscrivent à une formation depuis le site arrivent ici, et dans la boîte e-mail. Appelez-les ou écrivez-leur sur WhatsApp pour confirmer leur place.</p>';
+  if(!L.length){$('#view').innerHTML=h+'<div class="empty"><i>🎓</i><b>Aucune inscription pour le moment</b><p style="margin-top:8px">Mettez une formation sur « Inscriptions ouvertes » pour que le bouton apparaisse sur le site.</p></div>';return}
+  var par={};L.forEach(function(x){var f=x.formation||'Sans formation précisée';(par[f]=par[f]||[]).push(x)});
+  h+='<div class="ract" style="margin-bottom:22px"><button class="btn bg bsm" id="insdl">⬇ Télécharger la liste (Excel)</button></div>';
+  h+=Object.keys(par).map(function(f){
+   return '<h4 style="margin:26px 0 12px">'+esc(f)+' <span class="cnt">'+par[f].length+'</span></h4>'+par[f].map(function(x){
+    var w=waL(x.telephone);
+    var rows=[['Téléphone',x.telephone],['E-mail',x.email],['Profession',x.profession],['Organisation',x.organisation],['Mode souhaité',x.mode],['Reçue le',new Date(x.date).toLocaleString('fr-FR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})]].filter(function(r){return r[1]});
+    return '<div class="rc"><div class="rch"><span class="badge s-ok" style="position:static">🎓 Inscription</span><h5>'+esc(x.nom||'Candidat')+'</h5></div>'+
+     '<div class="rgrid">'+rows.map(function(r){return '<div><small>'+esc(r[0])+'</small><b>'+esc(r[1])+'</b></div>'}).join('')+'</div>'+(x.message?'<div class="rdesc">'+esc(x.message)+'</div>':'')+
+     '<div class="ract">'+(w?'<a class="btn bg bsm" href="'+w+'" target="_blank" rel="noopener">💬 WhatsApp</a>':'')+(x.telephone?'<a class="btn bg bsm" href="tel:'+esc(String(x.telephone).replace(/\s/g,''))+'">📞 Appeler</a>':'')+(x.email?'<a class="btn bg bsm" href="mailto:'+esc(x.email)+'">✉️ E-mail</a>':'')+'<button class="btn bd bsm" data-insdel="'+x.id+'">🗑 Retirer</button></div></div>'}).join('')}).join('');
+  $('#view').innerHTML=h;
+  $('#insdl').onclick=function(){insCSV(L)};
+  $$('[data-insdel]').forEach(function(b){b.onclick=function(){var x=L.filter(function(y){return y.id===b.dataset.insdel})[0];confirmBox('Retirer cette inscription ?',(x.nom||'Cette personne')+' sera retirée de la liste. Vous garderez l\'e-mail reçu.','Retirer').then(function(ok){if(!ok)return;busy('Suppression…');apiI('/'+x.id,{method:'DELETE'}).then(function(){busy(false);toast('Inscription retirée.','ok');inscriptionsView()}).catch(function(){busy(false);toast('Suppression impossible','err')})})}});
+ })}
 function publierRecue(x){var n=x.photos||0,paths=[],base=[x.categorie,x.quartier].filter(Boolean).join(' ')||'annonce';busy(n?'Préparation des photos (0/'+n+')…':'Préparation…');
  var p=Promise.resolve();for(var i=0;i<n;i++)(function(i){p=p.then(function(){$('#busyt').textContent='Préparation des photos ('+(i+1)+'/'+n+')…';return pimg(x.id,i).then(function(du){var name='assets/img/uploads/'+slug(base)+'-'+Date.now().toString(36)+'-'+(i+1)+'.jpg';PREV[name]=du;return putFile(name,du.split(',')[1],null,'Photo annonce : '+name).then(function(){paths.push(name)})})})})(i);
  p.then(function(){busy(false);var fm=String(x.formule||''),mo=/Gold/.test(fm)?6:/Argent/.test(fm)?3:1;
@@ -405,8 +442,8 @@ function reseauxView(){$('#ttl').textContent='Contacts & réseaux';$('#view').in
 function aideView(){$('#ttl').textContent='Aide';$('#view').innerHTML='<div class="box" style="margin-top:0"><h4>Comment ça marche ?</h4><ol class="help"><li><b>Ajouter</b> : choisissez une rubrique à gauche (ou en haut via ☰ sur téléphone), puis « ＋ Ajouter ». Remplissez la fiche et appuyez sur <b>Publier</b>.</li><li><b>Photos</b> : appuyez sur « ＋ », choisissez des photos dans votre téléphone. Elles sont allégées automatiquement. La première est la photo principale (★ pour en changer).</li><li><b>Dates</b> : la date de fin retire automatiquement l\'élément du site. Les boutons Bronze, Argent et Gold calculent la date pour vous.</li><li><b>Masquer</b> : retire un élément du site sans le supprimer (rupture de stock, bien réservé…). Appuyez sur « Afficher » pour le remettre.</li><li><b>Délai</b> : après chaque enregistrement, le site se met à jour en 1 minute environ. Actualisez la page du site pour voir le changement.</li><li><b>Textes du site</b> : modifiez un titre ou un paragraphe, puis « Enregistrer les textes ». « ↺ Texte d\'origine » annule une modification.</li><li><b>À la une</b> : cochez « Mettre à la une » pour qu\'un élément apparaisse en vedette sur l\'accueil.</li></ol></div><div class="box"><h4>Besoin d\'aide ?</h4><p style="color:var(--mut);line-height:1.6">Site réalisé par <b>MIB Creative Agency</b>. <a href="https://mibcreativeagency.com" target="_blank" style="color:var(--blue)">mibcreativeagency.com</a></p></div>'}
 // ---------- start ----------
 function start(){$('#login').classList.add('hide');$('#app').classList.remove('hide');var u=user();$('#who').textContent=u?(u.user_metadata&&u.user_metadata.full_name)||u.email:'Mode local';
- refreshNav();busy('Chargement…');Promise.all(ORDER.map(function(c){return load(c).catch(function(){DATA[c]=[]})})).then(function(){busy(false);var h=location.hash.slice(1);go(C[h]||['recues','textes','reseaux','aide','stats'].indexOf(h)>=0?h:'dash');loadPend().then(function(){if(cur==='dash')dashView()})})}
-window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(h&&h!==cur&&(C[h]||['dash','recues','textes','reseaux','aide','stats'].indexOf(h)>=0))go(h)});
+ refreshNav();busy('Chargement…');Promise.all(ORDER.map(function(c){return load(c).catch(function(){DATA[c]=[]})})).then(function(){busy(false);var h=location.hash.slice(1);go(C[h]||['recues','inscriptions','textes','reseaux','aide','stats'].indexOf(h)>=0?h:'dash');loadPend().then(function(){if(cur==='dash')dashView()});loadIns()})}
+window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(h&&h!==cur&&(C[h]||['dash','recues','inscriptions','textes','reseaux','aide','stats'].indexOf(h)>=0))go(h)});
 $('#burger').onclick=function(){$('#side').classList.toggle('open')};
 document.addEventListener('click',function(e){var s=$('#side');if(s.classList.contains('open')&&!s.contains(e.target)&&e.target.id!=='burger')s.classList.remove('open')});
 $('#out').onclick=function(){if(LOCAL)return;clearSess();location.replace('/admin/')};
