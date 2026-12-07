@@ -186,7 +186,7 @@ var C={
   f:null},
  formations:{file:'data/formations.json',key:'formations',nom:'Formations Academy',one:'formation',ic:'🎓',title:'titre',sub:function(x){return [x.type,x.statut,x.categorie,x.duree].filter(Boolean).join(' · ')},img:function(x){return x.image},dates:true,
   lead:"Catalogue de SOGIP Academy · Cef Conseil. Le type range la formation dans l'un des trois onglets du site : permanente, complémentaire ou sur commande. Une formation sur commande n'affiche pas « S'inscrire » mais « Demander une offre ». Le statut commande le bouton « S'inscrire » du site : sur « Inscriptions ouvertes » les gens peuvent s'inscrire, sur les autres statuts le bouton disparaît. Avec une date de fin, la formation se retire toute seule.",
-  f:[{k:'titre',l:'Intitulé de la formation',t:'text',req:1,ph:'Ex. Gestion de projet BTP'},{row:[{k:'type',l:'Type de formation',t:'select',o:['Permanente','Complémentaire','Sur commande'],def:'Permanente',h:"Permanente : cycle long (1 mois minimum) qui revient chaque trimestre. "+"Complémentaire : formation courte, de quelques heures à quelques jours. "+"Sur commande : programme monté pour une entreprise, sur devis — pas d'inscription en ligne."},{k:'rythme',l:'Reprise du cycle (facultatif)',t:'text',ph:'Ex. Nouvelle session tous les 3 mois'}]},{row:[{k:'categorie',l:'Domaine',t:'text',ph:'Ex. BTP et génie civil',list:'cat'},{k:'mode',l:'Format',t:'select',o:['En ligne','Hybride','Présentiel'],def:'Hybride'}]},
+  f:[{k:'titre',l:'Intitulé de la formation',t:'text',req:1,ph:'Ex. Gestion de projet BTP'},{row:[{k:'type',l:'Type de formation',t:'select',o:['Permanente','Complémentaire','Sur commande'],def:'Permanente',h:"Permanente : cycle long (1 mois minimum) qui revient chaque trimestre. "+"Complémentaire : formation courte, de quelques heures à quelques jours. "+"Sur commande : programme monté pour une entreprise, sur devis — pas d'inscription en ligne."},{k:'rythme',l:'Reprise du cycle (facultatif)',t:'text',ph:'Ex. Nouvelle session tous les 3 mois'}]},{row:[{k:'categorie',l:'Département',t:'text',ph:'Choisissez dans la liste ou écrivez-en un nouveau',list:'cat',h:"Les formations s'affichent sur le site regroupées par département."},{k:'mode',l:'Format',t:'select',o:['En ligne','Hybride','Présentiel'],def:'Hybride'}]},
    {row:[{k:'duree',l:'Durée',t:'text',ph:'Ex. 5 jours, 30 heures'},{k:'prix',l:'Prix',t:'text',ph:'Ex. 1 500 000 GNF'}]},
    {k:'session',l:'Prochaine session',t:'text',ph:'Ex. Du 12 au 16 janvier 2027'},
    {k:'formateur',l:'Formateur',t:'text',ph:'Nom du formateur',list:'formateurs',h:"Ajoutez-le d'abord dans « Nos formateurs » : sa photo et son parcours s'afficheront sur la formation."},
@@ -217,6 +217,7 @@ var C={
    {k:'lieu',l:'Lieu',t:'text',ph:'Ex. Kaloum, Conakry'},{k:'description',l:'Description',t:'textarea'},{k:'photos',l:'Photos',t:'photos',max:8},{k:'masque',l:'Masquer',t:'toggle'}]}
 };
 C.energie.f=C.btp.f.map(function(x){return x.row?{row:x.row.map(function(y){return Object.assign({},y,y.k==='categorie'?{ph:'Ex. Panneaux, Batteries, Onduleurs'}:{})})}:x});
+var DEPTS=['Management et ressources humaines','BTP, génie civil et immobilier','Énergie et agriculture','Informatique, intelligence artificielle et numérique','Mines, géologie et industries','Assurance, finance et marchés publics','Logistique, transport et transit'];
 var ORDER=['biens','btp','energie','formations','formateurs','emplois','actualites','realisations'];
 var DATA={},SHA={};
 // ---------- backend ----------
@@ -318,6 +319,7 @@ function edit(c,item,pre){var d=C[c],isNew=!item,x=item?JSON.parse(JSON.stringif
  if(pre)Object.assign(x,pre);
  if(c==='biens'&&!x.photos&&x.image)x.photos=[x.image];if(c==='realisations'&&!x.photos&&x.image)x.photos=[x.image];
  var lists={};(DATA[c]||[]).forEach(function(y){['quartier','categorie'].forEach(function(k){if(y[k]){lists[k]=lists[k]||{};lists[k][y[k]]=1}})});
+ if(c==='formations'){lists.categorie=lists.categorie||{};DEPTS.forEach(function(d){lists.categorie[d]=1})}
  (DATA.formateurs||[]).forEach(function(t){if(t.nom){lists.formateurs=lists.formateurs||{};lists.formateurs[t.nom]=1}});
  function field(fl){var v=x[fl.k];var id='f_'+fl.k;
   if(fl.t==='text'||fl.t==='number'||fl.t==='url'||fl.t==='date'){var dl=fl.list&&lists[fl.list==='cat'?'categorie':fl.list]?'<datalist id="dl_'+fl.k+'">'+Object.keys(lists[fl.list==='cat'?'categorie':fl.list]).map(function(o){return '<option value="'+esc(o)+'">'}).join('')+'</datalist>':'';

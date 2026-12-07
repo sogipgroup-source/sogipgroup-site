@@ -611,3 +611,9 @@ header a.on,nav.main a.on{color:#8F6716}
 .ftype.ft-cmd{background:#FBF3E2;color:#9C7420}
 .fryt{color:#1E6FB8;font-weight:600;font-size:14px;margin-top:8px}
 @media(max-width:520px){.top2 small{margin-left:0;width:100%}}
+/* departements */
+.fdep{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:22px;padding-bottom:10px;border-bottom:2px solid #E2BC62}
+.fdep:first-child{margin-top:0}
+.fdep h3{font-size:22px;color:#0B2446;margin:0}
+.fdep span{font-size:13px;font-weight:600;color:#5A6B82;white-space:nowrap}
+@media(max-width:520px){.fdep h3{font-size:18px}}
