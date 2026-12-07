@@ -623,3 +623,4 @@ header a.on,nav.main a.on{color:#8F6716}
 .catbtn:hover{background:var(--b1,#0B2446);color:#fff;transform:translateY(-1px)}
 .catbtn:disabled{opacity:.75;cursor:wait}
 .catbtn svg{flex:none}
+select.fixe{pointer-events:none;background:#F1F4F8;color:#1E2A3A;font-weight:600;appearance:none;-webkit-appearance:none}
