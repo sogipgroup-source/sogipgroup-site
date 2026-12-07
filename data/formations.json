@@ -15,6 +15,22 @@
    "debut": "2027-01-01",
    "fin": "2027-02-01",
    "une": true
+  },
+  {
+   "id": "mxddkbvmsaql",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "•\tGestion intégrée des projets miniers, de la prospection à l’exploitation",
+   "rythme": "3 mois",
+   "categorie": "Département Mines, Géologie et Géotechnique",
+   "duree": "32 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20",
+   "debut": "2027-01-01",
+   "fin": "2027-01-30",
+   "une": true
   }
  ]
 }
