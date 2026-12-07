@@ -187,7 +187,7 @@ async function form(req, env, url) {
   if (champs.some(c => c[0] === 'prix')) {
     const dv = (champs.find(c => c[0] === 'devise') || [])[1] || 'GNF';
     champs.forEach(c => { if (c[0] === 'prix') { const d = c[1].replace(/\D/g, ''); c[1] = d ? d.replace(/\B(?=(\d{3})+(?!\d))/g, ' ') : c[1]; } });
-    if (champs.find(c => c[0] === 'devise')) champs.find(c => c[0] === 'devise')[1] = { GNF: 'GNF (franc guinéen)', USD: '$ (dollar)', EUR: '€ (euro)' }[dv] || dv;
+    if (champs.find(c => c[0] === 'devise')) champs.find(c => c[0] === 'devise')[1] = { GNF: 'GNF (franc guinéen)', USD: '$ US (dollar américain)', CAD: '$ CA (dollar canadien)', EUR: '€ (euro)' }[dv] || dv;
   }
   const get = k => (champs.find(c => c[0] === k) || [])[1] || '';
   const annonce = nomForm === 'leproprio-annonce';
@@ -304,7 +304,7 @@ function mailEquipe({ url, rubrique, titre, champs, imgs, annonce, fichiers }) {
   if (champs.some(c => c[0] === 'prix')) {
     const dv = (champs.find(c => c[0] === 'devise') || [])[1] || 'GNF';
     champs.forEach(c => { if (c[0] === 'prix') { const d = c[1].replace(/\D/g, ''); c[1] = d ? d.replace(/\B(?=(\d{3})+(?!\d))/g, ' ') : c[1]; } });
-    if (champs.find(c => c[0] === 'devise')) champs.find(c => c[0] === 'devise')[1] = { GNF: 'GNF (franc guinéen)', USD: '$ (dollar)', EUR: '€ (euro)' }[dv] || dv;
+    if (champs.find(c => c[0] === 'devise')) champs.find(c => c[0] === 'devise')[1] = { GNF: 'GNF (franc guinéen)', USD: '$ US (dollar américain)', CAD: '$ CA (dollar canadien)', EUR: '€ (euro)' }[dv] || dv;
   }
   const get = k => (champs.find(c => c[0] === k) || [])[1] || '';
   const msg = get('message');
