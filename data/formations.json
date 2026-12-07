@@ -1,3 +1,20 @@
 {
- "formations": []
+ "formations": [
+  {
+   "id": "mxdd6rgxwrg9",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions closes",
+   "titre": "•\tSuperviseur minier 4.0 : leadership opérationnel et IA appliquée",
+   "rythme": "3 mois",
+   "categorie": "Département Mines, Géologie et Géotechnique",
+   "duree": "32 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20",
+   "debut": "2027-01-01",
+   "fin": "2027-02-01",
+   "une": true
+  }
+ ]
 }
