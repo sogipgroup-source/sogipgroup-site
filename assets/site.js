@@ -2,9 +2,9 @@
 function grp(s){return String(s==null?'':s).replace(/\d[\d .\u00a0\u202f]*\d|\d/g,function(m){var d=m.replace(/[ .\u00a0\u202f]/g,'');return d.length>3?d.replace(/\B(?=(\d{3})+(?!\d))/g,' '):m})}
 function prixAff(x){var v=grp(x.prix);if(!v)return '';return /^[\d ]+$/.test(v)?v+' '+({USD:'$ US',CAD:'$ CA',EUR:'€',XOF:'F CFA'}[x.devise]||'GNF'):v}
 (function(){var of=window.fetch;if(!of)return;var T=new Date().toISOString().slice(0,10);window.__SD={};
-function ok(x){return !(x&&typeof x==='object'&&(x.masque||(x.debut&&x.debut>T)||(x.fin&&x.fin<T)))}
+function ok(x){return !(x&&typeof x==='object'&&(x.masque||(x.debut&&x.debut>T)||(x.fin&&x.fin<T)))}function okF(x){return !(x&&typeof x==='object'&&x.masque)}
 window.fetch=function(u){var p=of.apply(this,arguments);var m=typeof u==='string'&&u.match(/data\/(biens|btp|energie|formations|emplois|actualites|realisations)\.json/);
-if(!m)return p;return p.then(function(r){return r.clone().json().then(function(d){Object.keys(d).forEach(function(k){if(Array.isArray(d[k]))d[k]=d[k].filter(ok)});window.__SD[m[1]]=d;return new Response(JSON.stringify(d),{status:200,headers:{'Content-Type':'application/json'}})}).catch(function(){return r})})}})();
+if(!m)return p;return p.then(function(r){return r.clone().json().then(function(d){Object.keys(d).forEach(function(k){if(Array.isArray(d[k]))d[k]=d[k].filter(m[1]==='formations'?okF:ok)});window.__SD[m[1]]=d;return new Response(JSON.stringify(d),{status:200,headers:{'Content-Type':'application/json'}})}).catch(function(){return r})})}})();
 // liens d'invitation / mot de passe oublié -> espace admin
 if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash)&&location.pathname.indexOf('/admin')!==0)location.replace('/admin/'+location.hash);
 (function(){
