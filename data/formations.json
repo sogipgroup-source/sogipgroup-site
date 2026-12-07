@@ -64,6 +64,22 @@
    "debut": "2027-01-01",
    "fin": "2027-02-01",
    "une": true
+  },
+  {
+   "id": "mxde6w2bjptw",
+   "type": "Permanente",
+   "mode": "Hybride",
+   "statut": "Inscriptions ouvertes",
+   "titre": "•\tSIG et télédétection spatiale — méthodes avancées sous ENVI",
+   "rythme": "3 mois",
+   "categorie": "2. Département HSE, Environnement et Énergies renouvelables",
+   "duree": "32 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20",
+   "debut": "2027-01-01",
+   "fin": "2027-03-01",
+   "une": true
   }
  ]
 }
