@@ -32,7 +32,8 @@
    "fin": "2027-01-30",
    "une": true,
    "accueil": true,
-   "image": "assets/img/uploads/gestion-integree-des-projets-miniers-de--mxdkykw2.jpg"
+   "image": "assets/img/uploads/gestion-integree-des-projets-miniers-de--mxdkykw2.jpg",
+   "masque": true
   },
   {
    "id": "mxde0s172bb3",
