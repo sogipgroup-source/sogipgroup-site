@@ -617,3 +617,9 @@ header a.on,nav.main a.on{color:#8F6716}
 .fdep h3{font-size:22px;color:#0B2446;margin:0}
 .fdep span{font-size:13px;font-weight:600;color:#5A6B82;white-space:nowrap}
 @media(max-width:520px){.fdep h3{font-size:18px}}
+.catdl{display:flex;justify-content:center;margin-top:22px}
+.f-lp .catdl{justify-content:flex-start;margin:4px 0 22px}
+.catbtn{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--b1,#0B2446);background:#fff;color:var(--b1,#0B2446);font:600 15px/1 inherit;font-family:inherit;cursor:pointer;transition:.2s;box-shadow:0 6px 18px rgba(11,36,70,.08)}
+.catbtn:hover{background:var(--b1,#0B2446);color:#fff;transform:translateY(-1px)}
+.catbtn:disabled{opacity:.75;cursor:wait}
+.catbtn svg{flex:none}
