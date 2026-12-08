@@ -575,6 +575,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxes5tttfgte",
+   "type": "Complémentaire",
+   "mode": "Hybride",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Maîtriser ChatGPT au travail",
+   "rythme": "2 jours",
+   "categorie": "INFORMATIQUE, INTELLIGENCE ARTIFICIELLE ET TRANSFORMATION DIGITALE",
+   "duree": "8 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
