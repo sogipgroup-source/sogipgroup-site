@@ -393,6 +393,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxendmxzhs2z",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Gestion des projets BTP et immobiliers",
+   "rythme": "1 mois",
+   "categorie": "BTP, IMMOBILIER ET INGÉNIERIE",
+   "duree": "30 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
