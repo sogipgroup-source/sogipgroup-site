@@ -783,6 +783,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxeszpzmrrpy",
+   "type": "Sur commande",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Superviseur minier 4.0 : leadership opérationnel et IA appliquée",
+   "rythme": "1 mois",
+   "categorie": "MINES, GEOLOGIE ET GEOTECHNIQUE",
+   "duree": "36 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
