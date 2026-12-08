@@ -445,6 +445,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxerblptri5g",
+   "type": "Sur commande",
+   "mode": "Hybride",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Initiation au mandarin, Chinois général, Chinois professionnel",
+   "rythme": "1 mois",
+   "categorie": "LANGUES",
+   "duree": "30 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
