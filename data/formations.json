@@ -146,6 +146,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxele7fk61ok",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Intelligence artificielle appliquée aux entreprises",
+   "rythme": "1 mois",
+   "categorie": "INFORMATIQUE, INTELLIGENCE ARTIFICIELLE ET TRANSFORMATION DIGITALE",
+   "duree": "24 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
