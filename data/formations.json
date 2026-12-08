@@ -757,6 +757,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxesrtapc7t4",
+   "type": "Permanente",
+   "mode": "Hybride",
+   "statut": "Inscriptions ouvertes",
+   "titre": "SketchUp et modélisation 3D",
+   "rythme": "2 jours",
+   "categorie": "BTP, IMMOBILIER ET INGÉNIERIE",
+   "duree": "8 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
