@@ -198,6 +198,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxelj2ha7q7y",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Cybersécurité et gestion des systèmes informatiques",
+   "rythme": "1 mois",
+   "categorie": "INFORMATIQUE, INTELLIGENCE ARTIFICIELLE ET TRANSFORMATION DIGITALE",
+   "duree": "30 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
