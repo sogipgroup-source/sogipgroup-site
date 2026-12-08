@@ -211,6 +211,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxelmzda6rde",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Management et gestion de projets",
+   "rythme": "1 mois",
+   "categorie": "GESTION DE PROJETS, COORDINATION DES PROGRAMMES ET DÉVELOPPEMENT",
+   "duree": "30 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
