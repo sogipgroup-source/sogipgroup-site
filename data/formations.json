@@ -848,6 +848,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxethau2oojl",
+   "type": "Sur commande",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Intelligence artificielle appliquée à la prise de décision managériale",
+   "rythme": "1 mois",
+   "categorie": "MANAGEMENT, LEADERSHIP ET ENTREPRENEURIAT",
+   "duree": "36 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
