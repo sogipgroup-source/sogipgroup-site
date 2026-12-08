@@ -81,6 +81,19 @@
    "debut": "2027-01-01",
    "fin": "2027-03-01",
    "une": true
+  },
+  {
+   "id": "mxel5lvi92bx",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Comptabilité générale et comptabilité informatisée",
+   "rythme": "1 mois",
+   "categorie": "FINANCE, COMPTABILITÉ ET AUDIT",
+   "duree": "36 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
