@@ -510,6 +510,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxervqexvomn",
+   "type": "Complémentaire",
+   "mode": "Au choix (en ligne ou présentiel)",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Préparation d’un Business Plan",
+   "rythme": "3 jours",
+   "categorie": "MANAGEMENT, LEADERSHIP ET ENTREPRENEURIAT",
+   "duree": "12 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
