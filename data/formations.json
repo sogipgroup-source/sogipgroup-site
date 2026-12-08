@@ -900,6 +900,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxeu48pukqjl",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Financement des projets de développement en Afrique",
+   "rythme": "1 mois",
+   "categorie": "FINANCE, AUDIT, MARCHES PUBLICS & GESTION DE PROJETS",
+   "duree": "36 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
