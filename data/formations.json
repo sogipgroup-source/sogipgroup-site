@@ -640,6 +640,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxescmmqu9q2",
+   "type": "Complémentaire",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Reporting professionnel",
+   "rythme": "2 jours",
+   "categorie": "INFORMATIQUE, INTELLIGENCE ARTIFICIELLE ET TRANSFORMATION DIGITALE",
+   "duree": "8 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
