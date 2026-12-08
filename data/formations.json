@@ -484,6 +484,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxerojj4fs8p",
+   "type": "Complémentaire",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Techniques de négociation commerciale",
+   "rythme": "2 jours",
+   "categorie": "MANAGEMENT, LEADERSHIP ET ENTREPRENEURIAT",
+   "duree": "8 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
