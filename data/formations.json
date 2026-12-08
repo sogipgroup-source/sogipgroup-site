@@ -22,9 +22,9 @@
    "mode": "En ligne",
    "statut": "Prévue",
    "titre": "•\tGestion intégrée des projets miniers, de la prospection à l’exploitation",
-   "rythme": "3 mois",
-   "categorie": "Département Mines, Géologie et Géotechnique",
-   "duree": "32 heures",
+   "rythme": "1 mois",
+   "categorie": "MANAGEMENT, LEADERSHIP ET ENTREPRENEURIAT",
+   "duree": "24 heures",
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20",
@@ -32,8 +32,7 @@
    "fin": "2027-01-30",
    "une": true,
    "accueil": true,
-   "image": "assets/img/uploads/gestion-integree-des-projets-miniers-de--mxdkykw2.jpg",
-   "masque": false
+   "image": "assets/img/uploads/gestion-integree-des-projets-miniers-de--mxdkykw2.jpg"
   },
   {
    "id": "mxde0s172bb3",
