@@ -744,6 +744,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxesqu75ipll",
+   "type": "Complémentaire",
+   "mode": "Hybride",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Initiation à Revit",
+   "rythme": "2 jours",
+   "categorie": "BTP, IMMOBILIER ET INGÉNIERIE",
+   "duree": "8 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
