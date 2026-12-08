@@ -263,6 +263,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxelrh1b5g2g",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Planification, logistique et gestion des risques",
+   "rythme": "1 mois",
+   "categorie": "GESTION DE PROJETS, COORDINATION DES PROGRAMMES ET DÉVELOPPEMENT",
+   "duree": "24 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
