@@ -523,6 +523,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxerxfa9qvkd",
+   "type": "Complémentaire",
+   "mode": "Au choix (en ligne ou présentiel)",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Gestion des conflits",
+   "rythme": "2 jours",
+   "categorie": "MANAGEMENT, LEADERSHIP ET ENTREPRENEURIAT",
+   "duree": "8 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
