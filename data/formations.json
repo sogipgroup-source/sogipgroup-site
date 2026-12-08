@@ -666,6 +666,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxesjl6iinp1",
+   "type": "Permanente",
+   "mode": "Hybride",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Initiation au suivi-évaluation",
+   "rythme": "2 jours",
+   "categorie": "GESTION DE PROJETS, COORDINATION DES PROGRAMMES ET DÉVELOPPEMENT",
+   "duree": "8 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
