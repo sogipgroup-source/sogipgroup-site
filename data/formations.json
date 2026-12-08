@@ -250,6 +250,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxelqfixv312",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Gestion des projets financés par les bailleurs",
+   "rythme": "1 mois",
+   "categorie": "GESTION DE PROJETS, COORDINATION DES PROGRAMMES ET DÉVELOPPEMENT",
+   "duree": "30 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
