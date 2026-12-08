@@ -822,6 +822,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxet6el62hx4",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Modélisation 3D appliquée à la géologie minière et à la géotechnique",
+   "rythme": "1 mois",
+   "categorie": "MINES, GEOLOGIE ET GEOTECHNIQUE",
+   "duree": "36 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
