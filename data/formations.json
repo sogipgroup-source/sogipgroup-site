@@ -926,6 +926,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxeucser5dnm",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Intelligence artificielle appliquée au génie civil et à la construction : conception, coûts, planification et maintenance",
+   "rythme": "1 mois",
+   "categorie": "BTP, IMMOBILIER ET INGÉNIERIE",
+   "duree": "36 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
