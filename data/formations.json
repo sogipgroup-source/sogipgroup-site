@@ -835,6 +835,19 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxet77vm6hzs",
+   "type": "Sur commande",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Modélisation 3D avec Surpac, Datamine Studio RM, Surfer, Leapfrog et Rocscience (Phase2, Dips, UnWedge, RS3)",
+   "rythme": "1 mois",
+   "categorie": "MINES, GEOLOGIE ET GEOTECHNIQUE",
+   "duree": "36 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
