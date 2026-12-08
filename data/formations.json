@@ -549,6 +549,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxerziig5wpd",
+   "type": "Permanente",
+   "mode": "Au choix (en ligne ou présentiel)",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Gestion de trésorerie",
+   "rythme": "2 jours",
+   "categorie": "FINANCE, COMPTABILITÉ ET AUDIT",
+   "duree": "10 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
