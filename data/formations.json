@@ -731,6 +731,19 @@
    "prix": "1 000 000 GNF",
    "session": "01 au 02 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxespe6yxl6i",
+   "type": "Complémentaire",
+   "mode": "Hybride",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Perfectionnement AutoCAD",
+   "rythme": "2 jours",
+   "categorie": "BTP, IMMOBILIER ET INGÉNIERIE",
+   "duree": "10 heures",
+   "prix": "1 000 000 GNF",
+   "session": "01 au 02 Janvier 2027",
+   "places": "20"
   }
  ]
 }
