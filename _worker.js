@@ -31,6 +31,7 @@ function finish(res, url) {
 
 export default {
   async fetch(req, env) {
+    {const __u=new URL(req.url);if(__u.hostname==='www.sogipgroup.com'){__u.hostname='sogipgroup.com';return Response.redirect(__u.toString(),301)}}
     const url = new URL(req.url);
     if (url.pathname.startsWith('/.netlify/')) return route(req, env, url);
     const res = finish(await route(req, env, url), url);
