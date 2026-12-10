@@ -216,7 +216,7 @@ var C={
    {k:'lieu',l:'Lieu',t:'text',ph:'Ex. Kaloum, Conakry'},{k:'description',l:'Description',t:'textarea'},{k:'photos',l:'Photos',t:'photos',max:8},{k:'masque',l:'Masquer',t:'toggle'}]}
 };
 C.energie.f=C.btp.f.map(function(x){return x.row?{row:x.row.map(function(y){return Object.assign({},y,y.k==='categorie'?{ph:'Ex. Panneaux, Batteries, Onduleurs'}:{})})}:x});
-var DEPTS=['Management et ressources humaines','BTP, génie civil et immobilier','Énergie et agriculture','Informatique, intelligence artificielle et numérique','Mines, géologie et industries','Assurance, finance et marchés publics','Logistique, transport et transit'];
+var DEPTS=[];
 var ORDER=['biens','btp','energie','formations','formateurs','emplois','actualites','realisations'];
 var DATA={},SHA={};
 // ---------- backend ----------
@@ -299,6 +299,7 @@ function dashView(){$('#ttl').textContent='Tableau de bord';var u=user(),nm=u&&u
 // ---------- list ----------
 var filt={};
 function listView(c){var d=C[c];$('#ttl').textContent=d.nom;$('#barbtn').innerHTML='<button class="btn bp" id="addb">＋ <span>Ajouter '+(d.one==='produit'?'un ':'une ')+d.one+'</span></button>';$('#addb').onclick=function(){edit(c,null)};
+ if(c==='formations'){$('#barbtn').insertAdjacentHTML('afterbegin','<button class="btn bn" id="depb" style="margin-right:8px">🗂 <span>Départements</span></button>');$('#depb').onclick=function(){depView()}}
  var L=DATA[c]||[],f=filt[c]||{q:'',s:'all'};filt[c]=f;
  var chips=[['all','Tout ('+L.length+')'],['on','En ligne'],['soon','Expire bientôt'],['exp','Expirés'],['prog','Programmés'],['off','Masqués']].filter(function(x){return x[0]==='all'||L.some(function(y){return status(y)[1]==='s-'+x[0]})});
  var h='<p class="lead">'+esc(d.lead)+'</p><div class="tools"><input class="search" id="q" placeholder="🔍  Rechercher…" value="'+esc(f.q)+'"></div><div class="chips">'+chips.map(function(x){return '<span class="chip'+(f.s===x[0]?' on':'')+'" data-s="'+x[0]+'">'+x[1]+'</span>'}).join('')+'</div><div id="lst"></div>';
@@ -312,6 +313,22 @@ function listView(c){var d=C[c];$('#ttl').textContent=d.nom;$('#barbtn').innerHT
   $$('[data-h]').forEach(function(b){b.onclick=function(){var id=b.dataset.h,x=find(id);saveColl(c,function(A){return A.map(function(y){if(y.id===id)y.masque=!x.masque;return y})},(x.masque?'Affiche ':'Masque ')+d.one+' : '+x[d.title]).then(function(){listView(c)})}});
   $$('[data-d]').forEach(function(b){b.onclick=function(){var id=b.dataset.d,x=find(id);confirmBox('Supprimer définitivement ?','« '+(x[d.title]||'')+' » sera retiré du site et de l\'administration. Pour le retirer seulement un temps, utilisez plutôt « Masquer ».','Supprimer').then(function(ok){if(ok)saveColl(c,function(A){return A.filter(function(y){return y.id!==id})},'Supprime '+d.one+' : '+x[d.title]).then(function(){listView(c)})})}})}
  function find(id){return L.filter(function(x){return x.id===id})[0]}}
+
+// ---------- gestion des départements (formations) ----------
+function depView(){var c='formations';$('#ttl').textContent='Départements';$('#barbtn').innerHTML='<button class="btn bn" id="backf">← Formations</button>';$('#backf').onclick=function(){listView(c)};
+ var L=DATA[c]||[],D=[],N={};L.forEach(function(x){var k=(x.categorie||'').trim();if(!k)return;if(!(k in N)){N[k]=0;D.push(k)}N[k]++});
+ var h='<p class="lead">Les départements affichés sur le site. Vous pouvez en renommer ou en supprimer. Pour en créer un nouveau, ajoutez une formation et choisissez « Ajouter un autre département ».</p>';
+ if(!D.length)h+='<div class="empty">Aucun département pour le moment.</div>';
+ h+=D.map(function(k,i){return '<div class="dep-row" style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:14px 16px;border:1px solid #e3e8ef;border-radius:12px;margin-bottom:10px;background:#fff"><div style="flex:1;min-width:200px"><b>'+esc(k)+'</b><div class="sub">'+N[k]+' formation'+(N[k]>1?'s':'')+'</div></div><button class="btn bn bsm" data-ren="'+i+'">✏️ Renommer</button><button class="btn bd bsm" data-del="'+i+'">🗑 Supprimer</button><div class="dep-x" id="dx'+i+'" style="flex-basis:100%"></div></div>'}).join('');
+ $('#view').innerHTML=h;
+ $$('[data-ren]').forEach(function(b){b.onclick=function(){var i=+b.dataset.ren,k=D[i],box=$('#dx'+i);box.innerHTML='<div class="f" style="margin-top:8px"><label>Nouveau nom</label><input type="text" id="rn'+i+'" value="'+esc(k)+'"></div><button class="btn bp bsm" id="rok'+i+'">Enregistrer</button> <button class="btn bg bsm" id="rno'+i+'">Annuler</button>';
+  $('#rno'+i).onclick=function(){box.innerHTML=''};$('#rok'+i).onclick=function(){var nv=$('#rn'+i).value.trim();if(!nv||nv===k){box.innerHTML='';return}
+   saveColl(c,function(A){return A.map(function(y){if((y.categorie||'').trim()===k)y.categorie=nv;return y})},'Renomme le département : '+k+' → '+nv).then(depView)}}});
+ $$('[data-del]').forEach(function(b){b.onclick=function(){var i=+b.dataset.del,k=D[i],n=N[k],box=$('#dx'+i),O=D.filter(function(x){return x!==k});
+  box.innerHTML='<div class="f" style="margin-top:8px"><label>Que faire des '+n+' formation'+(n>1?'s':'')+' de ce département ?</label><select id="dm'+i+'">'+O.map(function(o){return '<option value="m:'+esc(o)+'">Les déplacer vers « '+esc(o)+' »</option>'}).join('')+'<option value="del">Les supprimer aussi</option></select></div><button class="btn bd bsm" id="dok'+i+'">Supprimer le département</button> <button class="btn bg bsm" id="dno'+i+'">Annuler</button>';
+  $('#dno'+i).onclick=function(){box.innerHTML=''};$('#dok'+i).onclick=function(){var v=$('#dm'+i).value,mv=v.indexOf('m:')===0?v.slice(2):null;
+   confirmBox('Supprimer « '+k+' » ?',mv?'Ses '+n+' formation'+(n>1?'s':'')+' seront déplacée'+(n>1?'s':'')+' vers « '+mv+' ».':'Le département et ses '+n+' formation'+(n>1?'s':'')+' seront retirés du site et de l\'administration. Cette action est définitive.','Supprimer').then(function(ok){if(!ok)return;
+    saveColl(c,function(A){return mv?A.map(function(y){if((y.categorie||'').trim()===k)y.categorie=mv;return y}):A.filter(function(y){return (y.categorie||'').trim()!==k})},'Supprime le département : '+k+(mv?' (formations déplacées vers '+mv+')':'')).then(depView)})}}})}
 // ---------- edit form ----------
 function edit(c,item,pre){var d=C[c],isNew=!item,x=item?JSON.parse(JSON.stringify(item)):{id:uid()};
  if(isNew){d.f.forEach(function fill(fl){if(fl.row)return fl.row.forEach(fill);if(fl.def!==undefined)x[fl.k]=fl.def==='today'?TODAY:fl.def;if(fl.t==='dates'&&!fl.opt){x.debut=TODAY;x.fin=fl.plans[1]?(fl.plans[1][2]==='m'?addMonths(TODAY,fl.plans[1][1]):addDays(TODAY,fl.plans[1][1])):''}})}
