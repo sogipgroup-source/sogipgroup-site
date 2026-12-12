@@ -51,22 +51,6 @@
    "accueil": true
   },
   {
-   "id": "mxde3vqi2ki0",
-   "type": "Sur commande",
-   "mode": "Hybride",
-   "statut": "Inscriptions ouvertes",
-   "titre": "Leadership et management des équipes",
-   "rythme": "1 mois",
-   "categorie": "AGRICULTURE, AGRO-INDUSTRIE ET DEVELOPPEMENT DURABLE",
-   "duree": "24 heures",
-   "prix": "2 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20",
-   "debut": "2027-01-01",
-   "fin": "2027-02-01",
-   "une": true
-  },
-  {
    "id": "mxde6w2bjptw",
    "type": "Complémentaire",
    "mode": "En ligne",
