@@ -261,6 +261,19 @@
    "prix": "3 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxm3l8s1ofev",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Expertise immobilière",
+   "rythme": "1 mois",
+   "categorie": "Ingénierie, BTP et immobilier",
+   "duree": "24",
+   "prix": "3 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
