@@ -379,8 +379,9 @@
    "categorie": "Management, finance et gestion des projets",
    "duree": "30 heures",
    "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "session": "01 au 30 Mars 2027",
+   "places": "20",
+   "accueil": true
   },
   {
    "id": "mxm3wsu9bw9s",
