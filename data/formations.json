@@ -417,6 +417,19 @@
    "prix": "3 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxm3yedlp6mc",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Pilotage de projets",
+   "rythme": "1 mois",
+   "categorie": "Management, finance et gestion des projets",
+   "duree": "24",
+   "prix": "3 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
