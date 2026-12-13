@@ -1,3 +1,18 @@
 {
- "formations": []
+ "formations": [
+  {
+   "id": "mxm2b2c96vci",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Prévue",
+   "titre": "Intelligence artificielle appliquée aux entreprises",
+   "rythme": "1 mois",
+   "categorie": "Technologies et transformation numérique",
+   "duree": "24",
+   "prix": "3 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20",
+   "accueil": true
+  }
+ ]
 }
