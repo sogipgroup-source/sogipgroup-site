@@ -578,6 +578,18 @@
    "duree": "36 heures",
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027"
+  },
+  {
+   "id": "mxlvh9o1zxyi",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Intelligence artificielle et transformation numérique en santé",
+   "rythme": "1 mois",
+   "categorie": "SANTE, AGRICULTURE, AGRO-INDUSTRIE ET DEVELOPPEMENT DURABLE",
+   "duree": "36 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027"
   }
  ]
 }
