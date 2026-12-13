@@ -66,6 +66,19 @@
    "prix": "3 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxm2zgd3yna7",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Outils numériques",
+   "rythme": "1 mois",
+   "categorie": "Technologies et transformation numérique",
+   "duree": "24",
+   "prix": "3 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
