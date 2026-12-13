@@ -282,14 +282,15 @@
    "id": "mxm3nh98sncp",
    "type": "Permanente",
    "mode": "En ligne",
-   "statut": "Inscriptions ouvertes",
+   "statut": "Prévue",
    "titre": "Agribusiness et valorisation des productions agricoles",
    "rythme": "1 mois",
    "categorie": "Agriculture, agro-industrie et développement durable",
    "duree": "12 heures",
    "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "session": "01 au 30 Mars 2027 - 01 au 30 Juin 2027 - 09 Septembre 2027",
+   "places": "20",
+   "accueil": true
   },
   {
    "id": "mxm3ooi1akjv",
