@@ -287,6 +287,19 @@
    "prix": "3 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxm3nh98sncp",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Agribusiness",
+   "rythme": "1 mois",
+   "categorie": "Agriculture, agro-industrie et développement durable",
+   "duree": "24",
+   "prix": "3 000 000 GNF",
+   "session": "01 au 30 Janvier 2027",
+   "places": "20"
   }
  ]
 }
