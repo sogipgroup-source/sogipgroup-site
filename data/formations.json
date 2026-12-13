@@ -566,6 +566,18 @@
    "prix": "2 000 000 GNF",
    "session": "01 au 30 Janvier 2027",
    "places": "20"
+  },
+  {
+   "id": "mxlvg43auhci",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "statut": "Inscriptions ouvertes",
+   "titre": "Prévention et dépistage précoce des maladies chroniques",
+   "rythme": "1 mois",
+   "categorie": "SANTE, AGRICULTURE, AGRO-INDUSTRIE ET DEVELOPPEMENT DURABLE",
+   "duree": "36 heures",
+   "prix": "2 000 000 GNF",
+   "session": "01 au 30 Janvier 2027"
   }
  ]
 }
