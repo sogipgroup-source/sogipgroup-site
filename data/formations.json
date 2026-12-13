@@ -212,7 +212,8 @@
    "prix": "3 000 000 GNF",
    "session": "Sessions : 01 au 28 Février - 01 au 30 Mai - 01 au 30 Novembre - 01 au 30 Nov 2027",
    "places": "20",
-   "accueil": true
+   "accueil": true,
+   "desc": "Présentation du programme:\n\nCette formation introduit les participants aux méthodes de modélisation numérique et aux processus BIM (Building Information Modeling) appliqués au secteur du bâtiment. Elle permet de comprendre l'exploitation des maquettes numériques, les principes de conception collaborative et les possibilités offertes par les technologies de modélisation 3D dans la conception, la coordination et le suivi des projets de construction.\n\nPublic cible:\n\nArchitectes, ingénieurs en génie civil, techniciens du bâtiment, dessinateurs-projeteurs, conducteurs de travaux, responsables de bureaux d'études, professionnels de la construction et étudiants en architecture et génie civil.\n\nPrincipales caractéristiques\n\n•\tFondamentaux et principes méthodologiques du BIM ;\n•\tInitiation à la modélisation numérique des bâtiments ;\n•\tCréation et exploitation de maquettes 3D ;\n•\tDécouverte des fonctionnalités de Revit et Archicad ;\n•\tCoordination numérique des différents intervenants ;\n•\tApplications pratiques à travers des exercices de modélisation."
   },
   {
    "id": "mxm3i42qbnsb",
