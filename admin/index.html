@@ -373,7 +373,7 @@ function edit(c,item,pre){var d=C[c],isNew=!item,x=item?JSON.parse(JSON.stringif
    if(ps)ps.textContent=pre?"L'affiche s'affiche sur le site avec un bouton de lecture par-dessus. Formats JPG ou PNG.":'Formats JPG ou PNG. La photo est automatiquement allégée pour le site.'}
   var nt=$('#prenote');
   if(pre&&!nt){var h=document.createElement('div');h.id='prenote';h.className='box';h.style.cssText='margin:0 0 16px;background:#FFF8E8;border-color:#F0DFB4';
-   h.innerHTML='<p style="margin:0;color:#6B5518;line-height:1.55;font-size:14px"><b>Formation vidéo</b> — elle reste disponible en permanence sur le site, sans session ni places à gérer. La vidéo ne se dépose pas ici : vous l\'envoyez vous-même sur WhatsApp depuis « Formations achetées » une fois le paiement reçu.</p>';
+   h.innerHTML='<p style="margin:0;color:#6B5518;line-height:1.55;font-size:14px"><b>Formation pré-enregistrée</b> — elle reste disponible en permanence sur le site, sans session ni places à gérer. La vidéo ne se dépose pas ici : vous l\'envoyez vous-même sur WhatsApp depuis « Formations achetées » une fois le paiement reçu.</p>';
    var fb=$('#pbody');fb.insertBefore(h,fb.firstChild)}
   else if(!pre&&nt)nt.remove()}
  var tsel=$('#pbody [data-k="type"]');if(tsel)tsel.addEventListener('change',adapte);adapte();
