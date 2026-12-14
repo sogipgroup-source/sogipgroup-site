@@ -686,3 +686,25 @@ body.depmode main>section:not(.phero):not(#departement):not(.band){display:none!
 .dtile.dsoon:before{background:#D9DEE6}
 .dtile.dsoon h3{color:#3B4C63}
 .dtile h3{text-transform:uppercase;font-size:16px;letter-spacing:.01em}
+/* ===== Formations pré-enregistrées (vidéos) ===== */
+.ftype.ft-pre{background:#FDE9EA;color:#B3272F}
+.fm-pre .fimg{cursor:pointer}
+button.fimg{font:inherit;border:0;padding:0;width:calc(100% + 48px);text-align:left;cursor:pointer}
+.fimg-v:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,20,40,.05) 0%,rgba(7,20,40,.42) 100%);transition:background .25s}
+.fimg-v:hover:after{background:linear-gradient(180deg,rgba(7,20,40,.02) 0%,rgba(7,20,40,.3) 100%)}
+.fplay{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.94);box-shadow:0 10px 30px rgba(7,20,40,.4);display:flex;align-items:center;justify-content:center;transition:transform .25s,background .25s}
+.fplay svg{width:30px;height:30px;color:#0B2545;margin-left:3px}
+.fimg-v:hover .fplay{transform:translate(-50%,-50%) scale(1.09);background:#fff}
+.fimg-v:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.fimg-no{background:linear-gradient(135deg,#0B2545 0%,#15386B 100%);aspect-ratio:16/9;position:relative;display:block;border-radius:20px 20px 0 0;margin:-24px -24px 18px;overflow:hidden}
+.fm-pre .finfo li{color:#3B4C63}
+@media(max-width:680px){.fplay{width:56px;height:56px}.fplay svg{width:25px;height:25px}}
+/* fiche d'achat */
+.achat-head{display:flex;gap:14px;align-items:center;background:#F5F7FA;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:-6px 0 18px}
+.achat-head .ah-ic{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#0B2545;color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px}
+.achat-head b{display:block;color:var(--navy);font-size:15px;line-height:1.35}
+.achat-head small{display:block;color:var(--mut);margin-top:3px;font-size:13px}
+.achat-prix{margin-left:auto;text-align:right;white-space:nowrap}
+.achat-prix span{display:block;font-weight:800;color:var(--gold);font-size:17px}
+.achat-note{background:#FFF8E8;border:1px solid #F0DFB4;border-radius:12px;padding:12px 14px;font-size:13.5px;color:#6B5518;line-height:1.5;margin-bottom:16px}
+@media(max-width:560px){.achat-head{flex-wrap:wrap}.achat-prix{margin-left:0;text-align:left;width:100%}}
