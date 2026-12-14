@@ -185,7 +185,7 @@ var C={
   lead:'Panneaux, batteries, onduleurs, kits solaires… : ces produits apparaissent dans la boutique de la page SOGIP Énergie.',
   f:null},
  formations:{file:'data/formations.json',key:'formations',nom:'Formations Academy',one:'formation',ic:'🎓',title:'titre',sub:function(x){return [x.type,x.statut,x.categorie,x.duree].filter(Boolean).join(' · ')},img:function(x){return x.image},
-  lead:"Catalogue de SOGIP Academy · Cef Conseil. Le type range la formation dans l'un des trois onglets du site : permanente, complémentaire ou sur commande. Une formation sur commande n'affiche pas « S'inscrire » mais « Demander une offre ». Le statut commande le bouton « S'inscrire » du site : sur « Inscriptions ouvertes » les gens peuvent s'inscrire, sur les autres statuts le bouton disparaît. Une formation publiée reste toujours visible sur le site, quel que soit son statut (Prévue, Inscriptions ouvertes…). Pour la retirer du site, utilisez « Masquer temporairement ».",
+  lead:"Catalogue de SOGIP Academy · Cef Conseil. Le type range la formation dans l'un des quatre onglets du site : permanente, complémentaire, pré-enregistrée ou sur commande. Une formation pré-enregistrée affiche le bouton d'achat : elle apparaît en haut du catalogue avec un bouton de lecture sur son affiche, et les commandes arrivent dans la rubrique Formations achetées. Une formation sur commande n'affiche pas « S'inscrire » mais « Demander une offre ». Le statut commande le bouton « S'inscrire » du site : sur « Inscriptions ouvertes » les gens peuvent s'inscrire, sur les autres statuts le bouton disparaît. Une formation publiée reste toujours visible sur le site, quel que soit son statut (Prévue, Inscriptions ouvertes…). Pour la retirer du site, utilisez « Masquer temporairement ».",
   f:[{k:'titre',l:'Intitulé de la formation',t:'text',req:1,ph:'Ex. Gestion de projet BTP'},{row:[{k:'type',l:'Type de formation',t:'select',o:['Permanente','Complémentaire','Pré-enregistrée','Sur commande'],def:'Permanente',h:"Permanente : cycle long (1 mois minimum) qui revient chaque trimestre. "+"Complémentaire : formation courte, de quelques heures à quelques jours. "+"Pré-enregistrée : formation vidéo déjà enregistrée, que le visiteur achète en ligne et que vous lui envoyez sur WhatsApp. Remplissez l'affiche, la durée de la vidéo et le prix ; les champs session, places et statut ne servent pas. "+"Sur commande : programme monté pour une entreprise, sur devis — pas d'inscription en ligne."},{k:'rythme',l:'Reprise du cycle (facultatif)',t:'text',ph:'Ex. Nouvelle session tous les 3 mois'}]},{row:[{k:'categorie',l:'Département',t:'dept'},{k:'mode',l:'Format',t:'select',o:['En ligne','Présentiel','Hybride','Au choix (en ligne ou présentiel)'],def:'En ligne',h:"Le format est imposé à l'apprenant. Choisissez « Au choix » pour le laisser choisir entre en ligne et présentiel."}]},
    {row:[{k:'duree',l:'Durée',t:'text',ph:'Ex. 5 jours, 30 heures'},{k:'prix',l:'Prix',t:'text',ph:'Ex. 1 500 000 GNF'}]},
    {k:'session',l:'Prochaine session',t:'text',ph:'Ex. Du 12 au 16 janvier 2027'},
@@ -361,9 +361,26 @@ function edit(c,item,pre){var d=C[c],isNew=!item,x=item?JSON.parse(JSON.stringif
   draw()});
  $$('[data-plan]').forEach(function(b){b.onclick=function(){var p=b.dataset.plan,st=$('[data-k=debut]').value||TODAY;$('[data-k=debut]').value=st;if(p==='none'){$('[data-k=fin]').value='';return}var n=parseInt(p,10),u=p.slice(-1);$('[data-k=fin]').value=u==='m'?addMonths(st,n):addDays(st,n)}});
  function close(){$('#panel').classList.add('hide');document.body.style.overflow=''}
+ function adapte(){if(c!=='formations')return;var ts=$('#pbody [data-k="type"]');if(!ts)return;var pre=ts.value==='Pré-enregistrée';
+  ['session','places','statut','rythme','formateur','mode'].forEach(function(k){var el=$('#pbody [data-k="'+k+'"]');if(!el)return;var b=el.closest('.f')||el.closest('.tg');if(b)b.style.display=pre?'none':'';
+   var r=b&&b.parentNode&&b.parentNode.classList&&b.parentNode.classList.contains('two')?b.parentNode:null;
+   if(r)r.style.display=[].slice.call(r.children).every(function(ch){return ch.style.display==='none'})?'none':''});
+  var dl=$('#pbody label[for="f_duree"]');if(dl)dl.textContent=pre?'Durée de la vidéo':'Durée';
+  var di=$('#pbody [data-k="duree"]');if(di)di.placeholder=pre?'Ex. 3 h 30 de vidéo':'Ex. 5 jours, 30 heures';
+  var pi=$('#pbody [data-k="prix"]');if(pi)pi.placeholder=pre?'Ex. 450 000 GNF':'Ex. 1 500 000 GNF';
+  var ph=$('#pbody [data-ph="image"]');if(ph&&ph.parentNode){var pl=$('label',ph.parentNode),ps=$('small',ph.parentNode);
+   if(pl)pl.textContent=pre?'Affiche de la formation':'Photo (facultatif)';
+   if(ps)ps.textContent=pre?"L'affiche s'affiche sur le site avec un bouton de lecture par-dessus. Formats JPG ou PNG.":'Formats JPG ou PNG. La photo est automatiquement allégée pour le site.'}
+  var nt=$('#prenote');
+  if(pre&&!nt){var h=document.createElement('div');h.id='prenote';h.className='box';h.style.cssText='margin:0 0 16px;background:#FFF8E8;border-color:#F0DFB4';
+   h.innerHTML='<p style="margin:0;color:#6B5518;line-height:1.55;font-size:14px"><b>Formation vidéo</b> — elle reste disponible en permanence sur le site, sans session ni places à gérer. La vidéo ne se dépose pas ici : vous l\'envoyez vous-même sur WhatsApp depuis « Formations achetées » une fois le paiement reçu.</p>';
+   var fb=$('#pbody');fb.insertBefore(h,fb.firstChild)}
+  else if(!pre&&nt)nt.remove()}
+ var tsel=$('#pbody [data-k="type"]');if(tsel)tsel.addEventListener('change',adapte);adapte();
  $('#pclose').onclick=close;$('#pcan').onclick=close;
  $('#psave').onclick=function(){$$('[data-k]',$('#pbody')).forEach(function(el){var k=el.dataset.k;if(el.type==='checkbox')x[k]=el.checked;else if(el.type==='number')x[k]=el.value===''?0:+el.value;else x[k]=el.value.trim()});
   var miss=[];d.f.forEach(function ck(fl){if(fl.row)return fl.row.forEach(ck);if(fl.req&&!x[fl.k])miss.push(fl.l)});if(miss.length){toast('Merci de remplir : '+miss.join(', '),'err');return}
+  if(c==='formations'&&x.type==='Pré-enregistrée'){x.session='';x.places='';x.rythme='';x.mode='';x.formateur='';x.statut='Inscriptions ouvertes'}
   if(x.debut&&x.fin&&x.fin<x.debut){toast('La date de fin est avant la date de début.','err');return}
   if(x.photos)x.image=x.photos[0]||'';var pend=x._pend;Object.keys(x).forEach(function(k){if(x[k]===''||x[k]===false||k.charAt(0)==='_')delete x[k]});if(!x.id)x.id=uid();
   saveColl(c,function(A){var i=A.map(function(y){return y.id}).indexOf(x.id);if(i>=0)A[i]=x;else A.push(x);return A},(isNew?'Ajoute ':'Modifie ')+d.one+' : '+(x[d.title]||'')).then(function(){close();listView(c);if(pend)valider(pend,x)})}}

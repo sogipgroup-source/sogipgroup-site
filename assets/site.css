@@ -708,3 +708,14 @@ button.fimg{font:inherit;border:0;padding:0;width:calc(100% + 48px);text-align:l
 .achat-prix span{display:block;font-weight:800;color:var(--gold);font-size:17px}
 .achat-note{background:#FFF8E8;border:1px solid #F0DFB4;border-radius:12px;padding:12px 14px;font-size:13.5px;color:#6B5518;line-height:1.5;margin-bottom:16px}
 @media(max-width:560px){.achat-head{flex-wrap:wrap}.achat-prix{margin-left:0;text-align:left;width:100%}}
+/* formations vidéo : mise en avant accueil + catalogue */
+.uim-v{background:linear-gradient(135deg,#0B2545,#15386B)}
+.uim-v:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,20,40,.05),rgba(7,20,40,.34));pointer-events:none}
+.ubg .ust-v,.ust-v{background:#B3272F!important}
+.fplay-s{width:52px;height:52px;box-shadow:0 8px 22px rgba(7,20,40,.45)}
+.fplay-s svg{width:23px;height:23px}
+.uc-v:hover .fplay-s{transform:translate(-50%,-50%) scale(1.09)}
+.fdep-v{border-bottom-color:#B3272F}
+.fdep-v h3{color:#B3272F}
+.fdep .fdep-go{color:var(--mut);font-size:14px;white-space:nowrap}
+@media(max-width:680px){.fplay-s{width:46px;height:46px}.fplay-s svg{width:20px;height:20px}.fdep-v .fdep-go{white-space:normal}}
