@@ -719,3 +719,16 @@ button.fimg{font:inherit;border:0;padding:0;width:calc(100% + 48px);text-align:l
 .fdep-v h3{color:#B3272F}
 .fdep .fdep-go{color:var(--mut);font-size:14px;white-space:nowrap}
 @media(max-width:680px){.fplay-s{width:46px;height:46px}.fplay-s svg{width:20px;height:20px}.fdep-v .fdep-go{white-space:normal}}
+/* Hero accueil mobile : laisser la vidéo respirer sous le texte */
+@media(max-width:760px){
+.hero{padding:132px 0 92px}
+.hero h1.h1s{font-size:31px;line-height:1.14}
+.hero p{font-size:17px;line-height:1.6;margin:20px 0 30px}
+.hero.hvid-on:before{background:linear-gradient(180deg,rgba(6,22,44,.06) 0%,rgba(6,22,44,.12) 13%,rgba(6,22,44,.46) 21%,rgba(6,22,44,.70) 30%,rgba(6,22,44,.80) 52%,rgba(6,22,44,.88) 100%)!important}
+.hero.hvid-on h1,.hero.hvid-on p{text-shadow:0 2px 22px rgba(0,0,0,.72),0 1px 4px rgba(0,0,0,.62)}
+.hero.hvid-on .eyebrow{text-shadow:0 2px 14px rgba(0,0,0,.9),0 1px 3px rgba(0,0,0,.85)}
+}
+/* descriptions de formation : respecter la mise en forme saisie dans l'admin */
+.fm p.fdsc{white-space:pre-line}
+.fm p.fdsc b{color:#1E2A3A;font-weight:700}
+.fm p.fdsc b:not(:first-child){display:inline-block;margin-top:8px}
