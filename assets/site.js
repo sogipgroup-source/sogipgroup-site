@@ -13,7 +13,7 @@ var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){retu
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function fdesc(t){var s=esc(String(t==null?'':t)).replace(/\r\n?/g,'\n').replace(/\n{3,}/g,'\n\n');
  s=s.replace(/\*([^*\n]{1,90})\*/g,'<b>$1</b>');
- s=s.replace(/^[ \t]*([^\n:<*]{2,42}\s*:)/gm,'<b>$1</b>');
+ s=s.replace(/^[ \t]*(?![-–—•·>\d])([^\n:<*]{2,42}\s*:)/gm,'<b>$1</b>');
  return s.trim()}
 // menu mobile
 var b=$('.burger'),m=$('.mnav');if(b&&m){b.onclick=function(){m.classList.add('open')};$('.mnav .x').onclick=function(){m.classList.remove('open')}}
