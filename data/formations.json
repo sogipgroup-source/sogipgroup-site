@@ -494,20 +494,6 @@
    "places": "20",
    "desc": "Explorer l’utilisation de l’IA pour éclairer les décisions de gestion : analyse d’informations, scénarios, tableaux de bord, anticipation des risques et aide à l’arbitrage managérial.",
    "accueil": true
-  },
-  {
-   "id": "mxnn9mfe6lcd",
-   "type": "Pré-enregistrée",
-   "mode": "En ligne",
-   "statut": "Inscriptions ouvertes",
-   "image": "assets/img/uploads/maitrise-excel-mxnncfwo.jpg",
-   "titre": "Maîtrise excel",
-   "categorie": "Technologies et transformation numérique",
-   "duree": "30 min",
-   "prix": "500 000",
-   "desc": "Maîtrise dexcel",
-   "une": true,
-   "accueil": true
   }
  ]
 }
