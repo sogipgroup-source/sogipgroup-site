@@ -732,3 +732,7 @@ button.fimg{font:inherit;border:0;padding:0;width:calc(100% + 48px);text-align:l
 .fm p.fdsc{white-space:pre-line}
 .fm p.fdsc b{color:#1E2A3A;font-weight:700}
 .fm p.fdsc b:not(:first-child){display:inline-block;margin-top:8px}
+/* chapeau du fondateur */
+.fdr .ftitre{font-size:15px;line-height:1.55;color:var(--gold);font-weight:700;letter-spacing:.01em;margin-bottom:18px}
+.fdr .rv>p+p{margin-top:15px}
+@media(max-width:760px){.fdr .ftitre{font-size:14px}}
