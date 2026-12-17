@@ -1,3 +1,25 @@
 {
- "biens": []
+ "biens": [
+  {
+   "id": "mxrrw2tc7buz",
+   "statut": "À vendre",
+   "type": "Commercial",
+   "devise": "GNF",
+   "debut": "2026-12-17",
+   "fin": "2027-06-17",
+   "titre": "Local commercial à vendre – Préfecture de Dubreka sous préfecture de khorira ( gbeinsinken)",
+   "quartier": "Préfecture de Dubreka sous préfecture de khorira ( gbeinsinken)",
+   "chambres": 0,
+   "salons": 0,
+   "surface": "400",
+   "prix": "50 000 000",
+   "whatsapp": "624246160",
+   "description": "Il y'a 3 parsecell 2 coller et une séparé sur un seul ensemble de Plan de lotissement validé non loin de la route nationale",
+   "photos": [
+    "assets/img/uploads/commercial-prefecture-de-dubreka-sous-pr-mxrrvxoz-1.jpg",
+    "assets/img/uploads/commercial-prefecture-de-dubreka-sous-pr-mxrrw0ge-2.jpg"
+   ],
+   "image": "assets/img/uploads/commercial-prefecture-de-dubreka-sous-pr-mxrrvxoz-1.jpg"
+  }
+ ]
 }
