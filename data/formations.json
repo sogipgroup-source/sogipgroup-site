@@ -44,15 +44,15 @@
   {
    "id": "mxm2yoqq8o3t",
    "type": "Sur commande",
-   "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Cybersécurité",
-   "rythme": "1 mois",
+   "mode": "Au choix (en ligne ou présentiel)",
+   "statut": "Prévue",
+   "titre": "TND-08 – Gouvernance des données, bases de données et systèmes décisionnels",
+   "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif : Accompagner les organisations dans la structuration, la gestion, la sécurisation et l'exploitation stratégique de leurs données.\nContenu :\n•\tPrincipes de gouvernance des données.\n•\tOrganisation et structuration des bases de données.\n•\tInitiation et pratique du langage SQL.\n•\tGestion des accès et qualité des données.\n•\tConception de systèmes d'information décisionnels.\n•\tExploitation des données pour le reporting.\n•\tÉtudes de cas institutionnelles et professionnelles.\nPublic cible : Administrateurs de bases de données, responsables informatiques, analystes, cadres des administrations et consultants.\nOutils : PostgreSQL, SQL, Power BI."
   },
   {
    "id": "mxm2zgd3yna7",
