@@ -242,16 +242,19 @@
   },
   {
    "id": "mxm3kbn8nk1f",
-   "type": "Sur commande",
+   "type": "Complémentaire",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Topographie",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "IBI-04 – Claude appliqué à Twinmotion et D5 Render : visualisation architecturale et optimisation des rendus par l'IA",
+   "rythme": "Tous les 3 mois",
    "categorie": "Ingénierie, BTP et immobilier",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "18 heures",
+   "prix": "200",
+   "session": "15 au 20 Janvier 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nDécouvrir les possibilités de Claude dans les workflows de visualisation architecturale avec Twinmotion et D5 Render afin d'améliorer la préparation des scènes, la production des rendus et la productivité des professionnels.\nContenu pédagogique\n1.\tPrésentation de Claude et de l'intelligence artificielle appliquée à la visualisation 3D.\n2.\tPréparation des projets architecturaux pour Twinmotion et D5 Render.\n3.\tUtilisation de Claude pour élaborer des prompts et des scénarios visuels.\n4.\tOptimisation des matériaux, textures, éclairages et ambiances.\n5.\tAssistance à l'organisation des scènes et à la documentation des projets.\n6.\tRéalisation d'un projet pratique de visualisation architecturale.\nLogiciels et outils : Claude, Twinmotion et D5 Render.\nCompétences visées\n•\tUtiliser Claude comme assistant de production.\n•\tPréparer des instructions efficaces pour les rendus.\n•\tAméliorer la présentation des projets architecturaux.\n•\tOptimiser les processus de travail en visualisation 3D.\nPublic cible : architectes, infographistes 3D, dessinateurs-projeteurs, bureaux d'études et promoteurs immobiliers.\nPrérequis : connaissances élémentaires en architecture ou modélisation 3D.\nCertification : CEF - Conseil.",
+   "une": true
   },
   {
    "id": "mxm3l8s1ofev",
