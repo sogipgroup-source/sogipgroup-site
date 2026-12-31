@@ -905,6 +905,21 @@
    "prix": "200",
    "session": "10 au 15 Mars 2027",
    "desc": "Objectif : familiariser les professionnels avec les principales exigences environnementales et sociales des projets financés par les institutions internationales.\nModules\tContenu\tDurée\nM1\tPrincipes des sauvegardes environnementales et sociales\t3 h\nM2\tCadre environnemental et social de la Banque mondiale\t4 h\nM3\tSystème de sauvegardes intégré de la BAD\t3 h\nM4\tNormes de performance IFC\t3 h\nM5\tGestion des parties prenantes et mécanisme de plaintes\t2 h\nM6\tÉtude de cas et exercice pratique\t3 h\nTotal\t\t18 h\nPublic cible : consultants, bureaux d'études, responsables environnementaux, ONG, administrations et coordonnateurs de projets.\nLivrable pédagogique : matrice de conformité environnementale et sociale."
+  },
+  {
+   "id": "mybkyfz2lncc",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "EES-C04 — Sécurité incendie, premiers secours et gestion des situations d'urgence",
+   "rythme": "Tous les 3 mois",
+   "categorie": "Énergie, Environnement Et Santé-Sécurité",
+   "duree": "12 heures",
+   "prix": "150",
+   "session": "20 au 25 Mars 2027",
+   "desc": "Objectif : préparer les participants à prévenir les situations d'urgence et à appliquer les premières mesures de protection et d'intervention.\nModules\tContenu\tDurée\nM1\tIdentification des situations d'urgence\t2 h\nM2\tPrévention et lutte contre les incendies\t3 h\nM3\tPrincipes de premiers secours\t3 h\nM4\tÉvacuation et organisation des secours\t2 h\nM5\tSimulation pratique et évaluation\t2 h\nTotal\t\t12 h\nPublic cible : agents HSE, responsables de sites, chefs d'équipe, personnel industriel, entreprises BTP et minières.\nLivrable pédagogique : exercice de simulation d'urgence et fiche de conduite à tenir.",
+   "une": true
   }
  ]
 }
