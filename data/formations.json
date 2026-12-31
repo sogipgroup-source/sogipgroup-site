@@ -533,15 +533,17 @@
   {
    "id": "mxm44t0ze6vx",
    "type": "Permanente",
-   "mode": "En ligne",
+   "mode": "Hybride",
    "statut": "Inscriptions ouvertes",
-   "titre": "Anglais niveau 3",
-   "rythme": "1 mois",
+   "titre": "LAN-03 – Anglais niveau 3 : communication intermédiaire et professionnelle",
+   "rythme": "Tous les 3 mois",
    "categorie": "Langues",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "01 au 30 Avril 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Niveau : Intermédiaire – B1\nObjectif général\nDévelopper l'autonomie linguistique des participants afin de leur permettre de communiquer efficacement dans des environnements professionnels et internationaux.\nCompétences visées\nLe participant sera capable de :\n•\tParticiper à des conversations plus élaborées.\n•\tPrésenter ses idées et défendre un point de vue.\n•\tComprendre des documents professionnels.\n•\tRédiger des rapports et courriers structurés.\n•\tParticiper à des réunions professionnelles.\n•\tRéaliser une présentation en anglais.\n•\tParticiper à un entretien professionnel.\nContenu pédagogique\nModules\tContenu\tVolume\n1\tPerfectionnement grammatical et vocabulaire\t5 h\n2\tExpression orale et argumentation\t6 h\n3\tCompréhension de documents professionnels\t5 h\n4\tRédaction de courriers, rapports et comptes rendus\t6 h\n5\tPrésentations professionnelles et réunions\t7 h\n6\tNégociation, entretien d'embauche et communication internationale\t7 h\nTotal\t\t36 h\nMéthodes pédagogiques\n•\tÉtudes de cas.\n•\tSimulations de réunions.\n•\tPrésentations individuelles.\n•\tExercices de négociation.\n•\tRédaction professionnelle.\n•\tÉchanges et débats.\nPublic cible :\n Cadres, entrepreneurs, étudiants, responsables de projets et professionnels.\nPrérequis : Avoir validé le niveau 2 ou justifier d'un niveau A2 solide.\nÉvaluation : Épreuve écrite, présentation orale et simulation d'une situation professionnelle."
   },
   {
    "id": "mxmgv5tms7xc",
