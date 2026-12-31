@@ -15,7 +15,7 @@ const SEC = {
   'X-Frame-Options': 'SAMEORIGIN',
   'Referrer-Policy': 'strict-origin-when-cross-origin',
   'Cross-Origin-Opener-Policy': 'same-origin-allow-popups',
-  'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=()',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=(self), payment=()',
   'Content-Security-Policy': "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
 };
 function finish(res, url) {
@@ -162,11 +162,12 @@ const FORMS = {
 };
 const LABELS = {
   nom: 'Nom et prénom', telephone: 'Téléphone', email: 'E-mail', sujet: 'Sujet', message: 'Message', profil: 'Profil',
-  transaction: 'Transaction', categorie: 'Catégorie', formule: 'Formule souhaitée', quartier: 'Quartier / ville', besoin: 'Besoin',
+  transaction: 'Transaction', categorie: 'Catégorie', formule: 'Formule souhaitée', quartier: 'Quartier / ville', gps: 'Localisation', besoin: 'Besoin',
   annonce: 'Annonce concernée', motif: 'Motif', organisation: 'Organisation', entreprise: 'Entreprise', type: 'Type', poste: 'Poste souhaité',
   prix: 'Prix', devise: 'Devise', chambres: 'Chambres', surface: 'Surface (m²)', salons: 'Salons', filiale: 'Expertise', formation: 'Formation', budget: 'Budget', ville: 'Ville', delai: 'Délai', projet: 'Projet', fonction: 'Fonction', pays: 'Pays',
   whatsapp: 'Numéro WhatsApp', paiement: 'Mode de paiement souhaité', montant: 'Montant à régler'
 };
+const GPS = /^-?\d{1,2}(\.\d+)?, ?-?\d{1,3}(\.\d+)?$/;
 const MAX_PHOTOS = 20, MAX_IMG = 4 * 1024 * 1024;
 
 async function form(req, env, url) {
@@ -185,6 +186,7 @@ async function form(req, env, url) {
       continue;
     }
     const s = String(v).trim().slice(0, 5000);
+    if (k === 'gps' && !GPS.test(s)) continue;
     if (s) champs.push([k, s]);
   }
   if (champs.some(c => c[0] === 'prix')) {
@@ -302,6 +304,7 @@ function tableau(champs) {
       let val = esc(v);
       if (k === 'telephone') val = `<a href="tel:${esc(v.replace(/\s/g, ''))}" style="color:${NAVY};font-weight:700;text-decoration:none">${esc(v)}</a>`;
       if (k === 'email') val = `<a href="mailto:${esc(v)}" style="color:${NAVY};font-weight:700;text-decoration:none">${esc(v)}</a>`;
+      if (k === 'gps') val = `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v)}" style="color:${NAVY};font-weight:700">Voir sur la carte</a><br><span style="color:${MUT};font-weight:400">${esc(v)}</span>`;
       return `<tr><td style="padding:11px 0;border-bottom:1px solid ${LINE};color:${MUT};width:40%;padding-right:14px;vertical-align:top">${esc(LABELS[k] || (k.charAt(0).toUpperCase() + k.slice(1)))}</td><td style="padding:11px 0;border-bottom:1px solid ${LINE};font-weight:600;vertical-align:top">${val}</td></tr>`;
     }).join('') + `</table>`;
 }
@@ -359,6 +362,26 @@ async function admin(req) {
   if (!/^Bearer\s+\S+/.test(h)) return false;
   try { const r = await fetch(NETLIFY + '/.netlify/identity/user', { headers: { Authorization: h } }); return r.ok; } catch (e) { return false; }
 }
+// Lien raccourci Google Maps (bouton « Partager ») -> "latitude, longitude". Seules les adresses de Google sont suivies.
+async function lienCarte(u) {
+  const N = '(-?\\d{1,3}\\.\\d+)', court = /^(maps\.app\.goo\.gl|goo\.gl)$/, google = /^((www|maps|consent)\.)?google\.[a-z.]{2,6}$/;
+  const formes = ['!3d' + N + '!4d' + N, '[?&](?:q|ll|query|destination|daddr|center)=(?:loc:)?\\s*' + N + '\\s*,\\s*' + N, '/(?:search|place|dir)/(?:[^/]*/)?' + N + '\\s*,\\s*' + N, '@' + N + ',' + N].map(x => new RegExp(x));
+  try {
+    for (let i = 0; i < 4; i++) {
+      const x = new URL(u);
+      if (x.protocol !== 'https:' || !(court.test(x.hostname) || google.test(x.hostname))) return '';
+      let t = u; try { t = decodeURIComponent(decodeURIComponent(u)); } catch (e) { }
+      t = t.replace(/\+/g, ' ');
+      for (const r of formes) { const m = t.match(r); if (m && Math.abs(m[1]) <= 90 && Math.abs(m[2]) <= 180) return (+m[1]) + ', ' + (+m[2]); }
+      if (!court.test(x.hostname)) return '';
+      const r = await fetch(u, { redirect: 'manual' });
+      const l = r.headers.get('location');
+      if (!l) return '';
+      u = new URL(l, u).toString();
+    }
+  } catch (e) { }
+  return '';
+}
 async function api(req, env, url) {
   const p = url.pathname.split('/').filter(Boolean); // ['api', ...]
   // lecture unique du message de validation par le script d'envoi
@@ -369,6 +392,7 @@ async function api(req, env, url) {
     await env.ANNONCES.delete('ok:' + p[2]);
     return json(v);
   }
+  if (p[1] === 'gps' && req.method === 'GET') return json({ gps: await lienCarte(url.searchParams.get('u') || '') });
   if (p[1] === 'stats' && req.method === 'GET') {
     if (!(await admin(req))) return json({ error: 'non autorisé' }, 401);
     return stats(env);
