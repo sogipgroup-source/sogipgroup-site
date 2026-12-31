@@ -475,15 +475,18 @@
   {
    "id": "mxm3zv228q61",
    "type": "Permanente",
-   "mode": "En ligne",
+   "mode": "Hybride",
    "statut": "Inscriptions ouvertes",
-   "titre": "Anglais niveau 1",
-   "rythme": "1 mois",
+   "titre": "LAN-01 – Anglais niveau 1 : initiation et bases fondamentales",
+   "rythme": "Tous les 3 mois",
    "categorie": "Langues",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "01 au 28 Février 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Durée : 36 heures\nNiveau : Débutant – A1\nObjectif général\nPermettre aux participants d'acquérir les bases fondamentales de la langue anglaise afin de comprendre et de communiquer dans des situations simples de la vie quotidienne.\nCompétences visées\nÀ la fin de la formation, le participant sera capable de :\n•\tSe présenter et présenter une autre personne.\n•\tComprendre et utiliser des expressions courantes.\n•\tPoser des questions simples et y répondre.\n•\tIdentifier les nombres, les dates, les heures et les lieux.\n•\tConstruire des phrases simples.\n•\tParticiper à de courts dialogues.\nContenu pédagogique\nModules\tContenu\tVolume\n1\tAlphabet, prononciation et phonétique de base\t4 h\n2\tSalutations, présentations et expressions courantes\t6 h\n3\tNombres, dates, heures et vocabulaire quotidien\t5 h\n4\tGrammaire élémentaire et construction des phrases\t7 h\n5\tVerbes fondamentaux et présent simple\t6 h\n6\tCompréhension orale et dialogues pratiques\t8 h\nTotal\t\t36 h\nMéthodes pédagogiques\n•\tCours interactifs.\n•\tExercices de prononciation.\n•\tDialogues et jeux de rôle.\n•\tExercices de compréhension orale.\n•\tTravaux individuels et en groupe.\nPublic cible \nDébutants, étudiants, demandeurs d'emploi et professionnels souhaitant acquérir les bases de l'anglais.\nPrérequis : Aucun.\nÉvaluation : Test écrit, compréhension orale et entretien oral élémentaire.",
+   "accueil": true
   },
   {
    "id": "mxm41g5oc9tp",
