@@ -216,16 +216,19 @@
   },
   {
    "id": "mxm3i42qbnsb",
-   "type": "Sur commande",
+   "type": "Complémentaire",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Logiciels professionnels",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "IBI-06 – Claude appliqué à Robot Structural Analysis : assistance intelligente à l'analyse et au dimensionnement des structures",
+   "rythme": "Tous les 3 mois",
    "categorie": "Ingénierie, BTP et immobilier",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "18",
+   "prix": "200",
+   "session": "20 au 25 Février 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nUtiliser Claude comme assistant intelligent dans les processus de modélisation, d'analyse, d'interprétation et de documentation des études structurelles réalisées avec Robot Structural Analysis.\nContenu pédagogique\n1.\tPrésentation de Claude et de l'IA appliquée au calcul des structures.\n2.\tDécouverte de l'environnement Robot Structural Analysis.\n3.\tAssistance à la préparation des modèles structurels.\n4.\tPréparation et vérification des données de calcul.\n5.\tInterprétation des résultats et identification des incohérences.\n6.\tAssistance à la rédaction des notes de calcul et rapports techniques.\n7.\tÉtude pratique d'une structure simple en béton armé.\nLogiciels et outils : Autodesk Robot Structural Analysis et Claude.\nCompétences visées\n•\tComprendre les possibilités de l'IA dans les études structurelles.\n•\tPréparer les modèles et les données de calcul.\n•\tInterpréter les résultats de simulation.\n•\tDocumenter les études techniques.\n•\tAméliorer la productivité des ingénieurs structures.\nPublic cible : ingénieurs en génie civil, ingénieurs structures, bureaux d'études et techniciens spécialisés.\nPrérequis : connaissances en résistance des matériaux et calcul des structures.\nCertification : CEF - Conseil.\nImportant : Claude assiste l'ingénieur mais ne remplace ni les calculs réglementaires, ni la vérification indépendante, ni la validation par un ingénieur qualifié.",
+   "une": true
   },
   {
    "id": "mxm3jnu9ygbw",
