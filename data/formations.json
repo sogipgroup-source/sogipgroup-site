@@ -395,16 +395,19 @@
   },
   {
    "id": "mxm3xvm14tbi",
-   "type": "Sur commande",
+   "type": "Complémentaire",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Gouvernance",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "MGF-04 – Gouvernance, réglementation et régulation des marchés publics",
+   "rythme": "Tous les 3 mois",
    "categorie": "Management, finance et gestion des projets",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "12 heures",
+   "prix": "150",
+   "session": "17Janvier au 20 Janvier 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "marchespublics.ci\nObjectif général\nRenforcer les capacités des acteurs publics et privés en matière de gouvernance, de réglementation, de transparence et de régulation des marchés publics en Guinée.\nCompétences visées\n•\tComprendre le cadre institutionnel de la commande publique.\n•\tIdentifier les responsabilités des acteurs.\n•\tComprendre les différentes étapes de passation.\n•\tAppliquer les principes de transparence et de concurrence.\n•\tIdentifier les risques de non-conformité.\n•\tComprendre les mécanismes de contrôle et de régulation.\nContenu pédagogique\nModules\tVolume\nCadre juridique et institutionnel de la commande publique\t3 h\nProcédures de passation et responsabilités des acteurs\t3 h\nTransparence, éthique et prévention des conflits d'intérêts\t2 h\nContrôle, régulation et gestion des réclamations\t2 h\nÉtudes de cas pratiques\t2 h\nTotal\t12 h\nPublic cible : agents publics, responsables des marchés, autorités contractantes, entreprises, consultants et collectivités territoriales.\nPrérequis : aucun prérequis spécifique.\nOutils : textes réglementaires applicables, dossiers de marchés et études de cas guinéens.",
+   "une": true
   },
   {
    "id": "mxm3yedlp6mc",
