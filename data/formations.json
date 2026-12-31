@@ -525,7 +525,7 @@
   },
   {
    "id": "myb6c9nma5ws",
-   "type": "Permanente",
+   "type": "Complémentaire",
    "mode": "En ligne",
    "devise2": "CAD",
    "statut": "Inscriptions ouvertes",
@@ -537,7 +537,7 @@
    "session": "17 Janvier au 20 Janvier 2027",
    "places": "10",
    "desc": "Contenu de la formation\n•\tPrincipes fondamentaux de la santé et sécurité au travail dans les mines.\n•\tIdentification des dangers et évaluation des risques professionnels.\n•\tPrévention des accidents liés aux engins et équipements miniers.\n•\tPort et contrôle des équipements de protection individuelle (EPI).\n•\tSécurité des opérations de forage, d'extraction et de transport.\n•\tPrévention des risques chimiques, physiques et environnementaux.\n•\tGestion des situations d'urgence et des incidents.\n•\tIntroduction aux systèmes de management HSE et à la culture de sécurité.\nObjectifs pédagogiques\n•\tIdentifier les principaux risques liés aux activités minières.\n•\tAppliquer les mesures de prévention et de protection.\n•\tParticiper aux inspections de sécurité.\n•\tComprendre les procédures d'urgence et de gestion des incidents.\n•\tContribuer à l'amélioration de la culture de sécurité en entreprise.\nPublic cible\n•\tAgents et techniciens des sociétés minières.\n•\tSuperviseurs et chefs d'équipe.\n•\tResponsables HSE et assistants sécurité.\n•\tConducteurs d'engins et opérateurs miniers.\n•\tPersonnel des entreprises de sous-traitance minière.",
-   "accueil": true
+   "une": true
   },
   {
    "id": "myb6h6iljdt9",
