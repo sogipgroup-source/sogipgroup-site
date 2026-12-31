@@ -229,16 +229,19 @@
   },
   {
    "id": "mxm3jnu9ygbw",
-   "type": "Sur commande",
+   "type": "Complémentaire",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Ingénierie",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "IBI-05 – Claude dans Archicad : conception architecturale et optimisation des projets avec l'IA",
+   "rythme": "Tous les 3 mois",
    "categorie": "Ingénierie, BTP et immobilier",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "18 heures",
+   "prix": "200",
+   "session": "10 au 15 Février 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nDécouvrir Claude et ses possibilités dans Archicad pour créer, modifier, documenter et optimiser les projets architecturaux plus rapidement, tout en améliorant l'efficacité du travail grâce à l'intelligence artificielle.\nContenu pédagogique\n1.\tPrésentation de Claude et de ses possibilités pour les architectes.\n2.\tDécouverte de l'environnement Archicad et de ses fonctionnalités.\n3.\tUtilisation de Claude pour assister la conception architecturale.\n4.\tCréation et modification de projets avec l'assistance de l'IA.\n5.\tOptimisation des plans, nomenclatures et documents techniques.\n6.\tAutomatisation de certaines tâches et amélioration de la productivité.\n7.\tRéalisation d'un mini-projet architectural assisté par l'IA.\nLogiciels et outils : Archicad et Claude.\nCompétences visées\n•\tComprendre les possibilités de Claude dans un workflow Archicad.\n•\tRédiger des instructions efficaces pour les tâches architecturales.\n•\tAméliorer la production des documents de projet.\n•\tExploiter l'IA pour gagner du temps dans les opérations répétitives.\nPublic cible : architectes, ingénieurs, dessinateurs-projeteurs, techniciens BTP et étudiants en architecture.\nPrérequis : notions de dessin architectural et utilisation élémentaire de l'informatique.\nCertification : CEF - Conseil.",
+   "une": true
   },
   {
    "id": "mxm3kbn8nk1f",
