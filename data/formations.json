@@ -182,16 +182,19 @@
   },
   {
    "id": "mxm3a1nmdu6z",
-   "type": "Sur commande",
+   "type": "Permanente",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Environnement",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "EES-P02 — Gestion environnementale des projets : EIES, PGES et suivi de conformité",
+   "rythme": "Tous les 3 mois",
    "categorie": "Énergie, Environnement Et Santé-Sécurité",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "15 Février au 15 Mars 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Environnement\n1. Objectif général\nFormer des professionnels capables de participer à la préparation, à la mise en œuvre et au suivi des dispositifs de gestion environnementale et sociale des projets de développement.\n2. Objectifs spécifiques\n•\tComprendre le processus d'une EIES.\n•\tIdentifier les impacts environnementaux et sociaux.\n•\tParticiper à l'élaboration d'un PGES.\n•\tOrganiser le suivi environnemental d'un projet.\n•\tComprendre les exigences réglementaires guinéennes.\n•\tPréparer des rapports de suivi environnemental.\n•\tContribuer à la gestion des plaintes et des parties prenantes.\n3. Contenu pédagogique\nModules\tContenu\tDurée\nM1\tIntroduction à la gestion environnementale des projets\t4 h\nM2\tRéglementation environnementale guinéenne\t4 h\nM3\tMéthodologie des études d'impact environnemental et social\t6 h\nM4\tIdentification et évaluation des impacts\t6 h\nM5\tÉlaboration des plans de gestion environnementale et sociale\t6 h\nM6\tSuivi, contrôle et reporting environnemental\t6 h\nM7\tÉtude de cas : projet minier ou infrastructure\t4 h\nTotal\t\t36 h\n4. Public cible\n•\tIngénieurs et techniciens en environnement.\n•\tConsultants et bureaux d'études.\n•\tResponsables environnementaux.\n•\tCoordonnateurs de projets.\n•\tAgents des administrations publiques.\n•\tEntreprises minières et BTP.\n•\tONG et organisations de développement.\n5. Prérequis\nFormation secondaire, technique ou universitaire. Une connaissance des projets d'infrastructures constitue un avantage.\n6. Outils et référentiels\n•\tRéglementation environnementale guinéenne.\n•\tCadre environnemental et social de la Banque mondiale.\n•\tSystème de sauvegardes intégré de la BAD.\n•\tNormes de performance de l'IFC.\n•\tQGIS pour l'initiation à la cartographie environnementale.\n7. Évaluation\n•\tAnalyse d'un projet.\n•\tIdentification des impacts.\n•\tÉlaboration d'une matrice de suivi.\n•\tPréparation d'un extrait de PGES.\n8. Compétence professionnelle visée\nParticiper à la gestion environnementale et sociale d'un projet, de sa préparation à son suivi opérationnel.",
+   "accueil": true
   },
   {
    "id": "mxm3bad1rw0e",
