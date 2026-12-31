@@ -169,16 +169,19 @@
   },
   {
    "id": "mxm395h9exog",
-   "type": "Sur commande",
+   "type": "Permanente",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Energies renouvelables",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "EES-P03 — Installation, dimensionnement et maintenance des systèmes solaires photovoltaïques",
+   "rythme": "Tous les 3 mois",
    "categorie": "Énergie, Environnement Et Santé-Sécurité",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "15 Mars au 15 Avril 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Énergie solaire\n1. Objectif général\nFormer des techniciens capables de dimensionner, installer, contrôler et assurer la maintenance des systèmes solaires photovoltaïques adaptés aux besoins des ménages, entreprises et installations professionnelles.\n2. Objectifs spécifiques\n•\tComprendre le fonctionnement des installations photovoltaïques.\n•\tÉvaluer les besoins énergétiques.\n•\tDimensionner les panneaux solaires.\n•\tChoisir les batteries et onduleurs.\n•\tRéaliser les schémas de raccordement.\n•\tAppliquer les règles de sécurité électrique.\n•\tEffectuer la maintenance préventive et corrective.\n3. Contenu pédagogique\nModules\tContenu\tDurée\nM1\tPrincipes de fonctionnement du solaire photovoltaïque\t4 h\nM2\tÉvaluation des besoins et bilan énergétique\t4 h\nM3\tDimensionnement des panneaux, batteries et onduleurs\t8 h\nM4\tÉtude technique et conception des installations\t6 h\nM5\tInstallation, raccordement et sécurité électrique\t6 h\nM6\tMaintenance et diagnostic des pannes\t4 h\nM7\tTravaux pratiques et étude de cas\t4 h\nTotal\t\t36 h\n4. Public cible\n•\tTechniciens et ingénieurs électriciens.\n•\tInstallateurs solaires.\n•\tEntrepreneurs du secteur énergétique.\n•\tTechniciens de maintenance.\n•\tResponsables de projets d'électrification.\n•\tJeunes diplômés techniques.\n5. Prérequis\nConnaissances élémentaires en électricité recommandées.\n6. Logiciels et équipements\n•\tPVsyst : initiation au dimensionnement et à la simulation.\n•\tExcel : bilan énergétique.\n•\tMultimètre et pince ampèremétrique.\n•\tPanneaux photovoltaïques et onduleurs.\n•\tBatteries et dispositifs de protection.\n7. Évaluation\n•\tDimensionnement d'une installation.\n•\tRéalisation d'un schéma électrique.\n•\tTravaux pratiques.\n•\tDiagnostic d'une panne simulée.\n8. Compétence professionnelle visée\nRéaliser une étude de dimensionnement et participer à l'installation et à la maintenance d'un système photovoltaïque.",
+   "accueil": true
   },
   {
    "id": "mxm3a1nmdu6z",
