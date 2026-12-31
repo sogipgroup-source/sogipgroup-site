@@ -818,6 +818,21 @@
    "prix": "150",
    "session": "10 au 15 Février 2027",
    "desc": "Objectif général : renforcer les capacités organisationnelles et managériales des coopératives et organisations professionnelles agricoles.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tOrganisation et fonctionnement des coopératives\t3 h\nM2\tGouvernance, gestion administrative et financière\t3 h\nM3\tStructuration des chaînes de valeur agricoles\t3 h\nM4\tCommercialisation collective et partenariats\t3 h\nTotal\t\t12 h\nCompétences visées :\n•\tOrganiser une coopérative agricole.\n•\tComprendre les responsabilités des organes de gouvernance.\n•\tÉlaborer un plan d'action collectif.\n•\tStructurer les relations entre producteurs et acheteurs.\n•\tDévelopper des partenariats commerciaux.\nPublic cible : dirigeants de coopératives, responsables d'organisations paysannes, agents de projets, gestionnaires de groupements et entrepreneurs agricoles.\nPrérequis : expérience associative ou agricole souhaitable.\nTravaux pratiques : élaboration d'un plan de développement d'une coopérative agricole."
+  },
+  {
+   "id": "mybk3f7jfao0",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "AGR-07 – Agriculture durable, gestion des sols et adaptation au changement climatique",
+   "rythme": "Tous les 3 mois",
+   "categorie": "Agriculture, Elévage et développement durable",
+   "duree": "12 heures",
+   "prix": "150",
+   "session": "15 au 20 Mars 2027",
+   "desc": "Objectif général : promouvoir les pratiques agricoles durables permettant de préserver les ressources naturelles et d'améliorer la résilience des exploitations face aux changements climatiques.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tPrincipes de l'agriculture durable\t3 h\nM2\tGestion et conservation des sols\t3 h\nM3\tGestion de l'eau et adaptation climatique\t3 h\nM4\tAgroforesterie et protection des ressources naturelles\t3 h\nTotal\t\t12 h\nCompétences visées :\n•\tIdentifier les pratiques agricoles durables.\n•\tPrévenir l'érosion et la dégradation des sols.\n•\tOptimiser l'utilisation des ressources en eau.\n•\tIntégrer les principes de résilience climatique.\n•\tPromouvoir l'agroforesterie.\nPublic cible : techniciens agricoles, exploitants, agents de développement rural, ONG et responsables de projets environnementaux.\nPrérequis : aucun prérequis spécialisé obligatoire.\nTravaux pratiques : élaboration d'un plan simplifié de gestion durable d'une exploitation agricole.",
+   "une": true
   }
  ]
 }
