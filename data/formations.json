@@ -312,16 +312,19 @@
   },
   {
    "id": "mxm3ooi1akjv",
-   "type": "Sur commande",
+   "type": "Complémentaire",
    "mode": "En ligne",
    "statut": "Inscriptions closes",
-   "titre": "Transformation agroalimentaire",
-   "rythme": "1 mois",
+   "titre": "TND-05 – Administration des réseaux informatiques et maintenance des systèmes",
+   "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "18 heures",
+   "prix": "600",
+   "session": "10 Février au 15 Février 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif : Développer les compétences nécessaires à l'installation, la configuration, l'administration et la maintenance des réseaux et équipements informatiques.\nContenu :\n•\tArchitecture et fonctionnement des réseaux informatiques.\n•\tConfiguration des équipements réseau.\n•\tAdressage IP et notions de routage.\n•\tAdministration des systèmes Windows et Linux.\n•\tGestion des utilisateurs et des ressources.\n•\tMaintenance préventive et corrective.\n•\tDiagnostic et résolution des incidents.\nPublic cible : Techniciens informatiques, agents de maintenance, administrateurs réseaux et étudiants en informatique.\nOutils : Cisco Packet Tracer, Windows Server, Linux.",
+   "une": true
   },
   {
    "id": "mxm3p7wj5l58",
