@@ -296,18 +296,19 @@
   },
   {
    "id": "mxm3nh98sncp",
-   "type": "Permanente",
+   "type": "Complémentaire",
    "mode": "En ligne",
    "statut": "Prévue",
-   "titre": "Agribusiness et valorisation des productions agricoles",
-   "rythme": "1 mois",
+   "titre": "TND-04 – Cybersécurité et protection des systèmes informatiques",
+   "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
-   "duree": "12 heures",
-   "prix": "3 000 000 GNF",
-   "session": "Sessions : 01 au 30 Mars  - 01 au 30 Juin 2027 - 01 au 30 Sep - 01 Déc  2027",
+   "duree": "18 heures",
+   "prix": "200",
+   "session": "20 Janvier au 25 Janvier 2027",
    "places": "20",
    "accueil": true,
-   "desc": "Présentation : Formation dédiée à l'entrepreneuriat agricole et au développement des activités agroalimentaires, avec un accent sur la transformation des produits locaux, la création de valeur ajoutée et l'accès aux marchés.\nPublic cible : Entrepreneurs agricoles, investisseurs, agriculteurs, coopératives, promoteurs agroalimentaires, transformateurs et professionnels du développement rural.\nCaractéristiques : Entrepreneuriat agricole, chaînes de valeur, transformation agroalimentaire, commercialisation, business plan et financement agricole.\nCertification délivrée : Certificat de formation professionnelle en Agribusiness et valorisation agricole."
+   "desc": "Objectif : Sensibiliser et former les participants aux méthodes de prévention des cyberattaques, de sécurisation des données et de protection des infrastructures informatiques.\nContenu :\n•\tPrincipes fondamentaux de la cybersécurité.\n•\tIdentification des menaces et vulnérabilités.\n•\tSécurité des postes de travail et des réseaux.\n•\tProtection des données et gestion des accès.\n•\tSauvegarde et récupération des données.\n•\tSensibilisation aux risques de phishing et d'ingénierie sociale.\nPublic cible : Informaticiens, administrateurs, responsables informatiques, cadres d'entreprises et agents publics.\nOutils : Wireshark, Linux, Microsoft Defender.",
+   "devise2": "CAD"
   },
   {
    "id": "mxm3ooi1akjv",
