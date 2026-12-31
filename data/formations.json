@@ -337,16 +337,19 @@
   },
   {
    "id": "mxm3rgyo3vz6",
-   "type": "Sur commande",
+   "type": "Permanente",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Aquaculture",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "TND-02 – Analyse des données, Excel avancé et Business Intelligence avec Power BI",
+   "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "15 Février au 15 Mars 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nFormer les participants à collecter, organiser, traiter, analyser et visualiser les données afin de produire des tableaux de bord et des rapports d'aide à la décision.\nContenu de la formation\n1.\tFondamentaux de la gestion et de l'analyse des données.\n2.\tExcel avancé : fonctions, formules et tableaux croisés dynamiques.\n3.\tNettoyage et transformation des données avec Power Query.\n4.\tIntroduction aux bases de données et au langage SQL.\n5.\tConception de tableaux de bord avec Power BI.\n6.\tAnalyse des indicateurs de performance (KPI).\n7.\tProduction de rapports professionnels et présentation des résultats.\nPublic cible\n•\tComptables et responsables financiers.\n•\tGestionnaires de projets.\n•\tResponsables administratifs.\n•\tChargés de suivi-évaluation.\n•\tAnalystes et assistants de données.\n•\tCadres des administrations et entreprises.\nCompétences visées\n•\tMaîtriser les fonctions avancées d'Excel.\n•\tTraiter et structurer des bases de données.\n•\tConcevoir des tableaux de bord interactifs.\n•\tProduire des rapports statistiques et opérationnels.\n•\tSuivre les indicateurs de performance des projets.",
+   "accueil": true
   },
   {
    "id": "mxm3sxrfdfpk",
