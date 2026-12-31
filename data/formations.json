@@ -154,18 +154,19 @@
   },
   {
    "id": "mxm37tm94v4l",
-   "type": "Permanente",
+   "type": "Complémentaire",
    "mode": "En ligne",
    "statut": "Inscriptions ouvertes",
-   "titre": "Efficacité énergétique",
-   "rythme": "1 mois",
+   "titre": "EES-C01 — Évaluation des risques professionnels et élaboration du plan de prévention",
+   "rythme": "Tous les 3 mois",
    "categorie": "Énergie, Environnement Et Santé-Sécurité",
-   "duree": "36 heures",
-   "prix": "3 000 000 GNF",
-   "session": "Sessions : 01 au 28 Février - 01 au 30 Mai - 01 au 30 Novembre - 01 au 30 Nov 2027",
+   "duree": "12 heures",
+   "prix": "150",
+   "session": "17 au 20 Janvier 2027",
    "places": "20",
-   "accueil": true,
-   "desc": "Présentation : Formation axée sur l'analyse et l'optimisation des consommations énergétiques des bâtiments et installations techniques, en vue de réduire les coûts et d'améliorer la performance énergétique.\nPublic cible : Ingénieurs, techniciens en énergie, architectes, responsables de maintenance, gestionnaires d'infrastructures et professionnels des énergies renouvelables.\nCaractéristiques : Diagnostic énergétique, maîtrise des consommations, performance des bâtiments, optimisation des installations et solutions énergétiques durables.\nCertification délivrée : Attestation de formation en Efficacité énergétique."
+   "desc": "Objectif : maîtriser les outils d'identification, d'analyse et de prévention des risques professionnels.\nModules\tContenu\tDurée\nM1\tIdentification des dangers et risques\t3 h\nM2\tAnalyse et hiérarchisation des risques\t3 h\nM3\tÉlaboration d'une matrice de risques et plan de prévention\t4 h\nM4\tÉtude de cas pratique\t2 h\nTotal\t\t12 h\nPublic cible : responsables HSE, chefs de chantier, superviseurs, techniciens et agents de maintenance.\nLivrable pédagogique : matrice d'évaluation des risques et plan d'actions préventives.",
+   "devise2": "CAD",
+   "une": true
   },
   {
    "id": "mxm395h9exog",
