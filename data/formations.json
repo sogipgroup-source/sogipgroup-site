@@ -518,10 +518,10 @@
    "categorie": "Mines et industries",
    "duree": "18 heures",
    "prix": "200",
-   "session": "25 Janvier au 30 Janvier",
+   "session": "10 Février au 20 Février 2027",
    "places": "15",
    "desc": "Contenu de la formation\n•\tIntroduction aux systèmes d'information géographique (SIG).\n•\tPrise en main de QGIS et des outils de cartographie numérique.\n•\tGéoréférencement et traitement des données spatiales.\n•\tExploitation des images satellitaires pour l'étude des territoires miniers.\n•\tInitiation à la télédétection et à l'interprétation des images.\n•\tCartographie des zones d'exploration et des sites d'exploitation.\n•\tUtilisation des outils numériques pour le suivi de l'évolution des sites miniers.\n•\tIntroduction aux applications de l'IA dans l'analyse géospatiale.\nObjectifs pédagogiques\n•\tMaîtriser les fonctionnalités fondamentales d'un logiciel SIG.\n•\tProduire des cartes thématiques et géologiques numériques.\n•\tExploiter les images satellitaires dans les études minières.\n•\tAnalyser et représenter les données géographiques.\n•\tUtiliser les outils numériques pour le suivi et la surveillance des sites miniers.\nPublic cible\n•\tGéologues et techniciens miniers.\n•\tGéomaticiens et cartographes.\n•\tTechniciens topographes.\n•\tÉtudiants en géologie, géographie et environnement.\n•\tAgents des bureaux d'études et sociétés minières.",
-   "accueil": true
+   "une": true
   },
   {
    "id": "myb6c9nma5ws",
