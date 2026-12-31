@@ -122,11 +122,11 @@
    "categorie": "Mines et industries",
    "duree": "18 heures",
    "prix": "200",
-   "session": "20 Janvier au 25 Janvier 2027",
+   "session": "10 Mars au 20 Mars 2027",
    "places": "15",
    "devise2": "CAD",
    "desc": "Contenu de la formation\n•\tIntroduction à l'intelligence artificielle dans l'industrie minière.\n•\tCollecte, structuration et analyse des données géologiques.\n•\tUtilisation de l'IA pour l'identification des zones à potentiel minier.\n•\tInitiation au Machine Learning appliqué aux données géologiques.\n•\tAnalyse assistée des données géochimiques et géophysiques.\n•\tUtilisation de l'imagerie satellitaire et des outils intelligents.\n•\tApplications pratiques de ChatGPT et des outils d'analyse de données dans les travaux d'exploration.\n•\tÉtudes de cas appliquées aux ressources minières guinéennes.\nObjectifs pédagogiques\n•\tComprendre les applications de l'IA dans l'exploration minière.\n•\tExploiter les outils numériques pour analyser les données géologiques.\n•\tIdentifier les possibilités d'automatisation de certaines tâches d'exploration.\n•\tUtiliser des outils d'IA pour assister l'interprétation des données.\n•\tProduire des analyses et rapports techniques assistés par l'IA.\nPublic cible\n•\tGéologues et techniciens d'exploration.\n•\tIngénieurs des mines et géologues.\n•\tÉtudiants en géologie et sciences de la terre.\n•\tAgents des bureaux d'études et sociétés minières.\n•\tProfessionnels souhaitant intégrer l'IA dans leurs activités géologiques.",
-   "une": true
+   "accueil": true
   },
   {
    "id": "mxm36pdxbtpv",
