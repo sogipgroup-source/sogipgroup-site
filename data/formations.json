@@ -891,6 +891,20 @@
    "session": "15 au 20 Février 2027",
    "desc": "Objectif : acquérir les méthodes de gestion des déchets et de prévention des pollutions dans les entreprises et les projets industriels.\nModules\tContenu\tDurée\nM1\tIdentification et classification des déchets\t2 h\nM2\tCollecte, tri, stockage et transport\t3 h\nM3\tGestion des déchets dangereux et miniers\t3 h\nM4\tPrévention des pollutions et valorisation\t2 h\nM5\tPlan de gestion des déchets\t2 h\nTotal\t\t12 h\nPublic cible : entreprises minières, industries, responsables environnementaux, collectivités et gestionnaires de déchets.\nLivrable pédagogique : modèle de plan de gestion des déchets industriels.",
    "une": true
+  },
+  {
+   "id": "mybkvp4efu0n",
+   "type": "Complémentaire",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "EES-C03 — Sauvegardes environnementales et sociales selon les exigences BM, BAD et IFC",
+   "rythme": "Tous les 3 mois",
+   "categorie": "Énergie, Environnement Et Santé-Sécurité",
+   "duree": "18 heures",
+   "prix": "200",
+   "session": "10 au 15 Mars 2027",
+   "desc": "Objectif : familiariser les professionnels avec les principales exigences environnementales et sociales des projets financés par les institutions internationales.\nModules\tContenu\tDurée\nM1\tPrincipes des sauvegardes environnementales et sociales\t3 h\nM2\tCadre environnemental et social de la Banque mondiale\t4 h\nM3\tSystème de sauvegardes intégré de la BAD\t3 h\nM4\tNormes de performance IFC\t3 h\nM5\tGestion des parties prenantes et mécanisme de plaintes\t2 h\nM6\tÉtude de cas et exercice pratique\t3 h\nTotal\t\t18 h\nPublic cible : consultants, bureaux d'études, responsables environnementaux, ONG, administrations et coordonnateurs de projets.\nLivrable pédagogique : matrice de conformité environnementale et sociale."
   }
  ]
 }
