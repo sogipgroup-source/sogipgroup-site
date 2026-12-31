@@ -56,16 +56,19 @@
   },
   {
    "id": "mxm2zgd3yna7",
-   "type": "Sur commande",
+   "type": "Complémentaire",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
+   "statut": "Inscriptions ouvertes",
    "titre": "Outils numériques",
-   "rythme": "1 mois",
+   "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "18 heures",
+   "prix": "200",
+   "session": "15 Mars au 20 Mars 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif : Former les participants aux techniques de communication digitale, de promotion commerciale et de développement des ventes sur les plateformes numériques.\nContenu :\n•\tFondamentaux du marketing digital.\n•\tÉlaboration d'une stratégie de communication numérique.\n•\tGestion professionnelle des réseaux sociaux.\n•\tCréation de contenus et visuels commerciaux.\n•\tPublicité numérique et ciblage des audiences.\n•\tIntroduction au commerce électronique.\n•\tAnalyse des performances des campagnes.\nPublic cible : Entrepreneurs, responsables commerciaux, chargés de communication, community managers et PME.\nOutils : Meta Business Suite, Canva, Google Analytics.",
+   "une": true
   },
   {
    "id": "mxm307t8qmus",
