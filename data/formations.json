@@ -195,16 +195,19 @@
   },
   {
    "id": "mxm3bad1rw0e",
-   "type": "Sur commande",
+   "type": "Permanente",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Gestion des impacts",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "EES-P01 — Responsable HSE : management de la santé et sécurité au travail en milieu industriel, minier et BTP",
+   "rythme": "Tous les 3 mois",
    "categorie": "Énergie, Environnement Et Santé-Sécurité",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "15 Janvier au 15 Février 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "HSE industriel\n1. Objectif général\nDévelopper les compétences nécessaires pour organiser, mettre en œuvre et suivre un système opérationnel de management de la santé et de la sécurité au travail dans les entreprises minières, industrielles et de construction.\n2. Objectifs spécifiques\nÀ la fin de la formation, le participant sera capable de :\n•\tIdentifier les dangers et évaluer les risques professionnels.\n•\tÉlaborer un plan de prévention HSE.\n•\tOrganiser les inspections de sécurité.\n•\tContrôler l'application des procédures HSE.\n•\tParticiper aux enquêtes sur les accidents et incidents.\n•\tÉlaborer des rapports et tableaux de bord HSE.\n•\tSensibiliser le personnel et les sous-traitants.\n•\tParticiper à la mise en œuvre d'un système ISO 45001.\n3. Contenu pédagogique\nModules\tContenu\tDurée\nM1\tFondamentaux du HSE et réglementation applicable en Guinée\t4 h\nM2\tIdentification des dangers et évaluation des risques\t6 h\nM3\tPrévention des risques industriels, miniers et BTP\t6 h\nM4\tPlan HSE, procédures et permis de travail\t6 h\nM5\tInspection, audit et enquête après accident\t6 h\nM6\tReporting HSE, indicateurs et ISO 45001\t4 h\nM7\tÉtude de cas et élaboration d'un plan HSE\t4 h\nTotal\t\t36 h\n4. Public cible\n•\tAssistants et responsables HSE.\n•\tTechniciens et ingénieurs.\n•\tChefs de chantier.\n•\tSuperviseurs et chefs d'équipe.\n•\tResponsables de maintenance.\n•\tPersonnel des entreprises minières et industrielles.\n•\tConsultants indépendants.\n5. Prérequis\nNiveau secondaire ou professionnel souhaitable. Une expérience en entreprise, en industrie ou sur chantier constitue un avantage.\n6. Méthodes pédagogiques\n•\tCours théoriques et échanges professionnels.\n•\tExercices d'identification des risques.\n•\tSimulations d'inspections HSE.\n•\tÉtudes de cas miniers et BTP.\n•\tÉlaboration d'un plan HSE.\n7. Évaluation\n•\tTest de connaissances.\n•\tExercice d'évaluation des risques.\n•\tPrésentation d'un plan HSE.\n•\tÉvaluation finale.\n8. Compétence professionnelle visée\nÊtre capable d'assister ou de contribuer à la coordination des activités HSE d'une entreprise ou d'un chantier.",
+   "accueil": true
   },
   {
    "id": "mxm3c5u0rzg9",
