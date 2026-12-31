@@ -268,16 +268,19 @@
   },
   {
    "id": "mxm3max216ah",
-   "type": "Sur commande",
+   "type": "Permanente",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Analyse immobilières",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "IBI-02 – Métré, estimation des coûts et évaluation des travaux de construction",
+   "rythme": "Tous les 3 mois",
    "categorie": "Ingénierie, BTP et immobilier",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "15 Février au 15 Mars 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nFormer les participants aux techniques de quantification, d'estimation financière et d'évaluation des travaux de construction afin de leur permettre de préparer et contrôler les coûts des projets.\nContenu pédagogique\nModule\tContenu\nModule 1\tPrincipes fondamentaux du métré et de l'estimation\nModule 2\tLecture et interprétation des plans architecturaux et techniques\nModule 3\tCalcul des quantités de travaux\nModule 4\tÉlaboration des devis quantitatifs et estimatifs\nModule 5\tDécomposition des prix unitaires et sous-détails des prix\nModule 6\tPréparation des bordereaux, attachements et décomptes\nLogiciels principaux : Autodesk Takeoff et Excel.\nCompétences visées\n•\tLire et exploiter les plans de construction.\n•\tCalculer les quantités de matériaux et travaux.\n•\tÉlaborer un devis quantitatif et estimatif.\n•\tÉtablir un bordereau des prix unitaires.\n•\tÉvaluer les coûts prévisionnels.\n•\tContrôler les situations financières des travaux.\nPublic cible\nMétreurs, économistes de la construction, ingénieurs, techniciens, entrepreneurs BTP, bureaux d'études et soumissionnaires aux marchés publics.\nPrérequis : connaissances élémentaires en construction et lecture de plans.\nCertification : Attestation de formation professionnelle délivrée par CEF - Conseil.",
+   "accueil": true
   },
   {
    "id": "mxm3nh98sncp",
