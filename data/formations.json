@@ -85,13 +85,16 @@
    "type": "Permanente",
    "mode": "En ligne",
    "statut": "Inscriptions ouvertes",
-   "titre": "Cycle de vie des projets miniers",
+   "titre": "Mg-P02 – Exploitation Minière, Traitement Et Valorisation Des Minerais",
    "rythme": "1 mois",
    "categorie": "Mines et industries",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "500",
+   "session": "15 Février au 15 Mars 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Contenu de la formation\n•\tPrincipes fondamentaux de l'exploitation minière.\n•\tMéthodes d'exploitation à ciel ouvert et introduction à l'exploitation souterraine.\n•\tOrganisation des opérations d'extraction, de chargement et de transport.\n•\tTechniques de forage et de préparation des opérations d'abattage.\n•\tIntroduction au concassage, broyage, lavage et séparation des minerais.\n•\tProcédés de traitement et de concentration des minerais.\n•\tContrôle de la qualité et suivi de la production minière.\n•\tValorisation des ressources minières et introduction à la transformation locale.\n•\tÉtudes de cas : exploitation de la bauxite, du fer et de l'or en Guinée.\nObjectifs pédagogiques\nÀ l'issue de la formation, les participants seront capables de :\n•\tComprendre les principales méthodes d'exploitation minière.\n•\tIdentifier les différentes étapes de la chaîne de production minière.\n•\tComprendre les techniques de traitement et de valorisation des minerais.\n•\tParticiper au suivi des opérations d'exploitation et de production.\n•\tIdentifier les possibilités d'amélioration de la productivité et de la valorisation des ressources.\nPublic cible\n•\tTechniciens et agents d'exploitation minière.\n•\tÉtudiants et diplômés en mines, géologie et génie industriel.\n•\tAgents des unités de traitement et de transformation des minerais.\n•\tResponsables de production et superviseurs de sites miniers.\n•\tEntreprises de sous-traitance minière.",
+   "accueil": true
   },
   {
    "id": "mxm34bc6pji4",
