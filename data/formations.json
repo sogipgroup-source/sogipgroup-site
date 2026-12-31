@@ -721,6 +721,16 @@
    "session": "10 au 15 Avril 2027",
    "desc": "Objectif général\nFormer les participants aux méthodes d'inspection, d'identification des désordres, de diagnostic technique et d'évaluation de l'état général des bâtiments.\nContenu pédagogique\n1.\tIntroduction au diagnostic technique des bâtiments.\n2.\tIdentification des pathologies et désordres des ouvrages.\n3.\tDiagnostic des fissures, infiltrations et dégradations.\n4.\tInspection des structures et éléments de construction.\n5.\tMéthodes de contrôle et outils de diagnostic.\n6.\tÉlaboration d'un rapport de diagnostic et recommandations techniques.\nOutils techniques : humidimètre, fissuromètre, niveau laser, appareil de contrôle du béton selon disponibilité, Excel et outils de rédaction technique.\nCompétences visées\n•\tRéaliser une inspection visuelle méthodique.\n•\tIdentifier les principales pathologies du bâtiment.\n•\tÉvaluer les désordres apparents.\n•\tPréparer un rapport technique de diagnostic.\n•\tFormuler des recommandations de maintenance ou d'investigation complémentaire.\nPublic cible : ingénieurs civils, techniciens BTP, architectes, experts immobiliers, gestionnaires de patrimoine et entreprises de construction.\nPrérequis : connaissances de base en construction et matériaux.\nCertification : CEF - Conseil.\nPrécision : cette formation prépare au diagnostic technique de premier niveau. Les investigations spécialisées et expertises structurelles réglementées nécessitent les compétences et habilitations appropriées.",
    "une": true
+  },
+  {
+   "id": "mybf17l4d80t",
+   "type": "Sur commande",
+   "mode": "Au choix (en ligne ou présentiel)",
+   "devise2": "CAD",
+   "statut": "Prévue",
+   "titre": "IBI-10 – Conception et dimensionnement des infrastructures routières",
+   "categorie": "Ingénierie, BTP et immobilier",
+   "desc": "Objectif : renforcer les compétences en études, conception géométrique, dimensionnement et préparation technique des projets routiers.\nContenu indicatif\n•\tÉtudes préliminaires et reconnaissance du terrain.\n•\tConception géométrique des routes.\n•\tÉtudes de terrassement et profils en long et en travers.\n•\tDimensionnement des chaussées.\n•\tÉtudes d'assainissement et drainage.\n•\tProduction des plans et documents techniques.\nLogiciel principal : Autodesk Civil 3D.\nPublic cible : ingénieurs routiers, bureaux d'études, entreprises de travaux publics et services techniques.\nDurée : définie selon les besoins du commanditaire."
   }
  ]
 }
