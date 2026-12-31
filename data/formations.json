@@ -350,16 +350,19 @@
   },
   {
    "id": "mxm3sxrfdfpk",
-   "type": "Sur commande",
+   "type": "Permanente",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Développement durable",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "TND-01 – Intelligence artificielle générative et automatisation des processus professionnels",
+   "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "30 heures",
+   "prix": "600",
+   "session": "15 Janvier au 15 Février 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nDévelopper les capacités des participants à utiliser l'intelligence artificielle générative et les outils d'automatisation pour améliorer la productivité, optimiser les tâches administratives et professionnelles et faciliter la prise de décision.\nContenu de la formation\n1.\tIntroduction à l'intelligence artificielle et à ses applications professionnelles.\n2.\tMaîtrise des techniques de rédaction de prompts.\n3.\tUtilisation de ChatGPT et Microsoft Copilot.\n4.\tProduction de rapports, courriers, notes et documents professionnels.\n5.\tAutomatisation des tâches administratives et commerciales.\n6.\tCréation de workflows avec Make et Power Automate.\n7.\tÉtudes de cas et réalisation d'un projet d'automatisation.\nPublic cible\n•\tCadres et responsables d'entreprises.\n•\tAgents des administrations publiques.\n•\tAssistants administratifs et commerciaux.\n•\tConsultants et gestionnaires de projets.\n•\tEntrepreneurs et porteurs de projets.\nCompétences visées\n•\tExploiter efficacement les outils d'IA générative.\n•\tProduire des documents professionnels assistés par IA.\n•\tAutomatiser des tâches répétitives.\n•\tAméliorer les processus de travail.\n•\tIdentifier les limites et risques liés à l'IA.",
+   "accueil": true
   },
   {
    "id": "mxm3tuwsczt6",
