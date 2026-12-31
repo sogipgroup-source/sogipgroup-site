@@ -519,13 +519,16 @@
    "type": "Permanente",
    "mode": "En ligne",
    "statut": "Inscriptions ouvertes",
-   "titre": "Anglais niveau 2",
-   "rythme": "1 mois",
+   "titre": "LAN-02 – Anglais niveau 2 : développement des compétences linguistiques",
+   "rythme": "Tous les 3 mois",
    "categorie": "Langues",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "01 au 30 Mars 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Niveau : Élémentaire – A2\nObjectif général\nRenforcer les capacités de compréhension et d'expression orale et écrite afin de permettre aux apprenants de communiquer dans des situations courantes et professionnelles.\nCompétences visées\nLe participant sera capable de :\n•\tDécrire ses activités et son environnement.\n•\tCommuniquer dans des situations quotidiennes.\n•\tComprendre des conversations courantes.\n•\tUtiliser les principaux temps verbaux.\n•\tRédiger des messages et courriers simples.\n•\tParticiper à des échanges professionnels élémentaires.\nContenu pédagogique\nModules\tContenu\tVolume\n1\tRévision et consolidation des bases\t4 h\n2\tTemps verbaux et structures grammaticales\t7 h\n3\tExpression orale et conversations courantes\t6 h\n4\tCompréhension de textes et documents simples\t5 h\n5\tRédaction de courriers et messages professionnels\t6 h\n6\tCommunication téléphonique et échanges professionnels\t8 h\nTotal\t\t36 h\nMéthodes pédagogiques\n•\tConversations dirigées.\n•\tSimulations de situations professionnelles.\n•\tExercices de rédaction.\n•\tCompréhension de documents.\n•\tTravaux pratiques en groupe.\nPublic cible :\n Étudiants, professionnels et personnes ayant déjà acquis les bases de l'anglais.\nPrérequis : Avoir validé le niveau 1 ou réussir le test de positionnement correspondant au niveau A2.\nÉvaluation : Compréhension orale et écrite, expression orale et rédaction.",
+   "accueil": true
   },
   {
    "id": "mxm44t0ze6vx",
