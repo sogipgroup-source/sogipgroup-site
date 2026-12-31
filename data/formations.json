@@ -691,6 +691,21 @@
    "session": "10 au 15 Mars 2027",
    "desc": "Objectif général\nFormer les participants aux outils numériques de cartographie, d'analyse spatiale et de planification urbaine pour accompagner le développement territorial et l'aménagement des collectivités.\nContenu pédagogique\n1.\tIntroduction à l'urbanisme et à la planification territoriale.\n2.\tConcepts fondamentaux des systèmes d'information géographique.\n3.\tAcquisition et organisation des données géographiques.\n4.\tCartographie numérique et analyse spatiale.\n5.\tGestion des données foncières et occupation des sols.\n6.\tÉlaboration d'un projet pratique de cartographie territoriale.\nLogiciel principal : QGIS.\nCompétences visées\n•\tExploiter les données géographiques.\n•\tProduire des cartes thématiques.\n•\tAnalyser l'occupation des sols.\n•\tParticiper à des études d'aménagement.\n•\tUtiliser les outils SIG dans la planification territoriale.\nPublic cible : urbanistes, géographes, ingénieurs, collectivités locales, bureaux d'études et services techniques de l'administration.\nPrérequis : connaissances élémentaires en informatique et géographie.\nCertification : CEF - Conseil.",
    "une": true
+  },
+  {
+   "id": "mybeujuaaz35",
+   "type": "Complémentaire",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "IBI-08 – Expertise, évaluation et gestion du patrimoine immobilier",
+   "rythme": "Tous les 3 mois",
+   "categorie": "Ingénierie, BTP et immobilier",
+   "duree": "18",
+   "prix": "200",
+   "session": "20 au 25 Mars 2027",
+   "desc": "Objectif général\nDévelopper les compétences nécessaires à l'analyse, l'évaluation économique, la gestion et la valorisation du patrimoine immobilier.\nContenu pédagogique\n1.\tFondamentaux de l'expertise immobilière.\n2.\tIdentification et classification des biens immobiliers.\n3.\tMéthodes d'évaluation de la valeur immobilière.\n4.\tAnalyse du marché immobilier et des facteurs de valorisation.\n5.\tGestion locative et administration des biens.\n6.\tÉlaboration de rapports d'évaluation immobilière.\nLogiciels et outils : Excel, outils de gestion immobilière et SIG.\nCompétences visées\n•\tIdentifier les caractéristiques d'un bien immobilier.\n•\tAppliquer les méthodes usuelles d'évaluation.\n•\tAnalyser les facteurs de valeur.\n•\tÉlaborer des rapports d'expertise.\n•\tOrganiser la gestion d'un patrimoine immobilier.\nPublic cible : agents immobiliers, promoteurs, investisseurs, gestionnaires immobiliers, bureaux d'études et techniciens.\nPrérequis : notions de base en immobilier ou gestion.\nCertification : CEF - Conseil.",
+   "une": true
   }
  ]
 }
