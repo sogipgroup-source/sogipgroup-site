@@ -411,16 +411,19 @@
   },
   {
    "id": "mxm3yedlp6mc",
-   "type": "Sur commande",
+   "type": "Complémentaire",
    "mode": "En ligne",
    "statut": "Inscriptions closes",
-   "titre": "Pilotage de projets",
-   "rythme": "1 mois",
+   "titre": "MGF-05 – Gestion financière, budgétaire et comptabilité des projets",
+   "rythme": "Tous les 3 mois",
    "categorie": "Management, finance et gestion des projets",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "18 heures",
+   "prix": "200",
+   "session": "20 au 25 Janvier 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nDévelopper les compétences nécessaires à la gestion financière et budgétaire des entreprises, ONG et projets de développement.\nCompétences visées\n•\tÉlaborer un budget de projet.\n•\tSuivre les dépenses et engagements.\n•\tContrôler les écarts budgétaires.\n•\tGérer la trésorerie.\n•\tPréparer les états financiers de suivi.\n•\tProduire des rapports financiers.\n•\tAssurer la traçabilité des dépenses.\nContenu pédagogique\nModules\tVolume\nPrincipes de gestion financière des projets\t3 h\nÉlaboration et structuration du budget\t4 h\nSuivi des dépenses et contrôle budgétaire\t4 h\nComptabilité et gestion de trésorerie\t3 h\nReporting financier et justification des dépenses\t2 h\nExercices pratiques sur Excel\t2 h\nTotal\t18 h\nPublic cible : responsables administratifs et financiers, comptables, gestionnaires de projets, responsables d'ONG et entrepreneurs.\nPrérequis : notions élémentaires de gestion ou de comptabilité.\nLogiciel : Microsoft Excel.\nTravail pratique : construction d'un budget de projet et production d'un tableau de suivi financier.",
+   "une": true
   },
   {
    "id": "mxm3zv228q61",
