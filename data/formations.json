@@ -379,16 +379,19 @@
   },
   {
    "id": "mxm3wsu9bw9s",
-   "type": "Sur commande",
-   "mode": "En ligne",
+   "type": "Permanente",
+   "mode": "Hybride",
    "statut": "Inscriptions closes",
-   "titre": "Financement de projets",
-   "rythme": "1 mois",
+   "titre": "MGF-03 – Coordination des programmes et gestion des projets de développement",
+   "rythme": "Tous les 3 mois",
    "categorie": "Management, finance et gestion des projets",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "15 Mars au 15 Avril 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nFormer des professionnels capables de coordonner des programmes et projets de développement, d'assurer la gestion des équipes, de suivre les activités, de maîtriser les ressources et de produire des rapports conformes aux exigences des partenaires techniques et financiers.\nCompétences visées\n•\tComprendre les fonctions d'un coordinateur de programme.\n•\tÉlaborer un plan de travail annuel.\n•\tCoordonner les équipes et partenaires.\n•\tOrganiser l'exécution des activités.\n•\tPlanifier et suivre les ressources.\n•\tSuperviser les budgets.\n•\tGérer les risques opérationnels.\n•\tAssurer le suivi des indicateurs.\n•\tProduire les rapports techniques et financiers.\n•\tOrganiser les réunions de coordination et de revue des performances.\nContenu pédagogique\nModules\tVolume\nModule 1. Principes de coordination des programmes\t4 h\nModule 2. Conception et structuration des programmes\t4 h\nModule 3. Planification opérationnelle et plans de travail\t4 h\nModule 4. Coordination des équipes et partenaires\t4 h\nModule 5. Gestion administrative et financière des programmes\t6 h\nModule 6. Suivi des activités, indicateurs et résultats\t4 h\nModule 7. Gestion des risques et résolution des problèmes\t4 h\nModule 8. Reporting technique et financier\t4 h\nModule 9. Simulation de coordination d'un programme\t2 h\nTotal\t36 h\nPublic cible\n•\tCoordonnateurs de programmes.\n•\tChefs de projets.\n•\tResponsables d'ONG.\n•\tGestionnaires de projets financés par les bailleurs.\n•\tChargés de programmes.\n•\tConsultants.\n•\tCadres des administrations publiques.\nPrérequis : expérience professionnelle ou connaissances de base en gestion administrative, management ou gestion de projets.\nLogiciels : MS Project, Microsoft Excel, Power BI et Microsoft 365.\nTravail pratique : élaboration d'un plan de travail annuel, d'un tableau de bord de suivi et d'un rapport de coordination.",
+   "accueil": true
   },
   {
    "id": "mxm3xvm14tbi",
