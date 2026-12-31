@@ -328,7 +328,7 @@
    "type": "Sur commande",
    "mode": "En ligne",
    "statut": "Inscriptions ouvertes",
-   "titre": "Mécanisation Agricole",
+   "titre": "TND-03 – Administration des systèmes ERP et digitalisation de la gestion des entreprises",
    "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
    "duree": "36 heures",
@@ -336,7 +336,7 @@
    "session": "15 Mars au 15 Avril 2027",
    "places": "20",
    "devise2": "CAD",
-   "desc": "Outils : Odoo ERP, Sage, Excel et Power BI.\nObjectif général\nFormer des professionnels capables de comprendre, paramétrer et exploiter des systèmes de gestion intégrés (ERP) pour améliorer la gestion administrative, commerciale, financière et opérationnelle des entreprises.\nContenu de la formation\n1.\tIntroduction aux ERP et à la gestion intégrée des entreprises.\n2.\tPrésentation de l'environnement Odoo et de ses modules.\n3.\tParamétrage des utilisateurs et des données de l'entreprise.\n4.\tGestion des achats, ventes et approvisionnements.\n5.\tGestion des stocks et des immobilisations.\n6.\tGestion commerciale et relation client.\n7.\tSuivi financier et tableaux de bord.\n8.\tDigitalisation des procédures et production de rapports.\n9.\tÉtude de cas : mise en place d'un système de gestion pour une PME.\nPublic cible\n•\tResponsables administratifs et financiers.\n•\tComptables et assistants de gestion.\n•\tGestionnaires de stocks et approvisionnements.\n•\tEntrepreneurs et dirigeants de PME.\n•\tConsultants en organisation et digitalisation.\nCompétences visées\n•\tComprendre l'architecture et le fonctionnement d'un ERP.\n•\tUtiliser les principaux modules de gestion.\n•\tStructurer les informations d'une entreprise.\n•\tDigitaliser les processus administratifs et commerciaux.\n•\tProduire des états de gestion et des tableaux de bord.\nOutils : Odoo ERP, Sage, Excel et Power BI.",
+   "desc": "Objectif général\nFormer des professionnels capables de comprendre, paramétrer et exploiter des systèmes de gestion intégrés (ERP) pour améliorer la gestion administrative, commerciale, financière et opérationnelle des entreprises.\nContenu de la formation\n1.\tIntroduction aux ERP et à la gestion intégrée des entreprises.\n2.\tPrésentation de l'environnement Odoo et de ses modules.\n3.\tParamétrage des utilisateurs et des données de l'entreprise.\n4.\tGestion des achats, ventes et approvisionnements.\n5.\tGestion des stocks et des immobilisations.\n6.\tGestion commerciale et relation client.\n7.\tSuivi financier et tableaux de bord.\n8.\tDigitalisation des procédures et production de rapports.\n9.\tÉtude de cas : mise en place d'un système de gestion pour une PME.\nPublic cible\n•\tResponsables administratifs et financiers.\n•\tComptables et assistants de gestion.\n•\tGestionnaires de stocks et approvisionnements.\n•\tEntrepreneurs et dirigeants de PME.\n•\tConsultants en organisation et digitalisation.\nCompétences visées\n•\tComprendre l'architecture et le fonctionnement d'un ERP.\n•\tUtiliser les principaux modules de gestion.\n•\tStructurer les informations d'une entreprise.\n•\tDigitaliser les processus administratifs et commerciaux.\n•\tProduire des états de gestion et des tableaux de bord.\nOutils : Odoo ERP, Sage, Excel et Power BI.",
    "accueil": true
   },
   {
