@@ -741,6 +741,16 @@
    "titre": "IBI-11 – Gestion technique et maintenance des bâtiments et infrastructures",
    "categorie": "Ingénierie, BTP et immobilier",
    "desc": "Objectif : développer les capacités des gestionnaires et responsables techniques dans l'exploitation, l'entretien et la maintenance des bâtiments et infrastructures.\nContenu indicatif\n•\tOrganisation de la maintenance immobilière.\n•\tMaintenance préventive et corrective.\n•\tGestion des équipements techniques.\n•\tSuivi des interventions et des prestataires.\n•\tGestion des coûts de maintenance.\n•\tÉlaboration d'un plan de maintenance.\nLogiciel principal : solution de gestion technique du patrimoine, selon les équipements et besoins du client.\nPublic cible : gestionnaires immobiliers, responsables techniques, entreprises, administrations et exploitants d'infrastructures.\nDurée : définie selon les besoins du commanditaire."
+  },
+  {
+   "id": "mybf4lyjfxfd",
+   "type": "Sur commande",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "IBI-12 – Analyse des données et automatisation des études en génie civil",
+   "categorie": "Ingénierie, BTP et immobilier",
+   "desc": "Objectif : initier les ingénieurs et techniciens à l'exploitation des données et à l'automatisation de tâches techniques dans les projets de génie civil.\nContenu indicatif\n•\tIntroduction à l'analyse des données techniques.\n•\tInitiation à Python appliqué au génie civil.\n•\tAutomatisation des calculs répétitifs.\n•\tTraitement des données de chantier.\n•\tCréation de tableaux de suivi et de rapports.\n•\tApplications pratiques sur des données de projets.\nLogiciels et outils : Python, Excel et bibliothèques d'analyse de données.\nPublic cible : ingénieurs, techniciens, bureaux d'études, responsables de projets et analystes techniques.\nDurée : définie selon les besoins du commanditaire."
   }
  ]
 }
