@@ -127,16 +127,19 @@
   },
   {
    "id": "mxm36pdxbtpv",
-   "type": "Sur commande",
+   "type": "Permanente",
    "mode": "En ligne",
    "statut": "Inscriptions closes",
-   "titre": "Digitalisation industrielle",
+   "titre": "MG-P03\tGéotechnique minière, stabilité des talus et gestion des risques géotechniques",
    "rythme": "1 mois",
    "categorie": "Mines et industries",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "30 heures",
+   "prix": "500",
+   "session": "15 Mars au 15 Avril 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Contenu de la formation\n- Introduction à la géotechnique minière et à la mécanique des roches.\n- Identification et caractérisation des sols et des formations rocheuses.\n- Étude des propriétés physiques et mécaniques des terrains.\n- Analyse de la stabilité des talus et des fronts de taille.\n- Identification des risques d'éboulement et de glissement de terrain.\n- Techniques de surveillance et de contrôle des ouvrages miniers.\n- Initiation aux outils numériques de modélisation géotechnique.\n- Études de cas sur les exploitations minières à ciel ouvert.\nObjectifs pédagogiques\n\nÀ l'issue de la formation, les participants seront capables de :\n- Comprendre les principes fondamentaux de la géotechnique minière.\n- Identifier les caractéristiques géotechniques des terrains.\n- Comprendre les mécanismes d'instabilité des talus.\n- Identifier les risques géotechniques liés aux exploitations minières.\n- Participer aux opérations de surveillance et de contrôle des terrains.\nPublic cible\n- Ingénieurs et techniciens des mines et de la géologie.\n- Techniciens en géotechnique et génie civil.\n- Responsables et superviseurs d'exploitation minière.\n- Agents des bureaux d'études géotechniques.\n- Étudiants et diplômés en mines, géologie et génie civil.",
+   "accueil": true
   },
   {
    "id": "mxm37tm94v4l",
