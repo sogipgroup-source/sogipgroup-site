@@ -18,15 +18,15 @@
   {
    "id": "mxm2vgxqowev",
    "type": "Sur commande",
-   "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Automatisation",
-   "rythme": "1 mois",
+   "mode": "Au choix (en ligne ou présentiel)",
+   "statut": "Prévue",
+   "titre": "TND-10 – SIG, cartographie numérique et analyse géospatiale appliquée aux projets",
+   "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif : Développer les compétences en collecte, traitement, analyse et représentation des données géographiques pour accompagner les projets d'aménagement, d'infrastructures et de développement territorial.\nContenu :\n•\tIntroduction aux systèmes d'information géographique.\n•\tCollecte et organisation des données spatiales.\n•\tGéoréférencement et systèmes de coordonnées.\n•\tCréation et exploitation de cartes numériques.\n•\tAnalyse spatiale avec QGIS.\n•\tProduction de cartes thématiques.\n•\tApplication aux projets miniers, BTP, agriculture et aménagement territorial.\nPublic cible : Géographes, ingénieurs, urbanistes, géomètres, bureaux d'études, responsables de projets et techniciens de développement.\nOutils : QGIS, ArcGIS, Google Earth."
   },
   {
    "id": "mxm2xkvwn3t9",
