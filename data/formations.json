@@ -32,14 +32,15 @@
    "id": "mxm2xkvwn3t9",
    "type": "Sur commande",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Data/BI",
-   "rythme": "1 mois",
+   "statut": "Prévue",
+   "titre": "TND-09 – Transformation numérique, dématérialisation et gestion électronique des documents",
+   "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
+   "duree": "36 heures",
    "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif : Former les participants à la conception et à la mise en œuvre de dispositifs de dématérialisation des documents et des procédures administratives et professionnelles.\nContenu :\n•\tDiagnostic des processus administratifs.\n•\tIntroduction à la transformation numérique.\n•\tNumérisation et classification des documents.\n•\tGestion électronique des documents (GED).\n•\tCircuits de validation et workflows numériques.\n•\tArchivage électronique et traçabilité.\n•\tSécurité et confidentialité des documents.\n•\tÉlaboration d'un plan de transformation numérique.\nPublic cible : Administrations publiques, secrétaires généraux, responsables administratifs, archivistes, gestionnaires documentaires et consultants.\nOutils : SharePoint, Alfresco, solutions GED."
   },
   {
    "id": "mxm2yoqq8o3t",
