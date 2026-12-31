@@ -98,15 +98,16 @@
    "type": "Permanente",
    "mode": "En ligne",
    "statut": "Inscriptions ouvertes",
-   "titre": "Gestion intégrée des projets miniers",
+   "titre": "GÉOLOGIE MINIÈRE, PROSPECTION ET TECHNIQUES D'EXPLORATION",
    "rythme": "1 mois",
    "categorie": "Mines et industries",
    "duree": "36 heures",
-   "prix": "3 000 000 GNF",
-   "session": "Sessions : 01 au 30 Janvier - 01 au 30 Avril - 01 au 30 Juillet - 01 au 30 2027",
+   "prix": "500",
+   "session": "Sessions : 15 Janvier au 15 Février",
    "places": "20",
    "accueil": true,
-   "desc": "Présentation : Formation consacrée aux méthodes de planification, de pilotage et de coordination des projets miniers, intégrant les dimensions techniques, financières, opérationnelles, environnementales et sécuritaires.\nPublic cible : Ingénieurs des mines, géologues, chefs de projets, responsables HSE, cadres miniers, consultants et professionnels du secteur extractif.\nCaractéristiques : Planification minière, gestion des ressources, suivi budgétaire, maîtrise des risques, coordination opérationnelle et reporting.\nCertification délivrée : Certificat de formation professionnelle en Gestion intégrée des projets miniers."
+   "desc": "Contenu de la formation:\n\nIntroduction à la géologie générale et à la géologie minière.\nIdentification et classification des roches et des minéraux.\nPrincipes de prospection et d'exploration minière.\nTechniques de cartographie géologique et reconnaissance des terrains.\nMéthodes d'échantillonnage et de prélèvement.\nInitiation aux techniques de sondage et d'investigation des gisements.\nAnalyse et interprétation des données géologiques.\nÉtude pratique des ressources minières guinéennes : bauxite, fer, or et autres minerais.\n\nObjectifs pédagogiques\n\nÀ l'issue de la formation, les participants seront capables de :\n\nComprendre les principes fondamentaux de la géologie minière.\nIdentifier les principales formations géologiques et les minéraux.\nParticiper aux opérations de prospection et d'exploration.\nRéaliser des opérations élémentaires de cartographie et d'échantillonnage.\nInterpréter les premières données géologiques et reconnaître le potentiel minier d'un site.\n\nPublic cible:\n\nÉtudiants et diplômés en géologie, mines et sciences de la terre.\nTechniciens et agents de prospection minière.\nAgents des sociétés minières et bureaux d'études.\nEntrepreneurs et professionnels souhaitant intégrer le secteur minier.",
+   "devise2": "CAD"
   },
   {
    "id": "mxm35ldm8v8h",
