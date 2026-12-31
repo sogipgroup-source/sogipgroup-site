@@ -920,6 +920,17 @@
    "session": "20 au 25 Mars 2027",
    "desc": "Objectif : préparer les participants à prévenir les situations d'urgence et à appliquer les premières mesures de protection et d'intervention.\nModules\tContenu\tDurée\nM1\tIdentification des situations d'urgence\t2 h\nM2\tPrévention et lutte contre les incendies\t3 h\nM3\tPrincipes de premiers secours\t3 h\nM4\tÉvacuation et organisation des secours\t2 h\nM5\tSimulation pratique et évaluation\t2 h\nTotal\t\t12 h\nPublic cible : agents HSE, responsables de sites, chefs d'équipe, personnel industriel, entreprises BTP et minières.\nLivrable pédagogique : exercice de simulation d'urgence et fiche de conduite à tenir.",
    "une": true
+  },
+  {
+   "id": "mybl1ap2mjh2",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "EES-SC01 — Audit HSE, diagnostic de conformité et mise en place ISO 45001",
+   "rythme": "Tous les 3 mois",
+   "categorie": "Énergie, Environnement Et Santé-Sécurité",
+   "desc": "Objectif général\nAccompagner les entreprises dans l'évaluation de leurs pratiques HSE et l'amélioration de leur système de management de la santé et sécurité au travail.\nContenu indicatif\n1.\tDiagnostic initial du système HSE.\n2.\tAnalyse des exigences réglementaires.\n3.\tIdentification des écarts et non-conformités.\n4.\tMéthodologie d'audit HSE.\n5.\tIntroduction aux exigences ISO 45001.\n6.\tÉlaboration d'un plan d'amélioration.\n7.\tSuivi des actions correctives.\nPublic cible : directions générales, responsables HSE, entreprises minières, industrielles et BTP.\nDurée : à déterminer selon les besoins du client."
   }
  ]
 }
