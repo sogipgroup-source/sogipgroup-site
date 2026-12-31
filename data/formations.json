@@ -257,14 +257,17 @@
    "id": "mxm3l8s1ofev",
    "type": "Sur commande",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
+   "statut": "Inscriptions ouvertes",
    "titre": "Expertise immobilière",
-   "rythme": "1 mois",
+   "rythme": "Tous les 3 mois",
    "categorie": "Ingénierie, BTP et immobilier",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "30 heures",
+   "prix": "600",
+   "session": "15 Mars au 15 Avril 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nDévelopper les compétences nécessaires à la préparation, l'organisation, la coordination, la conduite et le contrôle des travaux sur les chantiers de construction.\nContenu pédagogique\nModule\tContenu\nModule 1\tPréparation et installation du chantier\nModule 2\tOrganisation des équipes, matériels et matériaux\nModule 3\tPlanification et ordonnancement des travaux\nModule 4\tSuivi de l'exécution et contrôle de la qualité\nModule 5\tGestion des délais, coûts et situations de travaux\nModule 6\tSécurité, réception et clôture du chantier\nLogiciels et outils : MS Project, Excel et outils numériques de suivi de chantier.\nCompétences visées\n•\tPréparer et installer un chantier.\n•\tOrganiser les ressources humaines et matérielles.\n•\tÉlaborer un planning d'exécution.\n•\tSuivre l'avancement physique et financier.\n•\tContrôler la conformité des travaux.\n•\tPréparer les attachements et décomptes.\n•\tOrganiser les opérations de réception.\nPublic cible\nConducteurs de travaux, chefs de chantier, ingénieurs, techniciens supérieurs, entrepreneurs, responsables techniques et gestionnaires de projets BTP.\nPrérequis : expérience ou connaissances de base en construction.\nCertification : Attestation de formation professionnelle délivrée par CEF - Conseil.",
+   "accueil": true
   },
   {
    "id": "mxm3max216ah",
