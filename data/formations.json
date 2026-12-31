@@ -363,15 +363,16 @@
    "type": "Permanente",
    "mode": "En ligne",
    "statut": "Inscriptions ouvertes",
-   "titre": "Coordination de projets",
-   "rythme": "1 mois",
+   "titre": "MGF-01 – Montage et soumission des offres aux marchés publics et privés en Guinée",
+   "rythme": "Tous les 3 mois",
    "categorie": "Management, finance et gestion des projets",
-   "duree": "30 heures",
-   "prix": "3 000 000 GNF",
-   "session": "Sessions : 01 au 30 Mars  - 01 au 30 Juin 2027 - 01 au 30 Sep - 01 Déc  2027",
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "15 au Janvier 15 Février 2027",
    "places": "20",
    "accueil": true,
-   "desc": "Présentation : Formation professionnelle destinée à renforcer les capacités de planification, d'organisation, de coordination et de suivi des projets au sein des entreprises, administrations et organisations de développement.\nPublic cible : Coordonnateurs, chefs et assistants de projets, responsables de programmes, chargés de suivi-évaluation, cadres d'entreprises et responsables d'ONG.\nCaractéristiques : Planification opérationnelle, coordination des équipes, suivi des activités, tableaux de bord, reporting et outils de gestion de projets."
+   "desc": "Objectif général\nFormer les participants à identifier les opportunités commerciales, analyser les dossiers d'appel d'offres et préparer des offres administratives, techniques et financières conformes aux exigences des marchés publics et privés en Guinée.\nCompétences visées\nÀ l'issue de la formation, le participant sera capable de :\n•\tIdentifier et analyser les avis d'appels d'offres.\n•\tComprendre les dossiers d'appel d'offres (DAO).\n•\tVérifier les conditions d'éligibilité.\n•\tConstituer un dossier administratif conforme.\n•\tÉlaborer une offre technique structurée.\n•\tPréparer une proposition financière.\n•\tUtiliser la plateforme TÉLÉMO.\n•\tPréparer et effectuer une soumission électronique.\n•\tIdentifier les erreurs susceptibles d'entraîner le rejet d'une offre.\nContenu pédagogique\nModules\tVolume\nModule 1. Environnement des marchés publics et privés en Guinée\t4 h\nModule 2. Recherche et identification des opportunités\t4 h\nModule 3. Analyse des DAO et critères d'éligibilité\t6 h\nModule 4. Constitution du dossier administratif\t4 h\nModule 5. Élaboration de l'offre technique\t6 h\nModule 6. Élaboration de l'offre financière\t4 h\nModule 7. Utilisation de TÉLÉMO et soumission électronique\t4 h\nModule 8. Simulation pratique et évaluation\t4 h\nTotal\t36 h\nPublic cible\n•\tEntrepreneurs et dirigeants de PME.\n•\tEntreprises de BTP et de fournitures.\n•\tResponsables commerciaux.\n•\tResponsables des marchés et appels d'offres.\n•\tConsultants et bureaux d'études.\n•\tFournisseurs de l'administration publique.\nPrérequis : connaissance générale du fonctionnement d'une entreprise. La maîtrise de base de l'informatique est souhaitable.\nOutils pédagogiques : TÉLÉMO, Microsoft Word, Excel et dossiers réels ou anonymisés d'appels d'offres.\nTravail pratique : constitution complète d'un dossier de soumission à partir d'un DAO guinéen.",
+   "devise2": "CAD"
   },
   {
    "id": "mxm3wsu9bw9s",
