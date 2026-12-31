@@ -676,6 +676,21 @@
    "titre": "MGF-10 – Suivi-évaluation, cadre logique et gestion axée sur les résultats",
    "categorie": "Management, finance et gestion des projets",
    "desc": "Objectif général\nDévelopper les compétences des professionnels dans la conception et la mise en œuvre des dispositifs de suivi-évaluation des programmes et projets de développement.\nCompétences visées\n•\tConstruire un cadre logique.\n•\tDéfinir les objectifs et résultats attendus.\n•\tIdentifier les indicateurs de performance.\n•\tÉlaborer un plan de suivi-évaluation.\n•\tOrganiser la collecte des données.\n•\tAnalyser les résultats.\n•\tPréparer les rapports de performance.\n•\tFormuler des recommandations d'amélioration.\nContenu pédagogique\n1.\tPrincipes du suivi-évaluation.\n2.\tGestion axée sur les résultats.\n3.\tConstruction du cadre logique.\n4.\tDéfinition des indicateurs de performance.\n5.\tÉlaboration du plan de suivi-évaluation.\n6.\tCollecte et analyse des données.\n7.\tReporting et tableaux de bord.\n8.\tÉvaluation des résultats et recommandations.\nPublic cible : coordonnateurs de programmes, responsables de suivi-évaluation, ONG, consultants, administrations et partenaires de développement.\nPrérequis : connaissance de base de la gestion de projets.\nLogiciels : Excel, Power BI et outils de collecte numérique adaptés aux projets.\nLivrable : cadre logique, matrice d'indicateurs et plan de suivi-évaluation."
+  },
+  {
+   "id": "mybeqv3327vk",
+   "type": "Complémentaire",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "IBI-07 – Urbanisme numérique et planification territoriale",
+   "rythme": "Tous les 3 mois",
+   "categorie": "Ingénierie, BTP et immobilier",
+   "duree": "18",
+   "prix": "200",
+   "session": "10 au 15 Mars 2027",
+   "desc": "Objectif général\nFormer les participants aux outils numériques de cartographie, d'analyse spatiale et de planification urbaine pour accompagner le développement territorial et l'aménagement des collectivités.\nContenu pédagogique\n1.\tIntroduction à l'urbanisme et à la planification territoriale.\n2.\tConcepts fondamentaux des systèmes d'information géographique.\n3.\tAcquisition et organisation des données géographiques.\n4.\tCartographie numérique et analyse spatiale.\n5.\tGestion des données foncières et occupation des sols.\n6.\tÉlaboration d'un projet pratique de cartographie territoriale.\nLogiciel principal : QGIS.\nCompétences visées\n•\tExploiter les données géographiques.\n•\tProduire des cartes thématiques.\n•\tAnalyser l'occupation des sols.\n•\tParticiper à des études d'aménagement.\n•\tUtiliser les outils SIG dans la planification territoriale.\nPublic cible : urbanistes, géographes, ingénieurs, collectivités locales, bureaux d'études et services techniques de l'administration.\nPrérequis : connaissances élémentaires en informatique et géographie.\nCertification : CEF - Conseil.",
+   "une": true
   }
  ]
 }
