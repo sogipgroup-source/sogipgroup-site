@@ -549,13 +549,14 @@
    "mode": "Hybride",
    "devise2": "CAD",
    "statut": "Inscriptions ouvertes",
-   "titre": "Agrobusiness et entrepreneuriat agricole",
-   "rythme": "1 mois",
+   "titre": "AGR-03 – Élevage moderne : aviculture, bovins, ovins et caprins",
+   "rythme": "Tous les 3 mois",
    "categorie": "Agriculture, Elévage et développement durable",
-   "duree": "24 heures",
-   "prix": "3 000 000 GNF",
-   "session": "O1 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "15 Mars au 15 Avril 2027",
+   "places": "20",
+   "accueil": true
   },
   {
    "id": "myb683zx6gdj",
