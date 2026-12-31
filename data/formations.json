@@ -347,16 +347,19 @@
   },
   {
    "id": "mxm3tuwsczt6",
-   "type": "Sur commande",
+   "type": "Permanente",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Management stratégique",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "MGF-02 – Appels d'offres internationaux et maîtrise des plateformes numériques des bailleurs de fonds",
+   "rythme": "Tous les 3 mois",
    "categorie": "Management, finance et gestion des projets",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "36 heures",
+   "prix": "600",
+   "session": "15 Février au 15 Mars 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif général\nPréparer les entreprises, consultants et organisations guinéennes à participer aux appels d'offres internationaux et aux consultations financées par les institutions financières internationales et les organismes des Nations Unies.\nCompétences visées\n•\tIdentifier les opportunités internationales.\n•\tComprendre les procédures de passation des marchés des bailleurs.\n•\tPréparer les manifestations d'intérêt.\n•\tConstituer les dossiers de candidature.\n•\tÉlaborer des propositions techniques et financières.\n•\tMaîtriser les plateformes numériques de recherche et de soumission.\n•\tConstituer des consortiums et partenariats internationaux.\n•\tRespecter les exigences de conformité et d'intégrité.\nContenu pédagogique\nModules\tVolume\nModule 1. Environnement des marchés internationaux et bailleurs\t4 h\nModule 2. Recherche des opportunités et analyse des avis\t4 h\nModule 3. Manifestations d'intérêt et présélection\t4 h\nModule 4. Préparation des offres techniques et financières\t6 h\nModule 5. Plateformes Banque mondiale, notamment STEP et ressources fournisseurs\t4 h\nModule 6. Plateformes BAD et opportunités de la Banque africaine de développement\t4 h\nModule 7. UNGM, UNDP Quantum et portails des Nations Unies\t4 h\nModule 8. Portail européen et autres plateformes de financement\t2 h\nModule 9. Simulation de candidature internationale\t4 h\nTotal\t36 h\nPlateformes et outils étudiés\n•\tBanque mondiale : STEP et ressources de passation des marchés.\n•\tBanque africaine de développement : portail des projets et outils de passation applicables.\n•\tNations Unies : UNGM.\n•\tPNUD : Quantum et portail des avis de marchés.\n•\tUnion européenne : Funding & Tenders Portal.\n•\tAFD : ressources et avis de marchés des projets financés.\nIl faudra distinguer les plateformes de gestion des projets, les plateformes de fournisseurs et les portails de publication des opportunités. Leur utilisation dépend du rôle du participant et des règles de chaque procédure.\nPublic cible\n•\tEntreprises souhaitant accéder aux marchés internationaux.\n•\tConsultants indépendants.\n•\tBureaux d'études.\n•\tONG et associations.\n•\tCabinets de conseil.\n•\tResponsables commerciaux et chargés d'appels d'offres.\nPrérequis : connaissance de base des marchés publics ou privés et utilisation courante d'un ordinateur.\nTravail pratique : inscription ou exploration guidée des portails accessibles, identification d'une opportunité internationale et préparation d'une manifestation d'intérêt ou d'une offre simulée.",
+   "accueil": true
   },
   {
    "id": "mxm3v5tawe8h",
