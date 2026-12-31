@@ -774,6 +774,21 @@
    "titre": "IBI-12 – Analyse des données et automatisation des études en génie civil",
    "categorie": "Ingénierie, BTP et immobilier",
    "desc": "Objectif : initier les ingénieurs et techniciens à l'exploitation des données et à l'automatisation de tâches techniques dans les projets de génie civil.\nContenu indicatif\n•\tIntroduction à l'analyse des données techniques.\n•\tInitiation à Python appliqué au génie civil.\n•\tAutomatisation des calculs répétitifs.\n•\tTraitement des données de chantier.\n•\tCréation de tableaux de suivi et de rapports.\n•\tApplications pratiques sur des données de projets.\nLogiciels et outils : Python, Excel et bibliothèques d'analyse de données.\nPublic cible : ingénieurs, techniciens, bureaux d'études, responsables de projets et analystes techniques.\nDurée : définie selon les besoins du commanditaire."
+  },
+  {
+   "id": "mybjtabqnsxc",
+   "type": "Complémentaire",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "AGR-04 – Pisciculture et aquaculture commerciale",
+   "rythme": "Tous les 3 mois",
+   "categorie": "Agriculture, Elévage et développement durable",
+   "duree": "18 heures",
+   "prix": "200",
+   "session": "20 au 25 Janvier 2027",
+   "desc": "Objectif général : développer les compétences nécessaires à la création et à la gestion d'une exploitation piscicole commerciale.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tIntroduction à la pisciculture et aux opportunités en Guinée\t3 h\nM2\tAménagement et gestion des bassins\t4 h\nM3\tAlimentation et croissance des poissons\t4 h\nM4\tQualité de l'eau et suivi de la production\t3 h\nM5\tGestion économique et commercialisation\t4 h\nTotal\t\t18 h\nCompétences visées : choisir un système de production, organiser les bassins, suivre la croissance des poissons et évaluer les coûts d'une exploitation piscicole.\nPublic cible : pisciculteurs, entrepreneurs, promoteurs de fermes aquacoles, techniciens et investisseurs.\nPrérequis : aucun prérequis spécialisé.\nTravaux pratiques : élaboration d'un schéma d'exploitation piscicole commerciale.",
+   "une": true
   }
  ]
 }
