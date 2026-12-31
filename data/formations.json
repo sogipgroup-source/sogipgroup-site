@@ -876,6 +876,21 @@
    "categorie": "Agriculture, Elévage et développement durable",
    "duree": "24 heures",
    "desc": "Objectif général\nFormer les professionnels aux exigences de qualité, d'hygiène, de traçabilité et de conformité applicables aux produits agricoles et agroalimentaires commercialisés sur les marchés nationaux et internationaux.\nAxes de formation\n1.\tIntroduction aux normes de qualité agroalimentaire.\n2.\tBonnes pratiques agricoles et d'hygiène.\n3.\tPrincipes HACCP et maîtrise des risques sanitaires.\n4.\tTraçabilité des produits agricoles.\n5.\tConditionnement et étiquetage.\n6.\tExigences documentaires pour l'exportation.\n7.\tPrincipes de certification et de contrôle qualité.\nCompétences visées\n•\tIdentifier les exigences de qualité.\n•\tMettre en place un système simplifié de traçabilité.\n•\tAppliquer les bonnes pratiques d'hygiène.\n•\tPréparer les documents de suivi qualité.\n•\tComprendre les exigences des marchés d'exportation.\nPublic cible : entreprises agroalimentaires, exportateurs, responsables qualité, coopératives, bureaux de contrôle, projets de développement et cadres des administrations.\nDurée indicative :  24 heures.\nLivrable pédagogique : modèle de plan de traçabilité et de contrôle qualité d'un produit agricole.\nPrécision : cette formation porte sur la préparation à la conformité et ne vaut pas délivrance d'une certification réglementaire de produit ou d'entreprise."
+  },
+  {
+   "id": "mybkszxi49ly",
+   "type": "Complémentaire",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "EES-C02 — Gestion des déchets miniers et industriels et prévention des pollutions",
+   "rythme": "Tous les 3 mois",
+   "categorie": "Énergie, Environnement Et Santé-Sécurité",
+   "duree": "12 heures",
+   "prix": "150",
+   "session": "15 au 20 Février 2027",
+   "desc": "Objectif : acquérir les méthodes de gestion des déchets et de prévention des pollutions dans les entreprises et les projets industriels.\nModules\tContenu\tDurée\nM1\tIdentification et classification des déchets\t2 h\nM2\tCollecte, tri, stockage et transport\t3 h\nM3\tGestion des déchets dangereux et miniers\t3 h\nM4\tPrévention des pollutions et valorisation\t2 h\nM5\tPlan de gestion des déchets\t2 h\nTotal\t\t12 h\nPublic cible : entreprises minières, industries, responsables environnementaux, collectivités et gestionnaires de déchets.\nLivrable pédagogique : modèle de plan de gestion des déchets industriels.",
+   "une": true
   }
  ]
 }
