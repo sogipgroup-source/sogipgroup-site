@@ -203,15 +203,16 @@
    "type": "Permanente",
    "mode": "En ligne",
    "statut": "Inscriptions ouvertes",
-   "titre": "BIM et modélisation numérique du bâtiment",
-   "rythme": "1 mois",
+   "titre": "IBI-01 – BIM, modélisation numérique et intelligence artificielle appliquée au bâtiment",
+   "rythme": "Tous les 3 mois",
    "categorie": "Ingénierie, BTP et immobilier",
    "duree": "36 heures",
-   "prix": "3 000 000 GNF",
-   "session": "Sessions : 01 au 28 Février - 01 au 30 Mai - 01 au 30 Novembre - 01 au 30 Nov 2027",
+   "prix": "600",
+   "session": "15 Janvier au 15 Février 2027",
    "places": "20",
    "accueil": true,
-   "desc": "Présentation : Formation introductive aux technologies BIM et à la modélisation numérique pour améliorer la conception, la visualisation et la coordination des projets de construction.\nPublic cible : Architectes, ingénieurs civils, techniciens du bâtiment, dessinateurs-projeteurs, conducteurs de travaux et étudiants.\nCaractéristiques : Modélisation 3D, maquettes numériques, principes BIM, initiation à Revit et Archicad, coordination des projets.\nCertification délivrée : Attestation de formation en BIM et modélisation numérique du bâtiment."
+   "desc": "Objectif général\nMaîtriser les principes de la modélisation des informations du bâtiment (BIM) et utiliser les outils numériques et l'intelligence artificielle pour améliorer la conception, la coordination et la documentation des projets de construction.\nContenu pédagogique\nModule\tContenu\nModule 1\tIntroduction au BIM et à la transformation numérique du BTP\nModule 2\tModélisation architecturale et création de maquettes numériques\nModule 3\tModélisation des éléments structurels et techniques\nModule 4\tExtraction des quantités et production des documents techniques\nModule 5\tCollaboration, coordination et détection des incohérences\nModule 6\tUtilisation de l'IA dans les processus BIM\nLogiciel principal : Autodesk Revit.\nOutils complémentaires : Claude, Navisworks et Excel.\nCompétences visées\n•\tComprendre et exploiter un environnement BIM.\n•\tCréer une maquette numérique.\n•\tProduire des plans et documents techniques.\n•\tExtraire des quantités à partir d'une maquette.\n•\tAméliorer les processus de conception avec l'IA.\nPublic cible\nIngénieurs civils, architectes, techniciens BTP, dessinateurs-projeteurs, bureaux d'études et entreprises de construction.\nPrérequis : connaissances de base en dessin technique et informatique.\nCertification : Attestation de formation professionnelle délivrée par CEF - Conseil.",
+   "devise2": "CAD"
   },
   {
    "id": "mxm3i42qbnsb",
