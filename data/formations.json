@@ -789,6 +789,21 @@
    "session": "20 au 25 Janvier 2027",
    "desc": "Objectif général : développer les compétences nécessaires à la création et à la gestion d'une exploitation piscicole commerciale.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tIntroduction à la pisciculture et aux opportunités en Guinée\t3 h\nM2\tAménagement et gestion des bassins\t4 h\nM3\tAlimentation et croissance des poissons\t4 h\nM4\tQualité de l'eau et suivi de la production\t3 h\nM5\tGestion économique et commercialisation\t4 h\nTotal\t\t18 h\nCompétences visées : choisir un système de production, organiser les bassins, suivre la croissance des poissons et évaluer les coûts d'une exploitation piscicole.\nPublic cible : pisciculteurs, entrepreneurs, promoteurs de fermes aquacoles, techniciens et investisseurs.\nPrérequis : aucun prérequis spécialisé.\nTravaux pratiques : élaboration d'un schéma d'exploitation piscicole commerciale.",
    "une": true
+  },
+  {
+   "id": "mybjycovc7sz",
+   "type": "Permanente",
+   "mode": "En ligne",
+   "devise2": "CAD",
+   "statut": "Inscriptions ouvertes",
+   "titre": "AGR-05 – Transformation et conservation des produits agroalimentaires",
+   "rythme": "Tous les 3 mois",
+   "categorie": "Agriculture, Elévage et développement durable",
+   "duree": "18 heures",
+   "prix": "200",
+   "session": "20 au 25 Mars 2027",
+   "desc": "Objectif général : développer les compétences permettant de transformer, conserver et valoriser les produits agricoles locaux.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tIdentification des produits agricoles transformables\t3 h\nM2\tTechniques de transformation agroalimentaire\t5 h\nM3\tConservation, séchage et conditionnement\t4 h\nM4\tHygiène et sécurité alimentaire\t3 h\nM5\tCalcul des coûts et commercialisation\t3 h\nTotal\t\t18 h\nCompétences visées :\n•\tIdentifier les possibilités de transformation locale.\n•\tChoisir des techniques de conservation adaptées.\n•\tOrganiser une petite unité de transformation.\n•\tAppliquer les bonnes pratiques d'hygiène.\n•\tÉvaluer les coûts de production.\nPublic cible : entrepreneurs agroalimentaires, coopératives, transformateurs, jeunes promoteurs et responsables de PME.\nPrérequis : aucun diplôme spécialisé obligatoire.\nTravaux pratiques : conception d'un processus de transformation et de conditionnement d'un produit local (manioc, mangue, ananas ou riz).",
+   "une": true
   }
  ]
 }
