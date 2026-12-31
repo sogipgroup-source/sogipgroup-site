@@ -72,16 +72,19 @@
   },
   {
    "id": "mxm307t8qmus",
-   "type": "Sur commande",
+   "type": "Complémentaire",
    "mode": "En ligne",
-   "statut": "Inscriptions closes",
-   "titre": "Transformation digitale",
-   "rythme": "1 mois",
+   "statut": "Inscriptions ouvertes",
+   "titre": "TND-07 – Gestion des projets numériques : méthodes Agile et outils professionnels",
+   "rythme": "Tous les 3 mois",
    "categorie": "Technologies et transformation numérique",
-   "duree": "24",
-   "prix": "3 000 000 GNF",
-   "session": "01 au 30 Janvier 2027",
-   "places": "20"
+   "duree": "18 heures",
+   "prix": "200",
+   "session": "10 Mars au 15 Mars 2027",
+   "places": "20",
+   "devise2": "CAD",
+   "desc": "Objectif : Renforcer les capacités des participants en planification, organisation, coordination et suivi des projets informatiques et numériques.\nContenu :\n•\tIntroduction à la gestion des projets numériques.\n•\tCycle de vie d'un projet informatique.\n•\tMéthodes Agile, Scrum et Kanban.\n•\tPlanification des activités et gestion des ressources.\n•\tGestion des délais, coûts et risques.\n•\tUtilisation des outils de suivi et de reporting.\n•\tSuivi de l'exécution et évaluation des résultats.\nPublic cible : Chefs de projets, consultants, responsables informatiques, assistants de projets et cadres d'entreprises.\nOutils : Jira, Trello, Microsoft Project.",
+   "une": true
   },
   {
    "id": "mxm312427xl1",
