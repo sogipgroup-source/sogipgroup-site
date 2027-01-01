@@ -997,5 +997,10 @@
 "Prévue": "Upcoming",
 "Sur commande": "On request",
 "Complémentaire": "Short course",
-"Sur devis": "On quotation"
+"Sur devis": "On quotation",
+"Déplacez l'épingle ou touchez la carte pour l'ajuster au bon endroit. Cet emplacement sera visible sur l'annonce.": "Drag the pin or tap the map to set it in the right place. This location will be visible on the ad.",
+"Attention : ce point n'est pas en Guinée. Déplacez l'épingle ou touchez la carte pour l'ajuster au bon endroit. Cet emplacement sera visible sur l'annonce.": "Warning: this point is not in Guinea. Drag the pin or tap the map to set it in the right place. This location will be visible on the ad.",
+"Vue satellite pour vérifier. Pour déplacer l'épingle, revenez sur Plan. Cet emplacement sera visible sur l'annonce.": "Satellite view, for checking. To move the pin, go back to Map. This location will be visible on the ad.",
+"Attention : ce point n'est pas en Guinée. Vue satellite pour vérifier. Pour déplacer l'épingle, revenez sur Plan. Cet emplacement sera visible sur l'annonce.": "Warning: this point is not in Guinea. Satellite view, for checking. To move the pin, go back to Map. This location will be visible on the ad.",
+"Plan": "Map"
 }
