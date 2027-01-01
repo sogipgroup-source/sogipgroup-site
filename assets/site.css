@@ -747,3 +747,9 @@ button.fimg{font:inherit;border:0;padding:0;width:calc(100% + 48px);text-align:l
 .lpm-pi{flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#fff;font-size:22px;box-shadow:0 2px 8px rgba(11,37,69,.14)}
 .lpm-if{display:block;width:100%;height:320px;border:0;background:#E3EAF2}
 .lpm-ml{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;background:#fff;border-top:1.5px solid #E6EBF2}.lpm-ml .btn{justify-content:center;background:#EEF3FA;color:#1650B8;padding-left:8px;padding-right:8px}
+/* affiches des formations : entières sur les cartes, haut de l'affiche sur l'accueil */
+.fm-img:not(.fm-pre) .fimg{aspect-ratio:4/5;width:calc(100% + 48px);flex:none;margin-bottom:20px}
+.fm-img:not(.fm-pre) .fimg .fbg{display:none}
+.uc[href^="sogip-academy"] .uim:not(.uim-v) img{object-position:50% 0}
+.uc[href^="sogip-academy"] .uim:not(.uim-v) .ubg{top:auto;bottom:12px}
+.uc[href^="sogip-academy"] .uim:not(.uim-v) .uf{display:none}

@@ -15,7 +15,8 @@
    "places": "20",
    "accueil": true,
    "desc": "Objectif général\nFormer des entrepreneurs et porteurs de projets capables de concevoir, créer, gérer et développer une entreprise agricole économiquement viable.\nObjectifs spécifiques\n•\tIdentifier les opportunités d'investissement agricole en Guinée.\n•\tChoisir une filière agricole adaptée au marché.\n•\tÉlaborer un business plan agricole.\n•\tÉvaluer les coûts de production et la rentabilité.\n•\tOrganiser les ressources humaines et matérielles.\n•\tIdentifier les mécanismes de financement agricole.\n•\tDévelopper une stratégie commerciale.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tEnvironnement agricole et opportunités d'investissement en Guinée\t4 h\nM2\tIdentification et conception d'un projet agricole\t6 h\nM3\tÉtude de marché et analyse de la demande\t6 h\nM4\tÉlaboration du business plan agricole\t8 h\nM5\tGestion financière et calcul de rentabilité\t6 h\nM6\tCommercialisation et développement de l'entreprise\t6 h\nTotal\t\t36 h\nCompétences visées\nÀ l'issue de la formation, le participant sera capable de :\n•\tConcevoir un projet d'entreprise agricole.\n•\tRéaliser une étude de faisabilité simplifiée.\n•\tConstruire un plan d'affaires.\n•\tCalculer les charges, recettes et marges.\n•\tOrganiser et piloter une exploitation agricole.\nPublic cible\n•\tEntrepreneurs agricoles.\n•\tInvestisseurs et promoteurs de fermes.\n•\tJeunes porteurs de projets.\n•\tGestionnaires d'exploitations.\n•\tResponsables de coopératives.\n•\tCadres de projets de développement.\nPrérequis : niveau secondaire souhaité ; expérience agricole non obligatoire.\nTravaux pratiques : élaboration d'un mini-business plan pour une exploitation agricole en Guinée.",
-   "devise2": "CAD"
+   "devise2": "CAD",
+   "image": "assets/img/formations/agr-01.jpg"
   },
   {
    "id": "mxm2vgxqowev",
@@ -28,7 +29,8 @@
    "duree": "36 heures",
    "places": "20",
    "devise2": "CAD",
-   "desc": "Objectif : Développer les compétences en collecte, traitement, analyse et représentation des données géographiques pour accompagner les projets d'aménagement, d'infrastructures et de développement territorial.\nContenu :\n•\tIntroduction aux systèmes d'information géographique.\n•\tCollecte et organisation des données spatiales.\n•\tGéoréférencement et systèmes de coordonnées.\n•\tCréation et exploitation de cartes numériques.\n•\tAnalyse spatiale avec QGIS.\n•\tProduction de cartes thématiques.\n•\tApplication aux projets miniers, BTP, agriculture et aménagement territorial.\nPublic cible : Géographes, ingénieurs, urbanistes, géomètres, bureaux d'études, responsables de projets et techniciens de développement.\nOutils : QGIS, ArcGIS, Google Earth."
+   "desc": "Objectif : Développer les compétences en collecte, traitement, analyse et représentation des données géographiques pour accompagner les projets d'aménagement, d'infrastructures et de développement territorial.\nContenu :\n•\tIntroduction aux systèmes d'information géographique.\n•\tCollecte et organisation des données spatiales.\n•\tGéoréférencement et systèmes de coordonnées.\n•\tCréation et exploitation de cartes numériques.\n•\tAnalyse spatiale avec QGIS.\n•\tProduction de cartes thématiques.\n•\tApplication aux projets miniers, BTP, agriculture et aménagement territorial.\nPublic cible : Géographes, ingénieurs, urbanistes, géomètres, bureaux d'études, responsables de projets et techniciens de développement.\nOutils : QGIS, ArcGIS, Google Earth.",
+   "image": "assets/img/formations/tnd-10.jpg"
   },
   {
    "id": "mxm2xkvwn3t9",
@@ -42,7 +44,8 @@
    "session": "1er au 30 janvier 2027",
    "places": "20",
    "devise2": "CAD",
-   "desc": "Objectif : Former les participants à la conception et à la mise en œuvre de dispositifs de dématérialisation des documents et des procédures administratives et professionnelles.\nContenu :\n•\tDiagnostic des processus administratifs.\n•\tIntroduction à la transformation numérique.\n•\tNumérisation et classification des documents.\n•\tGestion électronique des documents (GED).\n•\tCircuits de validation et workflows numériques.\n•\tArchivage électronique et traçabilité.\n•\tSécurité et confidentialité des documents.\n•\tÉlaboration d'un plan de transformation numérique.\nPublic cible : Administrations publiques, secrétaires généraux, responsables administratifs, archivistes, gestionnaires documentaires et consultants.\nOutils : SharePoint, Alfresco, solutions GED."
+   "desc": "Objectif : Former les participants à la conception et à la mise en œuvre de dispositifs de dématérialisation des documents et des procédures administratives et professionnelles.\nContenu :\n•\tDiagnostic des processus administratifs.\n•\tIntroduction à la transformation numérique.\n•\tNumérisation et classification des documents.\n•\tGestion électronique des documents (GED).\n•\tCircuits de validation et workflows numériques.\n•\tArchivage électronique et traçabilité.\n•\tSécurité et confidentialité des documents.\n•\tÉlaboration d'un plan de transformation numérique.\nPublic cible : Administrations publiques, secrétaires généraux, responsables administratifs, archivistes, gestionnaires documentaires et consultants.\nOutils : SharePoint, Alfresco, solutions GED.",
+   "image": "assets/img/formations/tnd-09.jpg"
   },
   {
    "id": "mxm2yoqq8o3t",
@@ -55,7 +58,8 @@
    "duree": "36 heures",
    "places": "20",
    "devise2": "CAD",
-   "desc": "Objectif : Accompagner les organisations dans la structuration, la gestion, la sécurisation et l'exploitation stratégique de leurs données.\nContenu :\n•\tPrincipes de gouvernance des données.\n•\tOrganisation et structuration des bases de données.\n•\tInitiation et pratique du langage SQL.\n•\tGestion des accès et qualité des données.\n•\tConception de systèmes d'information décisionnels.\n•\tExploitation des données pour le reporting.\n•\tÉtudes de cas institutionnelles et professionnelles.\nPublic cible : Administrateurs de bases de données, responsables informatiques, analystes, cadres des administrations et consultants.\nOutils : PostgreSQL, SQL, Power BI."
+   "desc": "Objectif : Accompagner les organisations dans la structuration, la gestion, la sécurisation et l'exploitation stratégique de leurs données.\nContenu :\n•\tPrincipes de gouvernance des données.\n•\tOrganisation et structuration des bases de données.\n•\tInitiation et pratique du langage SQL.\n•\tGestion des accès et qualité des données.\n•\tConception de systèmes d'information décisionnels.\n•\tExploitation des données pour le reporting.\n•\tÉtudes de cas institutionnelles et professionnelles.\nPublic cible : Administrateurs de bases de données, responsables informatiques, analystes, cadres des administrations et consultants.\nOutils : PostgreSQL, SQL, Power BI.",
+   "image": "assets/img/formations/tnd-08.jpg"
   },
   {
    "id": "mxm2zgd3yna7",
@@ -72,7 +76,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif : Former les participants aux techniques de communication digitale, de promotion commerciale et de développement des ventes sur les plateformes numériques.\nContenu :\n•\tFondamentaux du marketing digital.\n•\tÉlaboration d'une stratégie de communication numérique.\n•\tGestion professionnelle des réseaux sociaux.\n•\tCréation de contenus et visuels commerciaux.\n•\tPublicité numérique et ciblage des audiences.\n•\tIntroduction au commerce électronique.\n•\tAnalyse des performances des campagnes.\nPublic cible : Entrepreneurs, responsables commerciaux, chargés de communication, community managers et PME.\nOutils : Meta Business Suite, Canva, Google Analytics.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/tnd-06.jpg"
   },
   {
    "id": "mxm307t8qmus",
@@ -89,7 +94,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif : Renforcer les capacités des participants en planification, organisation, coordination et suivi des projets informatiques et numériques.\nContenu :\n•\tIntroduction à la gestion des projets numériques.\n•\tCycle de vie d'un projet informatique.\n•\tMéthodes Agile, Scrum et Kanban.\n•\tPlanification des activités et gestion des ressources.\n•\tGestion des délais, coûts et risques.\n•\tUtilisation des outils de suivi et de reporting.\n•\tSuivi de l'exécution et évaluation des résultats.\nPublic cible : Chefs de projets, consultants, responsables informatiques, assistants de projets et cadres d'entreprises.\nOutils : Jira, Trello, Microsoft Project.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/tnd-07.jpg"
   },
   {
    "id": "mxm312427xl1",
@@ -106,7 +112,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Contenu de la formation\n•\tPrincipes fondamentaux de l'exploitation minière.\n•\tMéthodes d'exploitation à ciel ouvert et introduction à l'exploitation souterraine.\n•\tOrganisation des opérations d'extraction, de chargement et de transport.\n•\tTechniques de forage et de préparation des opérations d'abattage.\n•\tIntroduction au concassage, broyage, lavage et séparation des minerais.\n•\tProcédés de traitement et de concentration des minerais.\n•\tContrôle de la qualité et suivi de la production minière.\n•\tValorisation des ressources minières et introduction à la transformation locale.\n•\tÉtudes de cas : exploitation de la bauxite, du fer et de l'or en Guinée.\nObjectifs pédagogiques\nÀ l'issue de la formation, les participants seront capables de :\n•\tComprendre les principales méthodes d'exploitation minière.\n•\tIdentifier les différentes étapes de la chaîne de production minière.\n•\tComprendre les techniques de traitement et de valorisation des minerais.\n•\tParticiper au suivi des opérations d'exploitation et de production.\n•\tIdentifier les possibilités d'amélioration de la productivité et de la valorisation des ressources.\nPublic cible\n•\tTechniciens et agents d'exploitation minière.\n•\tÉtudiants et diplômés en mines, géologie et génie industriel.\n•\tAgents des unités de traitement et de transformation des minerais.\n•\tResponsables de production et superviseurs de sites miniers.\n•\tEntreprises de sous-traitance minière.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/mg-p02.jpg"
   },
   {
    "id": "mxm34bc6pji4",
@@ -123,7 +130,8 @@
    "places": "20",
    "accueil": true,
    "desc": "Contenu de la formation\n•\tIntroduction à la géologie générale et à la géologie minière.\n•\tIdentification et classification des roches et des minéraux.\n•\tPrincipes de prospection et d'exploration minière.\n•\tTechniques de cartographie géologique et reconnaissance des terrains.\n•\tMéthodes d'échantillonnage et de prélèvement.\n•\tInitiation aux techniques de sondage et d'investigation des gisements.\n•\tAnalyse et interprétation des données géologiques.\n•\tÉtude pratique des ressources minières guinéennes : bauxite, fer, or et autres minerais.\nObjectifs pédagogiques\nÀ l'issue de la formation, les participants seront capables de :\n•\tComprendre les principes fondamentaux de la géologie minière.\n•\tIdentifier les principales formations géologiques et les minéraux.\n•\tParticiper aux opérations de prospection et d'exploration.\n•\tRéaliser des opérations élémentaires de cartographie et d'échantillonnage.\n•\tInterpréter les premières données géologiques et reconnaître le potentiel minier d'un site.\nPublic cible\n•\tÉtudiants et diplômés en géologie, mines et sciences de la terre.\n•\tTechniciens et agents de prospection minière.\n•\tAgents des sociétés minières et bureaux d'études.\n•\tEntrepreneurs et professionnels souhaitant intégrer le secteur minier.",
-   "devise2": "CAD"
+   "devise2": "CAD",
+   "image": "assets/img/formations/mg-p01.jpg"
   },
   {
    "id": "mxm35ldm8v8h",
@@ -140,7 +148,8 @@
    "places": "15",
    "devise2": "CAD",
    "desc": "Contenu de la formation\n•\tIntroduction à l'intelligence artificielle dans l'industrie minière.\n•\tCollecte, structuration et analyse des données géologiques.\n•\tUtilisation de l'IA pour l'identification des zones à potentiel minier.\n•\tInitiation au Machine Learning appliqué aux données géologiques.\n•\tAnalyse assistée des données géochimiques et géophysiques.\n•\tUtilisation de l'imagerie satellitaire et des outils intelligents.\n•\tApplications pratiques de ChatGPT et des outils d'analyse de données dans les travaux d'exploration.\n•\tÉtudes de cas appliquées aux ressources minières guinéennes.\nObjectifs pédagogiques\n•\tComprendre les applications de l'IA dans l'exploration minière.\n•\tExploiter les outils numériques pour analyser les données géologiques.\n•\tIdentifier les possibilités d'automatisation de certaines tâches d'exploration.\n•\tUtiliser des outils d'IA pour assister l'interprétation des données.\n•\tProduire des analyses et rapports techniques assistés par l'IA.\nPublic cible\n•\tGéologues et techniciens d'exploration.\n•\tIngénieurs des mines et géologues.\n•\tÉtudiants en géologie et sciences de la terre.\n•\tAgents des bureaux d'études et sociétés minières.\n•\tProfessionnels souhaitant intégrer l'IA dans leurs activités géologiques.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/mg-c01.jpg"
   },
   {
    "id": "mxm36pdxbtpv",
@@ -157,7 +166,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Contenu de la formation\n•\tIntroduction à la géotechnique minière et à la mécanique des roches.\n•\tIdentification et caractérisation des sols et des formations rocheuses.\n•\tÉtude des propriétés physiques et mécaniques des terrains.\n•\tAnalyse de la stabilité des talus et des fronts de taille.\n•\tIdentification des risques d'éboulement et de glissement de terrain.\n•\tTechniques de surveillance et de contrôle des ouvrages miniers.\n•\tInitiation aux outils numériques de modélisation géotechnique.\n•\tÉtudes de cas sur les exploitations minières à ciel ouvert.\nObjectifs pédagogiques\nÀ l'issue de la formation, les participants seront capables de :\n•\tComprendre les principes fondamentaux de la géotechnique minière.\n•\tIdentifier les caractéristiques géotechniques des terrains.\n•\tComprendre les mécanismes d'instabilité des talus.\n•\tIdentifier les risques géotechniques liés aux exploitations minières.\n•\tParticiper aux opérations de surveillance et de contrôle des terrains.\nPublic cible\n•\tIngénieurs et techniciens des mines et de la géologie.\n•\tTechniciens en géotechnique et génie civil.\n•\tResponsables et superviseurs d'exploitation minière.\n•\tAgents des bureaux d'études géotechniques.\n•\tÉtudiants et diplômés en mines, géologie et génie civil.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/mg-p03.jpg"
   },
   {
    "id": "mxm37tm94v4l",
@@ -174,7 +184,8 @@
    "places": "20",
    "desc": "Objectif : maîtriser les outils d'identification, d'analyse et de prévention des risques professionnels.\nModules\tContenu\tDurée\nM1\tIdentification des dangers et risques\t3 h\nM2\tAnalyse et hiérarchisation des risques\t3 h\nM3\tÉlaboration d'une matrice de risques et plan de prévention\t4 h\nM4\tÉtude de cas pratique\t2 h\nTotal\t\t12 h\nPublic cible : responsables HSE, chefs de chantier, superviseurs, techniciens et agents de maintenance.\nLivrable pédagogique : matrice d'évaluation des risques et plan d'actions préventives.",
    "devise2": "CAD",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/ees-c01.jpg"
   },
   {
    "id": "mxm395h9exog",
@@ -191,7 +202,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Énergie solaire\n1. Objectif général\nFormer des techniciens capables de dimensionner, installer, contrôler et assurer la maintenance des systèmes solaires photovoltaïques adaptés aux besoins des ménages, entreprises et installations professionnelles.\n2. Objectifs spécifiques\n•\tComprendre le fonctionnement des installations photovoltaïques.\n•\tÉvaluer les besoins énergétiques.\n•\tDimensionner les panneaux solaires.\n•\tChoisir les batteries et onduleurs.\n•\tRéaliser les schémas de raccordement.\n•\tAppliquer les règles de sécurité électrique.\n•\tEffectuer la maintenance préventive et corrective.\n3. Contenu pédagogique\nModules\tContenu\tDurée\nM1\tPrincipes de fonctionnement du solaire photovoltaïque\t4 h\nM2\tÉvaluation des besoins et bilan énergétique\t4 h\nM3\tDimensionnement des panneaux, batteries et onduleurs\t8 h\nM4\tÉtude technique et conception des installations\t6 h\nM5\tInstallation, raccordement et sécurité électrique\t6 h\nM6\tMaintenance et diagnostic des pannes\t4 h\nM7\tTravaux pratiques et étude de cas\t4 h\nTotal\t\t36 h\n4. Public cible\n•\tTechniciens et ingénieurs électriciens.\n•\tInstallateurs solaires.\n•\tEntrepreneurs du secteur énergétique.\n•\tTechniciens de maintenance.\n•\tResponsables de projets d'électrification.\n•\tJeunes diplômés techniques.\n5. Prérequis\nConnaissances élémentaires en électricité recommandées.\n6. Logiciels et équipements\n•\tPVsyst : initiation au dimensionnement et à la simulation.\n•\tExcel : bilan énergétique.\n•\tMultimètre et pince ampèremétrique.\n•\tPanneaux photovoltaïques et onduleurs.\n•\tBatteries et dispositifs de protection.\n7. Évaluation\n•\tDimensionnement d'une installation.\n•\tRéalisation d'un schéma électrique.\n•\tTravaux pratiques.\n•\tDiagnostic d'une panne simulée.\n8. Compétence professionnelle visée\nRéaliser une étude de dimensionnement et participer à l'installation et à la maintenance d'un système photovoltaïque.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/ees-p03.jpg"
   },
   {
    "id": "mxm3a1nmdu6z",
@@ -208,7 +220,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Environnement\n1. Objectif général\nFormer des professionnels capables de participer à la préparation, à la mise en œuvre et au suivi des dispositifs de gestion environnementale et sociale des projets de développement.\n2. Objectifs spécifiques\n•\tComprendre le processus d'une EIES.\n•\tIdentifier les impacts environnementaux et sociaux.\n•\tParticiper à l'élaboration d'un PGES.\n•\tOrganiser le suivi environnemental d'un projet.\n•\tComprendre les exigences réglementaires guinéennes.\n•\tPréparer des rapports de suivi environnemental.\n•\tContribuer à la gestion des plaintes et des parties prenantes.\n3. Contenu pédagogique\nModules\tContenu\tDurée\nM1\tIntroduction à la gestion environnementale des projets\t4 h\nM2\tRéglementation environnementale guinéenne\t4 h\nM3\tMéthodologie des études d'impact environnemental et social\t6 h\nM4\tIdentification et évaluation des impacts\t6 h\nM5\tÉlaboration des plans de gestion environnementale et sociale\t6 h\nM6\tSuivi, contrôle et reporting environnemental\t6 h\nM7\tÉtude de cas : projet minier ou infrastructure\t4 h\nTotal\t\t36 h\n4. Public cible\n•\tIngénieurs et techniciens en environnement.\n•\tConsultants et bureaux d'études.\n•\tResponsables environnementaux.\n•\tCoordonnateurs de projets.\n•\tAgents des administrations publiques.\n•\tEntreprises minières et BTP.\n•\tONG et organisations de développement.\n5. Prérequis\nFormation secondaire, technique ou universitaire. Une connaissance des projets d'infrastructures constitue un avantage.\n6. Outils et référentiels\n•\tRéglementation environnementale guinéenne.\n•\tCadre environnemental et social de la Banque mondiale.\n•\tSystème de sauvegardes intégré de la BAD.\n•\tNormes de performance de l'IFC.\n•\tQGIS pour l'initiation à la cartographie environnementale.\n7. Évaluation\n•\tAnalyse d'un projet.\n•\tIdentification des impacts.\n•\tÉlaboration d'une matrice de suivi.\n•\tPréparation d'un extrait de PGES.\n8. Compétence professionnelle visée\nParticiper à la gestion environnementale et sociale d'un projet, de sa préparation à son suivi opérationnel.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/ees-p02.jpg"
   },
   {
    "id": "mxm3bad1rw0e",
@@ -225,7 +238,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "HSE industriel\n1. Objectif général\nDévelopper les compétences nécessaires pour organiser, mettre en œuvre et suivre un système opérationnel de management de la santé et de la sécurité au travail dans les entreprises minières, industrielles et de construction.\n2. Objectifs spécifiques\nÀ la fin de la formation, le participant sera capable de :\n•\tIdentifier les dangers et évaluer les risques professionnels.\n•\tÉlaborer un plan de prévention HSE.\n•\tOrganiser les inspections de sécurité.\n•\tContrôler l'application des procédures HSE.\n•\tParticiper aux enquêtes sur les accidents et incidents.\n•\tÉlaborer des rapports et tableaux de bord HSE.\n•\tSensibiliser le personnel et les sous-traitants.\n•\tParticiper à la mise en œuvre d'un système ISO 45001.\n3. Contenu pédagogique\nModules\tContenu\tDurée\nM1\tFondamentaux du HSE et réglementation applicable en Guinée\t4 h\nM2\tIdentification des dangers et évaluation des risques\t6 h\nM3\tPrévention des risques industriels, miniers et BTP\t6 h\nM4\tPlan HSE, procédures et permis de travail\t6 h\nM5\tInspection, audit et enquête après accident\t6 h\nM6\tReporting HSE, indicateurs et ISO 45001\t4 h\nM7\tÉtude de cas et élaboration d'un plan HSE\t4 h\nTotal\t\t36 h\n4. Public cible\n•\tAssistants et responsables HSE.\n•\tTechniciens et ingénieurs.\n•\tChefs de chantier.\n•\tSuperviseurs et chefs d'équipe.\n•\tResponsables de maintenance.\n•\tPersonnel des entreprises minières et industrielles.\n•\tConsultants indépendants.\n5. Prérequis\nNiveau secondaire ou professionnel souhaitable. Une expérience en entreprise, en industrie ou sur chantier constitue un avantage.\n6. Méthodes pédagogiques\n•\tCours théoriques et échanges professionnels.\n•\tExercices d'identification des risques.\n•\tSimulations d'inspections HSE.\n•\tÉtudes de cas miniers et BTP.\n•\tÉlaboration d'un plan HSE.\n7. Évaluation\n•\tTest de connaissances.\n•\tExercice d'évaluation des risques.\n•\tPrésentation d'un plan HSE.\n•\tÉvaluation finale.\n8. Compétence professionnelle visée\nÊtre capable d'assister ou de contribuer à la coordination des activités HSE d'une entreprise ou d'un chantier.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/ees-p01.jpg"
   },
   {
    "id": "mxm3c5u0rzg9",
@@ -242,7 +256,8 @@
    "places": "20",
    "accueil": true,
    "desc": "Objectif général\nMaîtriser les principes de la modélisation des informations du bâtiment (BIM) et utiliser les outils numériques et l'intelligence artificielle pour améliorer la conception, la coordination et la documentation des projets de construction.\nContenu pédagogique\nModule\tContenu\nModule 1\tIntroduction au BIM et à la transformation numérique du BTP\nModule 2\tModélisation architecturale et création de maquettes numériques\nModule 3\tModélisation des éléments structurels et techniques\nModule 4\tExtraction des quantités et production des documents techniques\nModule 5\tCollaboration, coordination et détection des incohérences\nModule 6\tUtilisation de l'IA dans les processus BIM\nLogiciel principal : Autodesk Revit.\nOutils complémentaires : Claude, Navisworks et Excel.\nCompétences visées\n•\tComprendre et exploiter un environnement BIM.\n•\tCréer une maquette numérique.\n•\tProduire des plans et documents techniques.\n•\tExtraire des quantités à partir d'une maquette.\n•\tAméliorer les processus de conception avec l'IA.\nPublic cible\nIngénieurs civils, architectes, techniciens BTP, dessinateurs-projeteurs, bureaux d'études et entreprises de construction.\nPrérequis : connaissances de base en dessin technique et informatique.\nCertification : Attestation de formation professionnelle délivrée par CEF Conseil.",
-   "devise2": "CAD"
+   "devise2": "CAD",
+   "image": "assets/img/formations/ibi-01.jpg"
   },
   {
    "id": "mxm3i42qbnsb",
@@ -259,7 +274,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nUtiliser Claude comme assistant intelligent dans les processus de modélisation, d'analyse, d'interprétation et de documentation des études structurelles réalisées avec Robot Structural Analysis.\nContenu pédagogique\n1.\tPrésentation de Claude et de l'IA appliquée au calcul des structures.\n2.\tDécouverte de l'environnement Robot Structural Analysis.\n3.\tAssistance à la préparation des modèles structurels.\n4.\tPréparation et vérification des données de calcul.\n5.\tInterprétation des résultats et identification des incohérences.\n6.\tAssistance à la rédaction des notes de calcul et rapports techniques.\n7.\tÉtude pratique d'une structure simple en béton armé.\nLogiciels et outils : Autodesk Robot Structural Analysis et Claude.\nCompétences visées\n•\tComprendre les possibilités de l'IA dans les études structurelles.\n•\tPréparer les modèles et les données de calcul.\n•\tInterpréter les résultats de simulation.\n•\tDocumenter les études techniques.\n•\tAméliorer la productivité des ingénieurs structures.\nPublic cible : ingénieurs en génie civil, ingénieurs structures, bureaux d'études et techniciens spécialisés.\nPrérequis : connaissances en résistance des matériaux et calcul des structures.\nCertification : CEF Conseil.\nImportant : Claude assiste l'ingénieur mais ne remplace ni les calculs réglementaires, ni la vérification indépendante, ni la validation par un ingénieur qualifié.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/ibi-06.jpg"
   },
   {
    "id": "mxm3jnu9ygbw",
@@ -276,7 +292,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nDécouvrir Claude et ses possibilités dans Archicad pour créer, modifier, documenter et optimiser les projets architecturaux plus rapidement, tout en améliorant l'efficacité du travail grâce à l'intelligence artificielle.\nContenu pédagogique\n1.\tPrésentation de Claude et de ses possibilités pour les architectes.\n2.\tDécouverte de l'environnement Archicad et de ses fonctionnalités.\n3.\tUtilisation de Claude pour assister la conception architecturale.\n4.\tCréation et modification de projets avec l'assistance de l'IA.\n5.\tOptimisation des plans, nomenclatures et documents techniques.\n6.\tAutomatisation de certaines tâches et amélioration de la productivité.\n7.\tRéalisation d'un mini-projet architectural assisté par l'IA.\nLogiciels et outils : Archicad et Claude.\nCompétences visées\n•\tComprendre les possibilités de Claude dans un workflow Archicad.\n•\tRédiger des instructions efficaces pour les tâches architecturales.\n•\tAméliorer la production des documents de projet.\n•\tExploiter l'IA pour gagner du temps dans les opérations répétitives.\nPublic cible : architectes, ingénieurs, dessinateurs-projeteurs, techniciens BTP et étudiants en architecture.\nPrérequis : notions de dessin architectural et utilisation élémentaire de l'informatique.\nCertification : CEF Conseil.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/ibi-05.jpg"
   },
   {
    "id": "mxm3kbn8nk1f",
@@ -293,7 +310,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nDécouvrir les possibilités de Claude dans les workflows de visualisation architecturale avec Twinmotion et D5 Render afin d'améliorer la préparation des scènes, la production des rendus et la productivité des professionnels.\nContenu pédagogique\n1.\tPrésentation de Claude et de l'intelligence artificielle appliquée à la visualisation 3D.\n2.\tPréparation des projets architecturaux pour Twinmotion et D5 Render.\n3.\tUtilisation de Claude pour élaborer des prompts et des scénarios visuels.\n4.\tOptimisation des matériaux, textures, éclairages et ambiances.\n5.\tAssistance à l'organisation des scènes et à la documentation des projets.\n6.\tRéalisation d'un projet pratique de visualisation architecturale.\nLogiciels et outils : Claude, Twinmotion et D5 Render.\nCompétences visées\n•\tUtiliser Claude comme assistant de production.\n•\tPréparer des instructions efficaces pour les rendus.\n•\tAméliorer la présentation des projets architecturaux.\n•\tOptimiser les processus de travail en visualisation 3D.\nPublic cible : architectes, infographistes 3D, dessinateurs-projeteurs, bureaux d'études et promoteurs immobiliers.\nPrérequis : connaissances élémentaires en architecture ou modélisation 3D.\nCertification : CEF Conseil.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/ibi-04.jpg"
   },
   {
    "id": "mxm3l8s1ofev",
@@ -310,7 +328,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nDévelopper les compétences nécessaires à la préparation, l'organisation, la coordination, la conduite et le contrôle des travaux sur les chantiers de construction.\nContenu pédagogique\nModule\tContenu\nModule 1\tPréparation et installation du chantier\nModule 2\tOrganisation des équipes, matériels et matériaux\nModule 3\tPlanification et ordonnancement des travaux\nModule 4\tSuivi de l'exécution et contrôle de la qualité\nModule 5\tGestion des délais, coûts et situations de travaux\nModule 6\tSécurité, réception et clôture du chantier\nLogiciels et outils : MS Project, Excel et outils numériques de suivi de chantier.\nCompétences visées\n•\tPréparer et installer un chantier.\n•\tOrganiser les ressources humaines et matérielles.\n•\tÉlaborer un planning d'exécution.\n•\tSuivre l'avancement physique et financier.\n•\tContrôler la conformité des travaux.\n•\tPréparer les attachements et décomptes.\n•\tOrganiser les opérations de réception.\nPublic cible\nConducteurs de travaux, chefs de chantier, ingénieurs, techniciens supérieurs, entrepreneurs, responsables techniques et gestionnaires de projets BTP.\nPrérequis : expérience ou connaissances de base en construction.\nCertification : Attestation de formation professionnelle délivrée par CEF Conseil.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/ibi-03.jpg"
   },
   {
    "id": "mxm3max216ah",
@@ -327,7 +346,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nFormer les participants aux techniques de quantification, d'estimation financière et d'évaluation des travaux de construction afin de leur permettre de préparer et contrôler les coûts des projets.\nContenu pédagogique\nModule\tContenu\nModule 1\tPrincipes fondamentaux du métré et de l'estimation\nModule 2\tLecture et interprétation des plans architecturaux et techniques\nModule 3\tCalcul des quantités de travaux\nModule 4\tÉlaboration des devis quantitatifs et estimatifs\nModule 5\tDécomposition des prix unitaires et sous-détails des prix\nModule 6\tPréparation des bordereaux, attachements et décomptes\nLogiciels principaux : Autodesk Takeoff et Excel.\nCompétences visées\n•\tLire et exploiter les plans de construction.\n•\tCalculer les quantités de matériaux et travaux.\n•\tÉlaborer un devis quantitatif et estimatif.\n•\tÉtablir un bordereau des prix unitaires.\n•\tÉvaluer les coûts prévisionnels.\n•\tContrôler les situations financières des travaux.\nPublic cible\nMétreurs, économistes de la construction, ingénieurs, techniciens, entrepreneurs BTP, bureaux d'études et soumissionnaires aux marchés publics.\nPrérequis : connaissances élémentaires en construction et lecture de plans.\nCertification : Attestation de formation professionnelle délivrée par CEF Conseil.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/ibi-02.jpg"
   },
   {
    "id": "mxm3nh98sncp",
@@ -344,7 +364,8 @@
    "places": "20",
    "accueil": true,
    "desc": "Objectif : Sensibiliser et former les participants aux méthodes de prévention des cyberattaques, de sécurisation des données et de protection des infrastructures informatiques.\nContenu :\n•\tPrincipes fondamentaux de la cybersécurité.\n•\tIdentification des menaces et vulnérabilités.\n•\tSécurité des postes de travail et des réseaux.\n•\tProtection des données et gestion des accès.\n•\tSauvegarde et récupération des données.\n•\tSensibilisation aux risques de phishing et d'ingénierie sociale.\nPublic cible : Informaticiens, administrateurs, responsables informatiques, cadres d'entreprises et agents publics.\nOutils : Wireshark, Linux, Microsoft Defender.",
-   "devise2": "CAD"
+   "devise2": "CAD",
+   "image": "assets/img/formations/tnd-04.jpg"
   },
   {
    "id": "mxm3ooi1akjv",
@@ -361,7 +382,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif : Développer les compétences nécessaires à l'installation, la configuration, l'administration et la maintenance des réseaux et équipements informatiques.\nContenu :\n•\tArchitecture et fonctionnement des réseaux informatiques.\n•\tConfiguration des équipements réseau.\n•\tAdressage IP et notions de routage.\n•\tAdministration des systèmes Windows et Linux.\n•\tGestion des utilisateurs et des ressources.\n•\tMaintenance préventive et corrective.\n•\tDiagnostic et résolution des incidents.\nPublic cible : Techniciens informatiques, agents de maintenance, administrateurs réseaux et étudiants en informatique.\nOutils : Cisco Packet Tracer, Windows Server, Linux.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/tnd-05.jpg"
   },
   {
    "id": "mxm3p7wj5l58",
@@ -378,7 +400,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nFormer des professionnels capables de comprendre, paramétrer et exploiter des systèmes de gestion intégrés (ERP) pour améliorer la gestion administrative, commerciale, financière et opérationnelle des entreprises.\nContenu de la formation\n1.\tIntroduction aux ERP et à la gestion intégrée des entreprises.\n2.\tPrésentation de l'environnement Odoo et de ses modules.\n3.\tParamétrage des utilisateurs et des données de l'entreprise.\n4.\tGestion des achats, ventes et approvisionnements.\n5.\tGestion des stocks et des immobilisations.\n6.\tGestion commerciale et relation client.\n7.\tSuivi financier et tableaux de bord.\n8.\tDigitalisation des procédures et production de rapports.\n9.\tÉtude de cas : mise en place d'un système de gestion pour une PME.\nPublic cible\n•\tResponsables administratifs et financiers.\n•\tComptables et assistants de gestion.\n•\tGestionnaires de stocks et approvisionnements.\n•\tEntrepreneurs et dirigeants de PME.\n•\tConsultants en organisation et digitalisation.\nCompétences visées\n•\tComprendre l'architecture et le fonctionnement d'un ERP.\n•\tUtiliser les principaux modules de gestion.\n•\tStructurer les informations d'une entreprise.\n•\tDigitaliser les processus administratifs et commerciaux.\n•\tProduire des états de gestion et des tableaux de bord.\nOutils : Odoo ERP, Sage, Excel et Power BI.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/tnd-03.jpg"
   },
   {
    "id": "mxm3rgyo3vz6",
@@ -395,7 +418,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nFormer les participants à collecter, organiser, traiter, analyser et visualiser les données afin de produire des tableaux de bord et des rapports d'aide à la décision.\nContenu de la formation\n1.\tFondamentaux de la gestion et de l'analyse des données.\n2.\tExcel avancé : fonctions, formules et tableaux croisés dynamiques.\n3.\tNettoyage et transformation des données avec Power Query.\n4.\tIntroduction aux bases de données et au langage SQL.\n5.\tConception de tableaux de bord avec Power BI.\n6.\tAnalyse des indicateurs de performance (KPI).\n7.\tProduction de rapports professionnels et présentation des résultats.\nPublic cible\n•\tComptables et responsables financiers.\n•\tGestionnaires de projets.\n•\tResponsables administratifs.\n•\tChargés de suivi-évaluation.\n•\tAnalystes et assistants de données.\n•\tCadres des administrations et entreprises.\nCompétences visées\n•\tMaîtriser les fonctions avancées d'Excel.\n•\tTraiter et structurer des bases de données.\n•\tConcevoir des tableaux de bord interactifs.\n•\tProduire des rapports statistiques et opérationnels.\n•\tSuivre les indicateurs de performance des projets.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/tnd-02.jpg"
   },
   {
    "id": "mxm3sxrfdfpk",
@@ -412,7 +436,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nDévelopper les capacités des participants à utiliser l'intelligence artificielle générative et les outils d'automatisation pour améliorer la productivité, optimiser les tâches administratives et professionnelles et faciliter la prise de décision.\nContenu de la formation\n1.\tIntroduction à l'intelligence artificielle et à ses applications professionnelles.\n2.\tMaîtrise des techniques de rédaction de prompts.\n3.\tUtilisation de ChatGPT et Microsoft Copilot.\n4.\tProduction de rapports, courriers, notes et documents professionnels.\n5.\tAutomatisation des tâches administratives et commerciales.\n6.\tCréation de workflows avec Make et Power Automate.\n7.\tÉtudes de cas et réalisation d'un projet d'automatisation.\nPublic cible\n•\tCadres et responsables d'entreprises.\n•\tAgents des administrations publiques.\n•\tAssistants administratifs et commerciaux.\n•\tConsultants et gestionnaires de projets.\n•\tEntrepreneurs et porteurs de projets.\nCompétences visées\n•\tExploiter efficacement les outils d'IA générative.\n•\tProduire des documents professionnels assistés par IA.\n•\tAutomatiser des tâches répétitives.\n•\tAméliorer les processus de travail.\n•\tIdentifier les limites et risques liés à l'IA.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/tnd-01.jpg"
   },
   {
    "id": "mxm3tuwsczt6",
@@ -429,7 +454,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nPréparer les entreprises, consultants et organisations guinéennes à participer aux appels d'offres internationaux et aux consultations financées par les institutions financières internationales et les organismes des Nations Unies.\nCompétences visées\n•\tIdentifier les opportunités internationales.\n•\tComprendre les procédures de passation des marchés des bailleurs.\n•\tPréparer les manifestations d'intérêt.\n•\tConstituer les dossiers de candidature.\n•\tÉlaborer des propositions techniques et financières.\n•\tMaîtriser les plateformes numériques de recherche et de soumission.\n•\tConstituer des consortiums et partenariats internationaux.\n•\tRespecter les exigences de conformité et d'intégrité.\nContenu pédagogique\nModules\tVolume\nModule 1. Environnement des marchés internationaux et bailleurs\t4 h\nModule 2. Recherche des opportunités et analyse des avis\t4 h\nModule 3. Manifestations d'intérêt et présélection\t4 h\nModule 4. Préparation des offres techniques et financières\t6 h\nModule 5. Plateformes Banque mondiale, notamment STEP et ressources fournisseurs\t4 h\nModule 6. Plateformes BAD et opportunités de la Banque africaine de développement\t4 h\nModule 7. UNGM, UNDP Quantum et portails des Nations Unies\t4 h\nModule 8. Portail européen et autres plateformes de financement\t2 h\nModule 9. Simulation de candidature internationale\t4 h\nTotal\t36 h\nPlateformes et outils étudiés\n•\tBanque mondiale : STEP et ressources de passation des marchés.\n•\tBanque africaine de développement : portail des projets et outils de passation applicables.\n•\tNations Unies : UNGM.\n•\tPNUD : Quantum et portail des avis de marchés.\n•\tUnion européenne : Funding & Tenders Portal.\n•\tAFD : ressources et avis de marchés des projets financés.\nLa formation distingue les plateformes de gestion des projets, les plateformes de fournisseurs et les portails de publication des opportunités. Leur utilisation dépend du rôle du participant et des règles de chaque procédure.\nPublic cible\n•\tEntreprises souhaitant accéder aux marchés internationaux.\n•\tConsultants indépendants.\n•\tBureaux d'études.\n•\tONG et associations.\n•\tCabinets de conseil.\n•\tResponsables commerciaux et chargés d'appels d'offres.\nPrérequis : connaissance de base des marchés publics ou privés et utilisation courante d'un ordinateur.\nTravail pratique : inscription ou exploration guidée des portails accessibles, identification d'une opportunité internationale et préparation d'une manifestation d'intérêt ou d'une offre simulée.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/mgf-02.jpg"
   },
   {
    "id": "mxm3v5tawe8h",
@@ -446,7 +472,8 @@
    "places": "20",
    "accueil": true,
    "desc": "Objectif général\nFormer les participants à identifier les opportunités commerciales, analyser les dossiers d'appel d'offres et préparer des offres administratives, techniques et financières conformes aux exigences des marchés publics et privés en Guinée.\nCompétences visées\nÀ l'issue de la formation, le participant sera capable de :\n•\tIdentifier et analyser les avis d'appels d'offres.\n•\tComprendre les dossiers d'appel d'offres (DAO).\n•\tVérifier les conditions d'éligibilité.\n•\tConstituer un dossier administratif conforme.\n•\tÉlaborer une offre technique structurée.\n•\tPréparer une proposition financière.\n•\tUtiliser la plateforme TÉLÉMO.\n•\tPréparer et effectuer une soumission électronique.\n•\tIdentifier les erreurs susceptibles d'entraîner le rejet d'une offre.\nContenu pédagogique\nModules\tVolume\nModule 1. Environnement des marchés publics et privés en Guinée\t4 h\nModule 2. Recherche et identification des opportunités\t4 h\nModule 3. Analyse des DAO et critères d'éligibilité\t6 h\nModule 4. Constitution du dossier administratif\t4 h\nModule 5. Élaboration de l'offre technique\t6 h\nModule 6. Élaboration de l'offre financière\t4 h\nModule 7. Utilisation de TÉLÉMO et soumission électronique\t4 h\nModule 8. Simulation pratique et évaluation\t4 h\nTotal\t36 h\nPublic cible\n•\tEntrepreneurs et dirigeants de PME.\n•\tEntreprises de BTP et de fournitures.\n•\tResponsables commerciaux.\n•\tResponsables des marchés et appels d'offres.\n•\tConsultants et bureaux d'études.\n•\tFournisseurs de l'administration publique.\nPrérequis : connaissance générale du fonctionnement d'une entreprise. La maîtrise de base de l'informatique est souhaitable.\nOutils pédagogiques : TÉLÉMO, Microsoft Word, Excel et dossiers réels ou anonymisés d'appels d'offres.\nTravail pratique : constitution complète d'un dossier de soumission à partir d'un DAO guinéen.",
-   "devise2": "CAD"
+   "devise2": "CAD",
+   "image": "assets/img/formations/mgf-01.jpg"
   },
   {
    "id": "mxm3wsu9bw9s",
@@ -463,7 +490,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nFormer des professionnels capables de coordonner des programmes et projets de développement, d'assurer la gestion des équipes, de suivre les activités, de maîtriser les ressources et de produire des rapports conformes aux exigences des partenaires techniques et financiers.\nCompétences visées\n•\tComprendre les fonctions d'un coordinateur de programme.\n•\tÉlaborer un plan de travail annuel.\n•\tCoordonner les équipes et partenaires.\n•\tOrganiser l'exécution des activités.\n•\tPlanifier et suivre les ressources.\n•\tSuperviser les budgets.\n•\tGérer les risques opérationnels.\n•\tAssurer le suivi des indicateurs.\n•\tProduire les rapports techniques et financiers.\n•\tOrganiser les réunions de coordination et de revue des performances.\nContenu pédagogique\nModules\tVolume\nModule 1. Principes de coordination des programmes\t4 h\nModule 2. Conception et structuration des programmes\t4 h\nModule 3. Planification opérationnelle et plans de travail\t4 h\nModule 4. Coordination des équipes et partenaires\t4 h\nModule 5. Gestion administrative et financière des programmes\t6 h\nModule 6. Suivi des activités, indicateurs et résultats\t4 h\nModule 7. Gestion des risques et résolution des problèmes\t4 h\nModule 8. Reporting technique et financier\t4 h\nModule 9. Simulation de coordination d'un programme\t2 h\nTotal\t36 h\nPublic cible\n•\tCoordonnateurs de programmes.\n•\tChefs de projets.\n•\tResponsables d'ONG.\n•\tGestionnaires de projets financés par les bailleurs.\n•\tChargés de programmes.\n•\tConsultants.\n•\tCadres des administrations publiques.\nPrérequis : expérience professionnelle ou connaissances de base en gestion administrative, management ou gestion de projets.\nLogiciels : MS Project, Microsoft Excel, Power BI et Microsoft 365.\nTravail pratique : élaboration d'un plan de travail annuel, d'un tableau de bord de suivi et d'un rapport de coordination.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/mgf-03.jpg"
   },
   {
    "id": "mxm3xvm14tbi",
@@ -480,7 +508,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nRenforcer les capacités des acteurs publics et privés en matière de gouvernance, de réglementation, de transparence et de régulation des marchés publics en Guinée.\nCompétences visées\n•\tComprendre le cadre institutionnel de la commande publique.\n•\tIdentifier les responsabilités des acteurs.\n•\tComprendre les différentes étapes de passation.\n•\tAppliquer les principes de transparence et de concurrence.\n•\tIdentifier les risques de non-conformité.\n•\tComprendre les mécanismes de contrôle et de régulation.\nContenu pédagogique\nModules\tVolume\nCadre juridique et institutionnel de la commande publique\t3 h\nProcédures de passation et responsabilités des acteurs\t3 h\nTransparence, éthique et prévention des conflits d'intérêts\t2 h\nContrôle, régulation et gestion des réclamations\t2 h\nÉtudes de cas pratiques\t2 h\nTotal\t12 h\nPublic cible : agents publics, responsables des marchés, autorités contractantes, entreprises, consultants et collectivités territoriales.\nPrérequis : aucun prérequis spécifique.\nOutils : textes réglementaires applicables, dossiers de marchés et études de cas guinéens.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/mgf-04.jpg"
   },
   {
    "id": "mxm3yedlp6mc",
@@ -497,7 +526,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Objectif général\nDévelopper les compétences nécessaires à la gestion financière et budgétaire des entreprises, ONG et projets de développement.\nCompétences visées\n•\tÉlaborer un budget de projet.\n•\tSuivre les dépenses et engagements.\n•\tContrôler les écarts budgétaires.\n•\tGérer la trésorerie.\n•\tPréparer les états financiers de suivi.\n•\tProduire des rapports financiers.\n•\tAssurer la traçabilité des dépenses.\nContenu pédagogique\nModules\tVolume\nPrincipes de gestion financière des projets\t3 h\nÉlaboration et structuration du budget\t4 h\nSuivi des dépenses et contrôle budgétaire\t4 h\nComptabilité et gestion de trésorerie\t3 h\nReporting financier et justification des dépenses\t2 h\nExercices pratiques sur Excel\t2 h\nTotal\t18 h\nPublic cible : responsables administratifs et financiers, comptables, gestionnaires de projets, responsables d'ONG et entrepreneurs.\nPrérequis : notions élémentaires de gestion ou de comptabilité.\nLogiciel : Microsoft Excel.\nTravail pratique : construction d'un budget de projet et production d'un tableau de suivi financier.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/mgf-05.jpg"
   },
   {
    "id": "mxm3zv228q61",
@@ -514,7 +544,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Durée : 36 heures\nNiveau : Débutant – A1\nObjectif général\nPermettre aux participants d'acquérir les bases fondamentales de la langue anglaise afin de comprendre et de communiquer dans des situations simples de la vie quotidienne.\nCompétences visées\nÀ la fin de la formation, le participant sera capable de :\n•\tSe présenter et présenter une autre personne.\n•\tComprendre et utiliser des expressions courantes.\n•\tPoser des questions simples et y répondre.\n•\tIdentifier les nombres, les dates, les heures et les lieux.\n•\tConstruire des phrases simples.\n•\tParticiper à de courts dialogues.\nContenu pédagogique\nModules\tContenu\tVolume\n1\tAlphabet, prononciation et phonétique de base\t4 h\n2\tSalutations, présentations et expressions courantes\t6 h\n3\tNombres, dates, heures et vocabulaire quotidien\t5 h\n4\tGrammaire élémentaire et construction des phrases\t7 h\n5\tVerbes fondamentaux et présent simple\t6 h\n6\tCompréhension orale et dialogues pratiques\t8 h\nTotal\t\t36 h\nMéthodes pédagogiques\n•\tCours interactifs.\n•\tExercices de prononciation.\n•\tDialogues et jeux de rôle.\n•\tExercices de compréhension orale.\n•\tTravaux individuels et en groupe.\nPublic cible : Débutants, étudiants, demandeurs d'emploi et professionnels souhaitant acquérir les bases de l'anglais.\nPrérequis : Aucun.\nÉvaluation : Test écrit, compréhension orale et entretien oral élémentaire.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/lan-01.jpg"
   },
   {
    "id": "mxm41g5oc9tp",
@@ -527,7 +558,8 @@
    "duree": "36 heures",
    "places": "20",
    "devise2": "CAD",
-   "desc": "Niveau : Initiation – introduction au niveau A1\nObjectif général\nIntroduire les participants à la langue allemande et leur permettre de communiquer dans des situations simples de la vie quotidienne.\nCompétences visées\n•\tReconnaître et prononcer les sons de base.\n•\tSe présenter et saluer.\n•\tComprendre des expressions simples.\n•\tUtiliser les nombres, dates et heures.\n•\tConstruire des phrases élémentaires.\n•\tParticiper à des dialogues simples.\nContenu pédagogique\n1.\tAlphabet et prononciation.\n2.\tSalutations et présentations.\n3.\tNombres, dates et heures.\n4.\tVocabulaire de la vie quotidienne.\n5.\tStructures grammaticales élémentaires.\n6.\tDialogues et communication pratique.\nPublic cible : Étudiants, professionnels, candidats à la mobilité internationale et personnes intéressées par la langue allemande.\nPrérequis : Aucun.\nÉvaluation : Exercices écrits, compréhension et expression orale."
+   "desc": "Niveau : Initiation – introduction au niveau A1\nObjectif général\nIntroduire les participants à la langue allemande et leur permettre de communiquer dans des situations simples de la vie quotidienne.\nCompétences visées\n•\tReconnaître et prononcer les sons de base.\n•\tSe présenter et saluer.\n•\tComprendre des expressions simples.\n•\tUtiliser les nombres, dates et heures.\n•\tConstruire des phrases élémentaires.\n•\tParticiper à des dialogues simples.\nContenu pédagogique\n1.\tAlphabet et prononciation.\n2.\tSalutations et présentations.\n3.\tNombres, dates et heures.\n4.\tVocabulaire de la vie quotidienne.\n5.\tStructures grammaticales élémentaires.\n6.\tDialogues et communication pratique.\nPublic cible : Étudiants, professionnels, candidats à la mobilité internationale et personnes intéressées par la langue allemande.\nPrérequis : Aucun.\nÉvaluation : Exercices écrits, compréhension et expression orale.",
+   "image": "assets/img/formations/lan-05.jpg"
   },
   {
    "id": "mxm42vs5z8hq",
@@ -540,7 +572,8 @@
    "duree": "36 heures",
    "places": "20",
    "devise2": "CAD",
-   "desc": "Niveau : Initiation\nObjectif général\nIntroduire les participants au chinois mandarin et développer leurs capacités de communication élémentaire dans les relations commerciales et professionnelles.\nCompétences visées\n•\tReconnaître et prononcer les sons fondamentaux du mandarin.\n•\tComprendre les principes du Pinyin et des tons.\n•\tUtiliser des expressions simples.\n•\tSe présenter et présenter son entreprise.\n•\tEmployer le vocabulaire commercial de base.\n•\tCommuniquer dans des situations simples avec des partenaires chinois.\nContenu pédagogique\n1.\tIntroduction au mandarin et aux tons.\n2.\tPinyin et caractères chinois fondamentaux.\n3.\tSalutations et présentations.\n4.\tNombres, dates et expressions courantes.\n5.\tVocabulaire commercial et professionnel.\n6.\tCommunication dans les achats et les échanges commerciaux.\nPublic cible : entrepreneurs, importateurs, commerçants, responsables commerciaux et entreprises travaillant avec des partenaires chinois.\nPrérequis : Aucun.\nÉvaluation : Exercices de prononciation, dialogues et mise en situation commerciale."
+   "desc": "Niveau : Initiation\nObjectif général\nIntroduire les participants au chinois mandarin et développer leurs capacités de communication élémentaire dans les relations commerciales et professionnelles.\nCompétences visées\n•\tReconnaître et prononcer les sons fondamentaux du mandarin.\n•\tComprendre les principes du Pinyin et des tons.\n•\tUtiliser des expressions simples.\n•\tSe présenter et présenter son entreprise.\n•\tEmployer le vocabulaire commercial de base.\n•\tCommuniquer dans des situations simples avec des partenaires chinois.\nContenu pédagogique\n1.\tIntroduction au mandarin et aux tons.\n2.\tPinyin et caractères chinois fondamentaux.\n3.\tSalutations et présentations.\n4.\tNombres, dates et expressions courantes.\n5.\tVocabulaire commercial et professionnel.\n6.\tCommunication dans les achats et les échanges commerciaux.\nPublic cible : entrepreneurs, importateurs, commerçants, responsables commerciaux et entreprises travaillant avec des partenaires chinois.\nPrérequis : Aucun.\nÉvaluation : Exercices de prononciation, dialogues et mise en situation commerciale.",
+   "image": "assets/img/formations/lan-04.jpg"
   },
   {
    "id": "mxm43cjva4fq",
@@ -557,7 +590,8 @@
    "places": "20",
    "devise2": "CAD",
    "desc": "Niveau : Élémentaire – A2\nObjectif général\nRenforcer les capacités de compréhension et d'expression orale et écrite afin de permettre aux apprenants de communiquer dans des situations courantes et professionnelles.\nCompétences visées\nLe participant sera capable de :\n•\tDécrire ses activités et son environnement.\n•\tCommuniquer dans des situations quotidiennes.\n•\tComprendre des conversations courantes.\n•\tUtiliser les principaux temps verbaux.\n•\tRédiger des messages et courriers simples.\n•\tParticiper à des échanges professionnels élémentaires.\nContenu pédagogique\nModules\tContenu\tVolume\n1\tRévision et consolidation des bases\t4 h\n2\tTemps verbaux et structures grammaticales\t7 h\n3\tExpression orale et conversations courantes\t6 h\n4\tCompréhension de textes et documents simples\t5 h\n5\tRédaction de courriers et messages professionnels\t6 h\n6\tCommunication téléphonique et échanges professionnels\t8 h\nTotal\t\t36 h\nMéthodes pédagogiques\n•\tConversations dirigées.\n•\tSimulations de situations professionnelles.\n•\tExercices de rédaction.\n•\tCompréhension de documents.\n•\tTravaux pratiques en groupe.\nPublic cible : Étudiants, professionnels et personnes ayant déjà acquis les bases de l'anglais.\nPrérequis : Avoir validé le niveau 1 ou réussir le test de positionnement correspondant au niveau A2.\nÉvaluation : Compréhension orale et écrite, expression orale et rédaction.",
-   "accueil": true
+   "accueil": true,
+   "image": "assets/img/formations/lan-02.jpg"
   },
   {
    "id": "mxm44t0ze6vx",
@@ -573,7 +607,8 @@
    "session": "1er au 30 avril 2027",
    "places": "20",
    "devise2": "CAD",
-   "desc": "Niveau : Intermédiaire – B1\nObjectif général\nDévelopper l'autonomie linguistique des participants afin de leur permettre de communiquer efficacement dans des environnements professionnels et internationaux.\nCompétences visées\nLe participant sera capable de :\n•\tParticiper à des conversations plus élaborées.\n•\tPrésenter ses idées et défendre un point de vue.\n•\tComprendre des documents professionnels.\n•\tRédiger des rapports et courriers structurés.\n•\tParticiper à des réunions professionnelles.\n•\tRéaliser une présentation en anglais.\n•\tParticiper à un entretien professionnel.\nContenu pédagogique\nModules\tContenu\tVolume\n1\tPerfectionnement grammatical et vocabulaire\t5 h\n2\tExpression orale et argumentation\t6 h\n3\tCompréhension de documents professionnels\t5 h\n4\tRédaction de courriers, rapports et comptes rendus\t6 h\n5\tPrésentations professionnelles et réunions\t7 h\n6\tNégociation, entretien d'embauche et communication internationale\t7 h\nTotal\t\t36 h\nMéthodes pédagogiques\n•\tÉtudes de cas.\n•\tSimulations de réunions.\n•\tPrésentations individuelles.\n•\tExercices de négociation.\n•\tRédaction professionnelle.\n•\tÉchanges et débats.\nPublic cible : Cadres, entrepreneurs, étudiants, responsables de projets et professionnels.\nPrérequis : Avoir validé le niveau 2 ou justifier d'un niveau A2 solide.\nÉvaluation : Épreuve écrite, présentation orale et simulation d'une situation professionnelle."
+   "desc": "Niveau : Intermédiaire – B1\nObjectif général\nDévelopper l'autonomie linguistique des participants afin de leur permettre de communiquer efficacement dans des environnements professionnels et internationaux.\nCompétences visées\nLe participant sera capable de :\n•\tParticiper à des conversations plus élaborées.\n•\tPrésenter ses idées et défendre un point de vue.\n•\tComprendre des documents professionnels.\n•\tRédiger des rapports et courriers structurés.\n•\tParticiper à des réunions professionnelles.\n•\tRéaliser une présentation en anglais.\n•\tParticiper à un entretien professionnel.\nContenu pédagogique\nModules\tContenu\tVolume\n1\tPerfectionnement grammatical et vocabulaire\t5 h\n2\tExpression orale et argumentation\t6 h\n3\tCompréhension de documents professionnels\t5 h\n4\tRédaction de courriers, rapports et comptes rendus\t6 h\n5\tPrésentations professionnelles et réunions\t7 h\n6\tNégociation, entretien d'embauche et communication internationale\t7 h\nTotal\t\t36 h\nMéthodes pédagogiques\n•\tÉtudes de cas.\n•\tSimulations de réunions.\n•\tPrésentations individuelles.\n•\tExercices de négociation.\n•\tRédaction professionnelle.\n•\tÉchanges et débats.\nPublic cible : Cadres, entrepreneurs, étudiants, responsables de projets et professionnels.\nPrérequis : Avoir validé le niveau 2 ou justifier d'un niveau A2 solide.\nÉvaluation : Épreuve écrite, présentation orale et simulation d'une situation professionnelle.",
+   "image": "assets/img/formations/lan-03.jpg"
   },
   {
    "id": "mxmgv5tms7xc",
@@ -590,7 +625,8 @@
    "desc": "Objectif général\nDévelopper les compétences techniques nécessaires à la modernisation des exploitations agricoles à travers la mécanisation, la maîtrise de l'eau et l'amélioration des systèmes de production.\nObjectifs spécifiques\n•\tComprendre les systèmes de production agricole modernes.\n•\tIdentifier les équipements adaptés aux exploitations.\n•\tMaîtriser les principes de base de l'irrigation.\n•\tOrganiser les opérations culturales.\n•\tAméliorer la productivité des exploitations.\n•\tComprendre les principes de gestion des équipements agricoles.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tSystèmes agricoles et planification des productions\t4 h\nM2\tMécanisation agricole et choix des équipements\t8 h\nM3\tTechniques d'irrigation et gestion de l'eau\t8 h\nM4\tPréparation des sols et conduite des cultures\t6 h\nM5\tGestion des rendements et optimisation des intrants\t6 h\nM6\tEntretien des équipements et organisation des travaux\t4 h\nTotal\t\t36 h\nCompétences visées\n•\tIdentifier les équipements agricoles appropriés.\n•\tPlanifier les travaux de production.\n•\tChoisir un système d'irrigation adapté.\n•\tOrganiser les opérations de mécanisation.\n•\tMettre en place des indicateurs de rendement.\n•\tParticiper à la modernisation d'une exploitation agricole.\nPublic cible\n•\tTechniciens agricoles.\n•\tResponsables d'exploitations.\n•\tEntrepreneurs agricoles.\n•\tAgents de développement rural.\n•\tGestionnaires de coopératives.\n•\tPromoteurs de projets d'aménagement agricole.\nPrérequis : connaissances générales en agriculture recommandées.\nTravaux pratiques : élaboration d'un plan simplifié de mécanisation et d'irrigation pour une exploitation rizicole ou maraîchère.",
    "accueil": true,
    "devise2": "CAD",
-   "devise": "CAD"
+   "devise": "CAD",
+   "image": "assets/img/formations/agr-02.jpg"
   },
   {
    "id": "myag7elk7oew",
@@ -607,7 +643,8 @@
    "session": "15 mars au 15 avril 2027",
    "places": "20",
    "accueil": true,
-   "desc": "Objectif général\nFormer des professionnels capables d'organiser, de gérer et de développer des exploitations d'élevage modernes, productives et économiquement rentables.\nObjectifs spécifiques\n•\tIdentifier les différents systèmes d'élevage.\n•\tOrganiser une exploitation avicole et pastorale.\n•\tComprendre les besoins alimentaires des animaux.\n•\tMaîtriser les principes de gestion sanitaire.\n•\tAméliorer les conditions de production.\n•\tÉvaluer la rentabilité d'une exploitation.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tPrésentation des filières animales en Guinée\t3 h\nM2\tAviculture : poulets de chair et poules pondeuses\t8 h\nM3\tÉlevage des bovins, ovins et caprins\t6 h\nM4\tAlimentation et formulation des rations\t5 h\nM5\tHygiène, biosécurité et prévention sanitaire\t4 h\nM6\tGestion économique et rentabilité des élevages\t4 h\nTotal\t\t30 h\nCompétences visées\n•\tOrganiser une unité d'élevage.\n•\tIdentifier les besoins alimentaires des animaux.\n•\tMettre en œuvre des mesures de biosécurité.\n•\tOrganiser le suivi des productions.\n•\tÉvaluer les coûts d'exploitation.\n•\tPréparer un projet d'élevage commercial.\nPublic cible\n•\tÉleveurs et entrepreneurs.\n•\tPromoteurs de fermes avicoles.\n•\tGestionnaires d'exploitations animales.\n•\tTechniciens d'élevage.\n•\tCoopératives et organisations professionnelles.\nPrérequis : aucun diplôme spécialisé obligatoire.\nTravaux pratiques : conception d'un plan simplifié d'une ferme avicole ou d'une exploitation d'élevage mixte.\nNote pédagogique : cette formation ne remplace pas une qualification vétérinaire et ne donne pas compétence pour poser des diagnostics ou prescrire des traitements."
+   "desc": "Objectif général\nFormer des professionnels capables d'organiser, de gérer et de développer des exploitations d'élevage modernes, productives et économiquement rentables.\nObjectifs spécifiques\n•\tIdentifier les différents systèmes d'élevage.\n•\tOrganiser une exploitation avicole et pastorale.\n•\tComprendre les besoins alimentaires des animaux.\n•\tMaîtriser les principes de gestion sanitaire.\n•\tAméliorer les conditions de production.\n•\tÉvaluer la rentabilité d'une exploitation.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tPrésentation des filières animales en Guinée\t3 h\nM2\tAviculture : poulets de chair et poules pondeuses\t8 h\nM3\tÉlevage des bovins, ovins et caprins\t6 h\nM4\tAlimentation et formulation des rations\t5 h\nM5\tHygiène, biosécurité et prévention sanitaire\t4 h\nM6\tGestion économique et rentabilité des élevages\t4 h\nTotal\t\t30 h\nCompétences visées\n•\tOrganiser une unité d'élevage.\n•\tIdentifier les besoins alimentaires des animaux.\n•\tMettre en œuvre des mesures de biosécurité.\n•\tOrganiser le suivi des productions.\n•\tÉvaluer les coûts d'exploitation.\n•\tPréparer un projet d'élevage commercial.\nPublic cible\n•\tÉleveurs et entrepreneurs.\n•\tPromoteurs de fermes avicoles.\n•\tGestionnaires d'exploitations animales.\n•\tTechniciens d'élevage.\n•\tCoopératives et organisations professionnelles.\nPrérequis : aucun diplôme spécialisé obligatoire.\nTravaux pratiques : conception d'un plan simplifié d'une ferme avicole ou d'une exploitation d'élevage mixte.\nNote pédagogique : cette formation ne remplace pas une qualification vétérinaire et ne donne pas compétence pour poser des diagnostics ou prescrire des traitements.",
+   "image": "assets/img/formations/agr-03.jpg"
   },
   {
    "id": "myb683zx6gdj",
@@ -624,7 +661,8 @@
    "session": "10 au 20 février 2027",
    "places": "15",
    "desc": "Contenu de la formation\n•\tIntroduction aux systèmes d'information géographique (SIG).\n•\tPrise en main de QGIS et des outils de cartographie numérique.\n•\tGéoréférencement et traitement des données spatiales.\n•\tExploitation des images satellitaires pour l'étude des territoires miniers.\n•\tInitiation à la télédétection et à l'interprétation des images.\n•\tCartographie des zones d'exploration et des sites d'exploitation.\n•\tUtilisation des outils numériques pour le suivi de l'évolution des sites miniers.\n•\tIntroduction aux applications de l'IA dans l'analyse géospatiale.\nObjectifs pédagogiques\n•\tMaîtriser les fonctionnalités fondamentales d'un logiciel SIG.\n•\tProduire des cartes thématiques et géologiques numériques.\n•\tExploiter les images satellitaires dans les études minières.\n•\tAnalyser et représenter les données géographiques.\n•\tUtiliser les outils numériques pour le suivi et la surveillance des sites miniers.\nPublic cible\n•\tGéologues et techniciens miniers.\n•\tGéomaticiens et cartographes.\n•\tTechniciens topographes.\n•\tÉtudiants en géologie, géographie et environnement.\n•\tAgents des bureaux d'études et sociétés minières.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/mg-c02.jpg"
   },
   {
    "id": "myb6c9nma5ws",
@@ -641,7 +679,8 @@
    "session": "17 au 20 janvier 2027",
    "places": "10",
    "desc": "Contenu de la formation\n•\tPrincipes fondamentaux de la santé et sécurité au travail dans les mines.\n•\tIdentification des dangers et évaluation des risques professionnels.\n•\tPrévention des accidents liés aux engins et équipements miniers.\n•\tPort et contrôle des équipements de protection individuelle (EPI).\n•\tSécurité des opérations de forage, d'extraction et de transport.\n•\tPrévention des risques chimiques, physiques et environnementaux.\n•\tGestion des situations d'urgence et des incidents.\n•\tIntroduction aux systèmes de management HSE et à la culture de sécurité.\nObjectifs pédagogiques\n•\tIdentifier les principaux risques liés aux activités minières.\n•\tAppliquer les mesures de prévention et de protection.\n•\tParticiper aux inspections de sécurité.\n•\tComprendre les procédures d'urgence et de gestion des incidents.\n•\tContribuer à l'amélioration de la culture de sécurité en entreprise.\nPublic cible\n•\tAgents et techniciens des sociétés minières.\n•\tSuperviseurs et chefs d'équipe.\n•\tResponsables HSE et assistants sécurité.\n•\tConducteurs d'engins et opérateurs miniers.\n•\tPersonnel des entreprises de sous-traitance minière.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/mg-c03.jpg"
   },
   {
    "id": "myb6h6iljdt9",
@@ -658,7 +697,8 @@
    "session": "20 au 25 janvier 2027",
    "places": "10",
    "desc": "Contenu de la formation\n•\tIntroduction à la maintenance industrielle et à la maintenance prédictive.\n•\tPrincipes de fonctionnement des équipements miniers.\n•\tCollecte et analyse des données de fonctionnement des machines.\n•\tInitiation à l'intelligence artificielle appliquée à la maintenance.\n•\tDétection des anomalies et anticipation des défaillances.\n•\tAnalyse des indicateurs de performance des équipements.\n•\tUtilisation des outils numériques pour le suivi de maintenance.\n•\tÉtudes de cas : pelles hydrauliques, bulldozers, camions miniers, concasseurs et convoyeurs.\nObjectifs pédagogiques\n•\tComprendre les principes de la maintenance prédictive.\n•\tIdentifier les applications de l'IA dans la surveillance des équipements.\n•\tAnalyser les données de fonctionnement des machines.\n•\tDétecter les signes précurseurs de certaines défaillances.\n•\tContribuer à la réduction des arrêts et des coûts de maintenance.\nPublic cible\n•\tTechniciens et agents de maintenance industrielle.\n•\tMécaniciens et électromécaniciens.\n•\tIngénieurs et techniciens miniers.\n•\tResponsables de maintenance et chefs d'atelier.\n•\tPersonnel technique des sociétés minières et sous-traitants.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/mg-c04.jpg"
   },
   {
    "id": "myb79ikbnqfl",
@@ -669,7 +709,8 @@
    "titre": "MG-SC01 – Intelligence artificielle appliquée à la gestion environnementale et au suivi des sites miniers",
    "categorie": "Mines et industries",
    "duree": "Sur mesure",
-   "desc": "Contenu de la formation\n•\tPrincipes de gestion environnementale des projets miniers.\n•\tUtilisation de l'IA pour le suivi des impacts environnementaux.\n•\tAnalyse des données relatives à la qualité de l'eau, de l'air et des sols.\n•\tExploitation des images satellitaires pour surveiller les sites miniers.\n•\tDétection assistée des changements d'occupation des sols.\n•\tSuivi numérique des plans de gestion environnementale et sociale (PGES).\n•\tApplications de l'IA dans la réhabilitation et la restauration des sites miniers.\n•\tÉlaboration de tableaux de bord environnementaux intelligents.\nObjectifs pédagogiques\n•\tIntégrer les outils d'IA dans le suivi environnemental minier.\n•\tAnalyser les données environnementales et détecter les anomalies.\n•\tAméliorer les dispositifs de surveillance des sites miniers.\n•\tProduire des rapports et tableaux de bord environnementaux.\n•\tRenforcer les capacités de suivi et d'évaluation des impacts environnementaux.\nPublic cible\n•\tResponsables environnementaux des sociétés minières.\n•\tExperts et consultants en environnement.\n•\tResponsables HSE et développement durable.\n•\tBureaux d'études environnementales.\n•\tAgents des administrations et organismes de contrôle."
+   "desc": "Contenu de la formation\n•\tPrincipes de gestion environnementale des projets miniers.\n•\tUtilisation de l'IA pour le suivi des impacts environnementaux.\n•\tAnalyse des données relatives à la qualité de l'eau, de l'air et des sols.\n•\tExploitation des images satellitaires pour surveiller les sites miniers.\n•\tDétection assistée des changements d'occupation des sols.\n•\tSuivi numérique des plans de gestion environnementale et sociale (PGES).\n•\tApplications de l'IA dans la réhabilitation et la restauration des sites miniers.\n•\tÉlaboration de tableaux de bord environnementaux intelligents.\nObjectifs pédagogiques\n•\tIntégrer les outils d'IA dans le suivi environnemental minier.\n•\tAnalyser les données environnementales et détecter les anomalies.\n•\tAméliorer les dispositifs de surveillance des sites miniers.\n•\tProduire des rapports et tableaux de bord environnementaux.\n•\tRenforcer les capacités de suivi et d'évaluation des impacts environnementaux.\nPublic cible\n•\tResponsables environnementaux des sociétés minières.\n•\tExperts et consultants en environnement.\n•\tResponsables HSE et développement durable.\n•\tBureaux d'études environnementales.\n•\tAgents des administrations et organismes de contrôle.",
+   "image": "assets/img/formations/mg-sc01.jpg"
   },
   {
    "id": "myb7dkktad6q",
@@ -680,7 +721,8 @@
    "titre": "MG-SC02 – Planification, optimisation et management intelligent des projets miniers",
    "categorie": "Mines et industries",
    "duree": "Sur mesure",
-   "desc": "Contenu de la formation\n•\tFondamentaux de la gestion des projets miniers.\n•\tPlanification technique et opérationnelle des activités minières.\n•\tGestion des coûts, des ressources et des délais.\n•\tUtilisation de l'IA dans la planification et le suivi des projets.\n•\tAnalyse prédictive des risques et des performances.\n•\tExploitation des outils numériques de gestion de projets.\n•\tAutomatisation des tableaux de bord et du reporting.\n•\tOptimisation des opérations et aide à la décision.\n•\tÉtudes de cas sur les projets miniers et industriels.\nObjectifs pédagogiques\n•\tRenforcer les compétences en management des projets miniers.\n•\tUtiliser les outils numériques et l'IA pour optimiser la planification.\n•\tAméliorer le suivi des coûts, des délais et des performances.\n•\tAnticiper les risques et faciliter la prise de décision.\n•\tMettre en place des dispositifs intelligents de pilotage des projets.\nPublic cible\n•\tDirecteurs et responsables de projets miniers.\n•\tIngénieurs et chefs de projets.\n•\tResponsables techniques et opérationnels.\n•\tResponsables administratifs et financiers.\n•\tConsultants et bureaux d'études."
+   "desc": "Contenu de la formation\n•\tFondamentaux de la gestion des projets miniers.\n•\tPlanification technique et opérationnelle des activités minières.\n•\tGestion des coûts, des ressources et des délais.\n•\tUtilisation de l'IA dans la planification et le suivi des projets.\n•\tAnalyse prédictive des risques et des performances.\n•\tExploitation des outils numériques de gestion de projets.\n•\tAutomatisation des tableaux de bord et du reporting.\n•\tOptimisation des opérations et aide à la décision.\n•\tÉtudes de cas sur les projets miniers et industriels.\nObjectifs pédagogiques\n•\tRenforcer les compétences en management des projets miniers.\n•\tUtiliser les outils numériques et l'IA pour optimiser la planification.\n•\tAméliorer le suivi des coûts, des délais et des performances.\n•\tAnticiper les risques et faciliter la prise de décision.\n•\tMettre en place des dispositifs intelligents de pilotage des projets.\nPublic cible\n•\tDirecteurs et responsables de projets miniers.\n•\tIngénieurs et chefs de projets.\n•\tResponsables techniques et opérationnels.\n•\tResponsables administratifs et financiers.\n•\tConsultants et bureaux d'études.",
+   "image": "assets/img/formations/mg-sc02.jpg"
   },
   {
    "id": "myb7fps3hpok",
@@ -691,7 +733,8 @@
    "titre": "MG-SC03 – Réglementation minière, gouvernance des ressources naturelles et contenu local en Guinée",
    "categorie": "Mines et industries",
    "duree": "Sur mesure",
-   "desc": "Contenu de la formation\n•\tPrésentation du cadre institutionnel et réglementaire du secteur minier guinéen.\n•\tÉtude des dispositions fondamentales du Code minier guinéen.\n•\tRégime des titres miniers et des autorisations.\n•\tObligations administratives, sociales et environnementales des sociétés minières.\n•\tPrincipes de gouvernance et de transparence dans la gestion des ressources naturelles.\n•\tPolitique de contenu local et développement des entreprises nationales.\n•\tProcédures de sous-traitance et relations entre sociétés minières et fournisseurs locaux.\n•\tSuivi des engagements et obligations des opérateurs miniers.\n•\tÉtudes de cas et analyse de situations pratiques en Guinée.\nObjectifs pédagogiques\n•\tComprendre le cadre juridique et institutionnel du secteur minier guinéen.\n•\tMaîtriser les principales obligations réglementaires des opérateurs miniers.\n•\tComprendre les mécanismes de gouvernance des ressources naturelles.\n•\tIdentifier les opportunités liées au contenu local et à la sous-traitance.\n•\tAméliorer la conformité réglementaire et la gestion des relations institutionnelles.\nPublic cible\n•\tCadres des sociétés minières et entreprises sous-traitantes.\n•\tResponsables juridiques et administratifs.\n•\tEntrepreneurs et fournisseurs du secteur minier.\n•\tAgents des administrations publiques.\n•\tConsultants et professionnels de la gouvernance des ressources naturelles."
+   "desc": "Contenu de la formation\n•\tPrésentation du cadre institutionnel et réglementaire du secteur minier guinéen.\n•\tÉtude des dispositions fondamentales du Code minier guinéen.\n•\tRégime des titres miniers et des autorisations.\n•\tObligations administratives, sociales et environnementales des sociétés minières.\n•\tPrincipes de gouvernance et de transparence dans la gestion des ressources naturelles.\n•\tPolitique de contenu local et développement des entreprises nationales.\n•\tProcédures de sous-traitance et relations entre sociétés minières et fournisseurs locaux.\n•\tSuivi des engagements et obligations des opérateurs miniers.\n•\tÉtudes de cas et analyse de situations pratiques en Guinée.\nObjectifs pédagogiques\n•\tComprendre le cadre juridique et institutionnel du secteur minier guinéen.\n•\tMaîtriser les principales obligations réglementaires des opérateurs miniers.\n•\tComprendre les mécanismes de gouvernance des ressources naturelles.\n•\tIdentifier les opportunités liées au contenu local et à la sous-traitance.\n•\tAméliorer la conformité réglementaire et la gestion des relations institutionnelles.\nPublic cible\n•\tCadres des sociétés minières et entreprises sous-traitantes.\n•\tResponsables juridiques et administratifs.\n•\tEntrepreneurs et fournisseurs du secteur minier.\n•\tAgents des administrations publiques.\n•\tConsultants et professionnels de la gouvernance des ressources naturelles.",
+   "image": "assets/img/formations/mg-sc03.jpg"
   },
   {
    "id": "myb9gbo1e49h",
@@ -707,7 +750,8 @@
    "devise": "CAD",
    "session": "17 au 20 février 2027",
    "desc": "Objectif général\nPermettre aux participants de comprendre les mécanismes de contrôle interne, d'identifier les risques financiers et opérationnels et de préparer les organisations aux exigences d'audit des projets financés par les bailleurs.\nCompétences visées\n•\tComprendre les principes de contrôle interne.\n•\tIdentifier les risques financiers.\n•\tVérifier la conformité des dépenses.\n•\tContrôler les pièces justificatives.\n•\tPréparer les dossiers d'audit.\n•\tIdentifier les anomalies et proposer des mesures correctives.\n•\tComprendre les exigences de conformité des bailleurs.\nContenu pédagogique\nModules\tVolume\nPrincipes d'audit et de contrôle interne\t2 h\nCartographie des risques financiers et opérationnels\t2 h\nContrôle des dépenses et pièces justificatives\t3 h\nConformité aux procédures des bailleurs\t2 h\nPréparation et suivi des recommandations d'audit\t2 h\nÉtude de cas pratique\t1 h\nTotal\t12 h\nPublic cible : auditeurs, comptables, responsables financiers, ONG, gestionnaires de projets et consultants.\nPrérequis : notions de comptabilité, de gestion financière ou de gestion de projets.\nTravail pratique : contrôle d'un échantillon de dépenses et élaboration d'une fiche de constatation.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/mgf-06.jpg"
   },
   {
    "id": "myb9n2ardpks",
@@ -723,7 +767,8 @@
    "devise": "CAD",
    "session": "17 au 20 mars 2027",
    "desc": "Objectif général\nFormer les participants à identifier les sources de financement et à préparer des demandes de financement destinées aux institutions financières, aux partenaires techniques et financiers et aux fonds internationaux.\nCompétences visées\n•\tIdentifier les mécanismes de financement.\n•\tRechercher les appels à propositions.\n•\tAnalyser les critères d'éligibilité.\n•\tStructurer une note conceptuelle.\n•\tPréparer une proposition de projet.\n•\tÉlaborer un budget de financement.\n•\tConstruire des partenariats.\n•\tPréparer un dossier de demande de financement.\nContenu pédagogique\nModules\tVolume\nPanorama des mécanismes de financement\t2 h\nRecherche des fonds et appels à propositions\t2 h\nAnalyse des critères d'éligibilité\t2 h\nÉlaboration d'une note conceptuelle\t2 h\nConstruction du budget et plan de financement\t2 h\nSimulation d'une demande de financement\t2 h\nTotal\t12 h\nPublic cible : entrepreneurs, ONG, associations, consultants, collectivités territoriales, porteurs de projets et bureaux d'études.\nPrérequis : disposer d'une idée de projet ou d'une expérience dans la gestion d'une organisation.\nOutils : Word, Excel et portails de financement des institutions partenaires.\nTravail pratique : préparation d'une note conceptuelle accompagnée d'un budget prévisionnel.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/mgf-07.jpg"
   },
   {
    "id": "myb9rv1gddsm",
@@ -733,7 +778,8 @@
    "statut": "Prévue",
    "titre": "MGF-08 – Élaboration des business plans et études de faisabilité",
    "categorie": "Management, finance et gestion des projets",
-   "desc": "Objectif général\nAccompagner les entrepreneurs, entreprises et porteurs de projets dans la conception de projets économiquement viables, financièrement rentables et susceptibles d'obtenir un financement.\nCompétences visées\n•\tRéaliser une analyse de marché.\n•\tIdentifier les opportunités commerciales.\n•\tDéfinir un modèle économique.\n•\tÉvaluer les besoins d'investissement.\n•\tRéaliser une étude de faisabilité.\n•\tConstruire un plan financier.\n•\tCalculer les indicateurs de rentabilité.\n•\tPréparer un dossier destiné aux investisseurs ou établissements financiers.\nContenu pédagogique\n1.\tIdentification et formulation du projet.\n2.\tAnalyse du marché et étude de la concurrence.\n3.\tÉtude technique et organisationnelle.\n4.\tÉvaluation des investissements.\n5.\tPrévisions financières et plan de trésorerie.\n6.\tAnalyse de rentabilité et de sensibilité.\n7.\tRédaction et présentation du business plan.\nPublic cible : entrepreneurs, investisseurs, PME, promoteurs immobiliers, entreprises de BTP, porteurs de projets et consultants.\nPrérequis : disposer d'un projet d'entreprise ou d'investissement.\nLivrable : business plan structuré et modèle financier prévisionnel."
+   "desc": "Objectif général\nAccompagner les entrepreneurs, entreprises et porteurs de projets dans la conception de projets économiquement viables, financièrement rentables et susceptibles d'obtenir un financement.\nCompétences visées\n•\tRéaliser une analyse de marché.\n•\tIdentifier les opportunités commerciales.\n•\tDéfinir un modèle économique.\n•\tÉvaluer les besoins d'investissement.\n•\tRéaliser une étude de faisabilité.\n•\tConstruire un plan financier.\n•\tCalculer les indicateurs de rentabilité.\n•\tPréparer un dossier destiné aux investisseurs ou établissements financiers.\nContenu pédagogique\n1.\tIdentification et formulation du projet.\n2.\tAnalyse du marché et étude de la concurrence.\n3.\tÉtude technique et organisationnelle.\n4.\tÉvaluation des investissements.\n5.\tPrévisions financières et plan de trésorerie.\n6.\tAnalyse de rentabilité et de sensibilité.\n7.\tRédaction et présentation du business plan.\nPublic cible : entrepreneurs, investisseurs, PME, promoteurs immobiliers, entreprises de BTP, porteurs de projets et consultants.\nPrérequis : disposer d'un projet d'entreprise ou d'investissement.\nLivrable : business plan structuré et modèle financier prévisionnel.",
+   "image": "assets/img/formations/mgf-08.jpg"
   },
   {
    "id": "myb9tdftrpzq",
@@ -743,7 +789,8 @@
    "statut": "Inscriptions ouvertes",
    "titre": "MGF-09 – Gestion des contrats, exécution et suivi des marchés",
    "categorie": "Management, finance et gestion des projets",
-   "desc": "Objectif général\nRenforcer les capacités des entreprises et gestionnaires dans l'administration, l'exécution et le suivi des contrats de travaux, de fournitures et de prestations intellectuelles.\nCompétences visées\n•\tComprendre les clauses contractuelles.\n•\tPréparer le démarrage des contrats.\n•\tSuivre les délais et livrables.\n•\tGérer les modifications contractuelles.\n•\tContrôler les obligations des parties.\n•\tGérer les situations de retard et de non-conformité.\n•\tPréparer les décomptes et dossiers de paiement.\n•\tOrganiser la réception et la clôture des marchés.\nContenu pédagogique\n1.\tPrincipes d'administration des contrats.\n2.\tAnalyse des clauses et obligations contractuelles.\n3.\tOrdres de service et démarrage des marchés.\n4.\tSuivi des délais et contrôle des livrables.\n5.\tGestion des modifications et avenants.\n6.\tGestion des réclamations et différends.\n7.\tRéception, paiement et clôture des contrats.\nPublic cible : entreprises BTP, fournisseurs, responsables de marchés, ingénieurs, chefs de projets, consultants et administrations.\nPrérequis : connaissance générale des marchés publics ou privés.\nLivrable : tableau de suivi contractuel et dossier pratique de gestion d'un contrat."
+   "desc": "Objectif général\nRenforcer les capacités des entreprises et gestionnaires dans l'administration, l'exécution et le suivi des contrats de travaux, de fournitures et de prestations intellectuelles.\nCompétences visées\n•\tComprendre les clauses contractuelles.\n•\tPréparer le démarrage des contrats.\n•\tSuivre les délais et livrables.\n•\tGérer les modifications contractuelles.\n•\tContrôler les obligations des parties.\n•\tGérer les situations de retard et de non-conformité.\n•\tPréparer les décomptes et dossiers de paiement.\n•\tOrganiser la réception et la clôture des marchés.\nContenu pédagogique\n1.\tPrincipes d'administration des contrats.\n2.\tAnalyse des clauses et obligations contractuelles.\n3.\tOrdres de service et démarrage des marchés.\n4.\tSuivi des délais et contrôle des livrables.\n5.\tGestion des modifications et avenants.\n6.\tGestion des réclamations et différends.\n7.\tRéception, paiement et clôture des contrats.\nPublic cible : entreprises BTP, fournisseurs, responsables de marchés, ingénieurs, chefs de projets, consultants et administrations.\nPrérequis : connaissance générale des marchés publics ou privés.\nLivrable : tableau de suivi contractuel et dossier pratique de gestion d'un contrat.",
+   "image": "assets/img/formations/mgf-09.jpg"
   },
   {
    "id": "myb9vjuvcsz4",
@@ -753,7 +800,8 @@
    "statut": "Inscriptions ouvertes",
    "titre": "MGF-10 – Suivi-évaluation, cadre logique et gestion axée sur les résultats",
    "categorie": "Management, finance et gestion des projets",
-   "desc": "Objectif général\nDévelopper les compétences des professionnels dans la conception et la mise en œuvre des dispositifs de suivi-évaluation des programmes et projets de développement.\nCompétences visées\n•\tConstruire un cadre logique.\n•\tDéfinir les objectifs et résultats attendus.\n•\tIdentifier les indicateurs de performance.\n•\tÉlaborer un plan de suivi-évaluation.\n•\tOrganiser la collecte des données.\n•\tAnalyser les résultats.\n•\tPréparer les rapports de performance.\n•\tFormuler des recommandations d'amélioration.\nContenu pédagogique\n1.\tPrincipes du suivi-évaluation.\n2.\tGestion axée sur les résultats.\n3.\tConstruction du cadre logique.\n4.\tDéfinition des indicateurs de performance.\n5.\tÉlaboration du plan de suivi-évaluation.\n6.\tCollecte et analyse des données.\n7.\tReporting et tableaux de bord.\n8.\tÉvaluation des résultats et recommandations.\nPublic cible : coordonnateurs de programmes, responsables de suivi-évaluation, ONG, consultants, administrations et partenaires de développement.\nPrérequis : connaissance de base de la gestion de projets.\nLogiciels : Excel, Power BI et outils de collecte numérique adaptés aux projets.\nLivrable : cadre logique, matrice d'indicateurs et plan de suivi-évaluation."
+   "desc": "Objectif général\nDévelopper les compétences des professionnels dans la conception et la mise en œuvre des dispositifs de suivi-évaluation des programmes et projets de développement.\nCompétences visées\n•\tConstruire un cadre logique.\n•\tDéfinir les objectifs et résultats attendus.\n•\tIdentifier les indicateurs de performance.\n•\tÉlaborer un plan de suivi-évaluation.\n•\tOrganiser la collecte des données.\n•\tAnalyser les résultats.\n•\tPréparer les rapports de performance.\n•\tFormuler des recommandations d'amélioration.\nContenu pédagogique\n1.\tPrincipes du suivi-évaluation.\n2.\tGestion axée sur les résultats.\n3.\tConstruction du cadre logique.\n4.\tDéfinition des indicateurs de performance.\n5.\tÉlaboration du plan de suivi-évaluation.\n6.\tCollecte et analyse des données.\n7.\tReporting et tableaux de bord.\n8.\tÉvaluation des résultats et recommandations.\nPublic cible : coordonnateurs de programmes, responsables de suivi-évaluation, ONG, consultants, administrations et partenaires de développement.\nPrérequis : connaissance de base de la gestion de projets.\nLogiciels : Excel, Power BI et outils de collecte numérique adaptés aux projets.\nLivrable : cadre logique, matrice d'indicateurs et plan de suivi-évaluation.",
+   "image": "assets/img/formations/mgf-10.jpg"
   },
   {
    "id": "mybeqv3327vk",
@@ -769,7 +817,8 @@
    "devise": "CAD",
    "session": "10 au 15 mars 2027",
    "desc": "Objectif général\nFormer les participants aux outils numériques de cartographie, d'analyse spatiale et de planification urbaine pour accompagner le développement territorial et l'aménagement des collectivités.\nContenu pédagogique\n1.\tIntroduction à l'urbanisme et à la planification territoriale.\n2.\tConcepts fondamentaux des systèmes d'information géographique.\n3.\tAcquisition et organisation des données géographiques.\n4.\tCartographie numérique et analyse spatiale.\n5.\tGestion des données foncières et occupation des sols.\n6.\tÉlaboration d'un projet pratique de cartographie territoriale.\nLogiciel principal : QGIS.\nCompétences visées\n•\tExploiter les données géographiques.\n•\tProduire des cartes thématiques.\n•\tAnalyser l'occupation des sols.\n•\tParticiper à des études d'aménagement.\n•\tUtiliser les outils SIG dans la planification territoriale.\nPublic cible : urbanistes, géographes, ingénieurs, collectivités locales, bureaux d'études et services techniques de l'administration.\nPrérequis : connaissances élémentaires en informatique et géographie.\nCertification : CEF Conseil.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/ibi-07.jpg"
   },
   {
    "id": "mybeujuaaz35",
@@ -785,7 +834,8 @@
    "devise": "CAD",
    "session": "20 au 25 mars 2027",
    "desc": "Objectif général\nDévelopper les compétences nécessaires à l'analyse, l'évaluation économique, la gestion et la valorisation du patrimoine immobilier.\nContenu pédagogique\n1.\tFondamentaux de l'expertise immobilière.\n2.\tIdentification et classification des biens immobiliers.\n3.\tMéthodes d'évaluation de la valeur immobilière.\n4.\tAnalyse du marché immobilier et des facteurs de valorisation.\n5.\tGestion locative et administration des biens.\n6.\tÉlaboration de rapports d'évaluation immobilière.\nLogiciels et outils : Excel, outils de gestion immobilière et SIG.\nCompétences visées\n•\tIdentifier les caractéristiques d'un bien immobilier.\n•\tAppliquer les méthodes usuelles d'évaluation.\n•\tAnalyser les facteurs de valeur.\n•\tÉlaborer des rapports d'expertise.\n•\tOrganiser la gestion d'un patrimoine immobilier.\nPublic cible : agents immobiliers, promoteurs, investisseurs, gestionnaires immobiliers, bureaux d'études et techniciens.\nPrérequis : notions de base en immobilier ou gestion.\nCertification : CEF Conseil.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/ibi-08.jpg"
   },
   {
    "id": "mybewz5y73bj",
@@ -801,7 +851,8 @@
    "devise": "CAD",
    "session": "10 au 15 avril 2027",
    "desc": "Objectif général\nFormer les participants aux méthodes d'inspection, d'identification des désordres, de diagnostic technique et d'évaluation de l'état général des bâtiments.\nContenu pédagogique\n1.\tIntroduction au diagnostic technique des bâtiments.\n2.\tIdentification des pathologies et désordres des ouvrages.\n3.\tDiagnostic des fissures, infiltrations et dégradations.\n4.\tInspection des structures et éléments de construction.\n5.\tMéthodes de contrôle et outils de diagnostic.\n6.\tÉlaboration d'un rapport de diagnostic et recommandations techniques.\nOutils techniques : humidimètre, fissuromètre, niveau laser, appareil de contrôle du béton selon disponibilité, Excel et outils de rédaction technique.\nCompétences visées\n•\tRéaliser une inspection visuelle méthodique.\n•\tIdentifier les principales pathologies du bâtiment.\n•\tÉvaluer les désordres apparents.\n•\tPréparer un rapport technique de diagnostic.\n•\tFormuler des recommandations de maintenance ou d'investigation complémentaire.\nPublic cible : ingénieurs civils, techniciens BTP, architectes, experts immobiliers, gestionnaires de patrimoine et entreprises de construction.\nPrérequis : connaissances de base en construction et matériaux.\nCertification : CEF Conseil.\nPrécision : cette formation prépare au diagnostic technique de premier niveau. Les investigations spécialisées et expertises structurelles réglementées nécessitent les compétences et habilitations appropriées.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/ibi-09.jpg"
   },
   {
    "id": "mybf17l4d80t",
@@ -811,7 +862,8 @@
    "statut": "Prévue",
    "titre": "IBI-10 – Conception et dimensionnement des infrastructures routières",
    "categorie": "Ingénierie, BTP et immobilier",
-   "desc": "Objectif : renforcer les compétences en études, conception géométrique, dimensionnement et préparation technique des projets routiers.\nContenu indicatif\n•\tÉtudes préliminaires et reconnaissance du terrain.\n•\tConception géométrique des routes.\n•\tÉtudes de terrassement et profils en long et en travers.\n•\tDimensionnement des chaussées.\n•\tÉtudes d'assainissement et drainage.\n•\tProduction des plans et documents techniques.\nLogiciel principal : Autodesk Civil 3D.\nPublic cible : ingénieurs routiers, bureaux d'études, entreprises de travaux publics et services techniques.\nDurée : définie selon les besoins du commanditaire."
+   "desc": "Objectif : renforcer les compétences en études, conception géométrique, dimensionnement et préparation technique des projets routiers.\nContenu indicatif\n•\tÉtudes préliminaires et reconnaissance du terrain.\n•\tConception géométrique des routes.\n•\tÉtudes de terrassement et profils en long et en travers.\n•\tDimensionnement des chaussées.\n•\tÉtudes d'assainissement et drainage.\n•\tProduction des plans et documents techniques.\nLogiciel principal : Autodesk Civil 3D.\nPublic cible : ingénieurs routiers, bureaux d'études, entreprises de travaux publics et services techniques.\nDurée : définie selon les besoins du commanditaire.",
+   "image": "assets/img/formations/ibi-10.jpg"
   },
   {
    "id": "mybf37kti122",
@@ -821,7 +873,8 @@
    "statut": "Inscriptions ouvertes",
    "titre": "IBI-11 – Gestion technique et maintenance des bâtiments et infrastructures",
    "categorie": "Ingénierie, BTP et immobilier",
-   "desc": "Objectif : développer les capacités des gestionnaires et responsables techniques dans l'exploitation, l'entretien et la maintenance des bâtiments et infrastructures.\nContenu indicatif\n•\tOrganisation de la maintenance immobilière.\n•\tMaintenance préventive et corrective.\n•\tGestion des équipements techniques.\n•\tSuivi des interventions et des prestataires.\n•\tGestion des coûts de maintenance.\n•\tÉlaboration d'un plan de maintenance.\nLogiciel principal : solution de gestion technique du patrimoine, selon les équipements et besoins du client.\nPublic cible : gestionnaires immobiliers, responsables techniques, entreprises, administrations et exploitants d'infrastructures.\nDurée : définie selon les besoins du commanditaire."
+   "desc": "Objectif : développer les capacités des gestionnaires et responsables techniques dans l'exploitation, l'entretien et la maintenance des bâtiments et infrastructures.\nContenu indicatif\n•\tOrganisation de la maintenance immobilière.\n•\tMaintenance préventive et corrective.\n•\tGestion des équipements techniques.\n•\tSuivi des interventions et des prestataires.\n•\tGestion des coûts de maintenance.\n•\tÉlaboration d'un plan de maintenance.\nLogiciel principal : solution de gestion technique du patrimoine, selon les équipements et besoins du client.\nPublic cible : gestionnaires immobiliers, responsables techniques, entreprises, administrations et exploitants d'infrastructures.\nDurée : définie selon les besoins du commanditaire.",
+   "image": "assets/img/formations/ibi-11.jpg"
   },
   {
    "id": "mybf4lyjfxfd",
@@ -831,7 +884,8 @@
    "statut": "Inscriptions ouvertes",
    "titre": "IBI-12 – Analyse des données et automatisation des études en génie civil",
    "categorie": "Ingénierie, BTP et immobilier",
-   "desc": "Objectif : initier les ingénieurs et techniciens à l'exploitation des données et à l'automatisation de tâches techniques dans les projets de génie civil.\nContenu indicatif\n•\tIntroduction à l'analyse des données techniques.\n•\tInitiation à Python appliqué au génie civil.\n•\tAutomatisation des calculs répétitifs.\n•\tTraitement des données de chantier.\n•\tCréation de tableaux de suivi et de rapports.\n•\tApplications pratiques sur des données de projets.\nLogiciels et outils : Python, Excel et bibliothèques d'analyse de données.\nPublic cible : ingénieurs, techniciens, bureaux d'études, responsables de projets et analystes techniques.\nDurée : définie selon les besoins du commanditaire."
+   "desc": "Objectif : initier les ingénieurs et techniciens à l'exploitation des données et à l'automatisation de tâches techniques dans les projets de génie civil.\nContenu indicatif\n•\tIntroduction à l'analyse des données techniques.\n•\tInitiation à Python appliqué au génie civil.\n•\tAutomatisation des calculs répétitifs.\n•\tTraitement des données de chantier.\n•\tCréation de tableaux de suivi et de rapports.\n•\tApplications pratiques sur des données de projets.\nLogiciels et outils : Python, Excel et bibliothèques d'analyse de données.\nPublic cible : ingénieurs, techniciens, bureaux d'études, responsables de projets et analystes techniques.\nDurée : définie selon les besoins du commanditaire.",
+   "image": "assets/img/formations/ibi-12.jpg"
   },
   {
    "id": "mybjtabqnsxc",
@@ -847,7 +901,8 @@
    "devise": "CAD",
    "session": "20 au 25 janvier 2027",
    "desc": "Objectif général : développer les compétences nécessaires à la création et à la gestion d'une exploitation piscicole commerciale.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tIntroduction à la pisciculture et aux opportunités en Guinée\t3 h\nM2\tAménagement et gestion des bassins\t4 h\nM3\tAlimentation et croissance des poissons\t4 h\nM4\tQualité de l'eau et suivi de la production\t3 h\nM5\tGestion économique et commercialisation\t4 h\nTotal\t\t18 h\nCompétences visées : choisir un système de production, organiser les bassins, suivre la croissance des poissons et évaluer les coûts d'une exploitation piscicole.\nPublic cible : pisciculteurs, entrepreneurs, promoteurs de fermes aquacoles, techniciens et investisseurs.\nPrérequis : aucun prérequis spécialisé.\nTravaux pratiques : élaboration d'un schéma d'exploitation piscicole commerciale.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/agr-04.jpg"
   },
   {
    "id": "mybjycovc7sz",
@@ -863,7 +918,8 @@
    "devise": "CAD",
    "session": "20 au 25 mars 2027",
    "desc": "Objectif général : développer les compétences permettant de transformer, conserver et valoriser les produits agricoles locaux.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tIdentification des produits agricoles transformables\t3 h\nM2\tTechniques de transformation agroalimentaire\t5 h\nM3\tConservation, séchage et conditionnement\t4 h\nM4\tHygiène et sécurité alimentaire\t3 h\nM5\tCalcul des coûts et commercialisation\t3 h\nTotal\t\t18 h\nCompétences visées :\n•\tIdentifier les possibilités de transformation locale.\n•\tChoisir des techniques de conservation adaptées.\n•\tOrganiser une petite unité de transformation.\n•\tAppliquer les bonnes pratiques d'hygiène.\n•\tÉvaluer les coûts de production.\nPublic cible : entrepreneurs agroalimentaires, coopératives, transformateurs, jeunes promoteurs et responsables de PME.\nPrérequis : aucun diplôme spécialisé obligatoire.\nTravaux pratiques : conception d'un processus de transformation et de conditionnement d'un produit local (manioc, mangue, ananas ou riz).",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/agr-05.jpg"
   },
   {
    "id": "mybk0fk6u3ja",
@@ -878,7 +934,8 @@
    "prix": "150",
    "devise": "CAD",
    "session": "10 au 15 février 2027",
-   "desc": "Objectif général : renforcer les capacités organisationnelles et managériales des coopératives et organisations professionnelles agricoles.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tOrganisation et fonctionnement des coopératives\t3 h\nM2\tGouvernance, gestion administrative et financière\t3 h\nM3\tStructuration des chaînes de valeur agricoles\t3 h\nM4\tCommercialisation collective et partenariats\t3 h\nTotal\t\t12 h\nCompétences visées :\n•\tOrganiser une coopérative agricole.\n•\tComprendre les responsabilités des organes de gouvernance.\n•\tÉlaborer un plan d'action collectif.\n•\tStructurer les relations entre producteurs et acheteurs.\n•\tDévelopper des partenariats commerciaux.\nPublic cible : dirigeants de coopératives, responsables d'organisations paysannes, agents de projets, gestionnaires de groupements et entrepreneurs agricoles.\nPrérequis : expérience associative ou agricole souhaitable.\nTravaux pratiques : élaboration d'un plan de développement d'une coopérative agricole."
+   "desc": "Objectif général : renforcer les capacités organisationnelles et managériales des coopératives et organisations professionnelles agricoles.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tOrganisation et fonctionnement des coopératives\t3 h\nM2\tGouvernance, gestion administrative et financière\t3 h\nM3\tStructuration des chaînes de valeur agricoles\t3 h\nM4\tCommercialisation collective et partenariats\t3 h\nTotal\t\t12 h\nCompétences visées :\n•\tOrganiser une coopérative agricole.\n•\tComprendre les responsabilités des organes de gouvernance.\n•\tÉlaborer un plan d'action collectif.\n•\tStructurer les relations entre producteurs et acheteurs.\n•\tDévelopper des partenariats commerciaux.\nPublic cible : dirigeants de coopératives, responsables d'organisations paysannes, agents de projets, gestionnaires de groupements et entrepreneurs agricoles.\nPrérequis : expérience associative ou agricole souhaitable.\nTravaux pratiques : élaboration d'un plan de développement d'une coopérative agricole.",
+   "image": "assets/img/formations/agr-06.jpg"
   },
   {
    "id": "mybk3f7jfao0",
@@ -894,7 +951,8 @@
    "devise": "CAD",
    "session": "15 au 20 mars 2027",
    "desc": "Objectif général : promouvoir les pratiques agricoles durables permettant de préserver les ressources naturelles et d'améliorer la résilience des exploitations face aux changements climatiques.\nContenu pédagogique\nModules\tContenu\tDurée\nM1\tPrincipes de l'agriculture durable\t3 h\nM2\tGestion et conservation des sols\t3 h\nM3\tGestion de l'eau et adaptation climatique\t3 h\nM4\tAgroforesterie et protection des ressources naturelles\t3 h\nTotal\t\t12 h\nCompétences visées :\n•\tIdentifier les pratiques agricoles durables.\n•\tPrévenir l'érosion et la dégradation des sols.\n•\tOptimiser l'utilisation des ressources en eau.\n•\tIntégrer les principes de résilience climatique.\n•\tPromouvoir l'agroforesterie.\nPublic cible : techniciens agricoles, exploitants, agents de développement rural, ONG et responsables de projets environnementaux.\nPrérequis : aucun prérequis spécialisé obligatoire.\nTravaux pratiques : élaboration d'un plan simplifié de gestion durable d'une exploitation agricole.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/agr-07.jpg"
   },
   {
    "id": "mybk65cfm1f2",
@@ -905,7 +963,8 @@
    "titre": "AGR-08 – Études de faisabilité et montage de projets agricoles et agro-industriels",
    "rythme": "Tous les 3 mois",
    "categorie": "Agriculture, élevage et développement durable",
-   "desc": "Objectif général\nFormer les cadres et porteurs de projets à l'identification, l'étude, la conception et la structuration de projets agricoles et agro-industriels.\nAxes de formation\n1.\tIdentification des opportunités d'investissement.\n2.\tAnalyse du marché et de la demande.\n3.\tÉtudes techniques et choix des technologies.\n4.\tÉvaluation des besoins en infrastructures et équipements.\n5.\tAnalyse financière et économique.\n6.\tÉlaboration du business plan.\n7.\tRecherche de financement et présentation du projet.\nCompétences visées\n•\tRéaliser une étude de préfaisabilité.\n•\tStructurer un projet agricole.\n•\tÉlaborer un budget prévisionnel.\n•\tÉvaluer les risques techniques et financiers.\n•\tPréparer un dossier de recherche de financement.\nPublic cible : bureaux d'études, investisseurs, consultants, cadres de projets, administrations et promoteurs agro-industriels.\nDurée indicative : 24 à 36 heures.\nLivrable pédagogique : dossier simplifié de faisabilité d'un projet agricole ou agro-industriel."
+   "desc": "Objectif général\nFormer les cadres et porteurs de projets à l'identification, l'étude, la conception et la structuration de projets agricoles et agro-industriels.\nAxes de formation\n1.\tIdentification des opportunités d'investissement.\n2.\tAnalyse du marché et de la demande.\n3.\tÉtudes techniques et choix des technologies.\n4.\tÉvaluation des besoins en infrastructures et équipements.\n5.\tAnalyse financière et économique.\n6.\tÉlaboration du business plan.\n7.\tRecherche de financement et présentation du projet.\nCompétences visées\n•\tRéaliser une étude de préfaisabilité.\n•\tStructurer un projet agricole.\n•\tÉlaborer un budget prévisionnel.\n•\tÉvaluer les risques techniques et financiers.\n•\tPréparer un dossier de recherche de financement.\nPublic cible : bureaux d'études, investisseurs, consultants, cadres de projets, administrations et promoteurs agro-industriels.\nDurée indicative : 24 à 36 heures.\nLivrable pédagogique : dossier simplifié de faisabilité d'un projet agricole ou agro-industriel.",
+   "image": "assets/img/formations/agr-08.jpg"
   },
   {
    "id": "mybk83nzl1n7",
@@ -916,7 +975,8 @@
    "titre": "AGR-09 – Gestion des infrastructures agricoles, magasins de stockage et chaînes de froid",
    "categorie": "Agriculture, élevage et développement durable",
    "duree": "24 heures",
-   "desc": "Objectif général\nRenforcer les compétences des professionnels chargés de la gestion des infrastructures de stockage, de conservation et de distribution des produits agricoles.\nAxes de formation\n1.\tTypologie des infrastructures de stockage agricole.\n2.\tGestion des magasins et entrepôts.\n3.\tTechniques de conservation des produits.\n4.\tFonctionnement et gestion des chambres froides.\n5.\tOrganisation des flux logistiques.\n6.\tSuivi des stocks et gestion des pertes.\n7.\tMaintenance préventive des équipements.\nCompétences visées\n•\tOrganiser un magasin de stockage.\n•\tMettre en place un système de gestion des stocks.\n•\tSuivre les conditions de conservation.\n•\tOrganiser les flux d'approvisionnement.\n•\tPrévenir les pertes après récolte.\n•\tPlanifier la maintenance des équipements.\nPublic cible : gestionnaires d'entrepôts, responsables logistiques, coopératives, entreprises agroalimentaires, projets agricoles et collectivités.\nDurée indicative : 18 à 24 heures.\nLivrable pédagogique : plan de gestion d'un magasin agricole ou d'une plateforme de stockage frigorifique."
+   "desc": "Objectif général\nRenforcer les compétences des professionnels chargés de la gestion des infrastructures de stockage, de conservation et de distribution des produits agricoles.\nAxes de formation\n1.\tTypologie des infrastructures de stockage agricole.\n2.\tGestion des magasins et entrepôts.\n3.\tTechniques de conservation des produits.\n4.\tFonctionnement et gestion des chambres froides.\n5.\tOrganisation des flux logistiques.\n6.\tSuivi des stocks et gestion des pertes.\n7.\tMaintenance préventive des équipements.\nCompétences visées\n•\tOrganiser un magasin de stockage.\n•\tMettre en place un système de gestion des stocks.\n•\tSuivre les conditions de conservation.\n•\tOrganiser les flux d'approvisionnement.\n•\tPrévenir les pertes après récolte.\n•\tPlanifier la maintenance des équipements.\nPublic cible : gestionnaires d'entrepôts, responsables logistiques, coopératives, entreprises agroalimentaires, projets agricoles et collectivités.\nDurée indicative : 18 à 24 heures.\nLivrable pédagogique : plan de gestion d'un magasin agricole ou d'une plateforme de stockage frigorifique.",
+   "image": "assets/img/formations/agr-09.jpg"
   },
   {
    "id": "mybk9kd2xpjf",
@@ -927,7 +987,8 @@
    "titre": "AGR-10 – Normes sanitaires, qualité, traçabilité et certification des produits agricoles destinés à l'exportation",
    "categorie": "Agriculture, élevage et développement durable",
    "duree": "24 heures",
-   "desc": "Objectif général\nFormer les professionnels aux exigences de qualité, d'hygiène, de traçabilité et de conformité applicables aux produits agricoles et agroalimentaires commercialisés sur les marchés nationaux et internationaux.\nAxes de formation\n1.\tIntroduction aux normes de qualité agroalimentaire.\n2.\tBonnes pratiques agricoles et d'hygiène.\n3.\tPrincipes HACCP et maîtrise des risques sanitaires.\n4.\tTraçabilité des produits agricoles.\n5.\tConditionnement et étiquetage.\n6.\tExigences documentaires pour l'exportation.\n7.\tPrincipes de certification et de contrôle qualité.\nCompétences visées\n•\tIdentifier les exigences de qualité.\n•\tMettre en place un système simplifié de traçabilité.\n•\tAppliquer les bonnes pratiques d'hygiène.\n•\tPréparer les documents de suivi qualité.\n•\tComprendre les exigences des marchés d'exportation.\nPublic cible : entreprises agroalimentaires, exportateurs, responsables qualité, coopératives, bureaux de contrôle, projets de développement et cadres des administrations.\nDurée indicative : 24 heures.\nLivrable pédagogique : modèle de plan de traçabilité et de contrôle qualité d'un produit agricole.\nPrécision : cette formation porte sur la préparation à la conformité et ne vaut pas délivrance d'une certification réglementaire de produit ou d'entreprise."
+   "desc": "Objectif général\nFormer les professionnels aux exigences de qualité, d'hygiène, de traçabilité et de conformité applicables aux produits agricoles et agroalimentaires commercialisés sur les marchés nationaux et internationaux.\nAxes de formation\n1.\tIntroduction aux normes de qualité agroalimentaire.\n2.\tBonnes pratiques agricoles et d'hygiène.\n3.\tPrincipes HACCP et maîtrise des risques sanitaires.\n4.\tTraçabilité des produits agricoles.\n5.\tConditionnement et étiquetage.\n6.\tExigences documentaires pour l'exportation.\n7.\tPrincipes de certification et de contrôle qualité.\nCompétences visées\n•\tIdentifier les exigences de qualité.\n•\tMettre en place un système simplifié de traçabilité.\n•\tAppliquer les bonnes pratiques d'hygiène.\n•\tPréparer les documents de suivi qualité.\n•\tComprendre les exigences des marchés d'exportation.\nPublic cible : entreprises agroalimentaires, exportateurs, responsables qualité, coopératives, bureaux de contrôle, projets de développement et cadres des administrations.\nDurée indicative : 24 heures.\nLivrable pédagogique : modèle de plan de traçabilité et de contrôle qualité d'un produit agricole.\nPrécision : cette formation porte sur la préparation à la conformité et ne vaut pas délivrance d'une certification réglementaire de produit ou d'entreprise.",
+   "image": "assets/img/formations/agr-10.jpg"
   },
   {
    "id": "mybkszxi49ly",
@@ -943,7 +1004,8 @@
    "devise": "CAD",
    "session": "15 au 20 février 2027",
    "desc": "Objectif : acquérir les méthodes de gestion des déchets et de prévention des pollutions dans les entreprises et les projets industriels.\nModules\tContenu\tDurée\nM1\tIdentification et classification des déchets\t2 h\nM2\tCollecte, tri, stockage et transport\t3 h\nM3\tGestion des déchets dangereux et miniers\t3 h\nM4\tPrévention des pollutions et valorisation\t2 h\nM5\tPlan de gestion des déchets\t2 h\nTotal\t\t12 h\nPublic cible : entreprises minières, industries, responsables environnementaux, collectivités et gestionnaires de déchets.\nLivrable pédagogique : modèle de plan de gestion des déchets industriels.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/ees-c02.jpg"
   },
   {
    "id": "mybkvp4efu0n",
@@ -958,7 +1020,8 @@
    "prix": "200",
    "devise": "CAD",
    "session": "10 au 15 mars 2027",
-   "desc": "Objectif : familiariser les professionnels avec les principales exigences environnementales et sociales des projets financés par les institutions internationales.\nModules\tContenu\tDurée\nM1\tPrincipes des sauvegardes environnementales et sociales\t3 h\nM2\tCadre environnemental et social de la Banque mondiale\t4 h\nM3\tSystème de sauvegardes intégré de la BAD\t3 h\nM4\tNormes de performance IFC\t3 h\nM5\tGestion des parties prenantes et mécanisme de plaintes\t2 h\nM6\tÉtude de cas et exercice pratique\t3 h\nTotal\t\t18 h\nPublic cible : consultants, bureaux d'études, responsables environnementaux, ONG, administrations et coordonnateurs de projets.\nLivrable pédagogique : matrice de conformité environnementale et sociale."
+   "desc": "Objectif : familiariser les professionnels avec les principales exigences environnementales et sociales des projets financés par les institutions internationales.\nModules\tContenu\tDurée\nM1\tPrincipes des sauvegardes environnementales et sociales\t3 h\nM2\tCadre environnemental et social de la Banque mondiale\t4 h\nM3\tSystème de sauvegardes intégré de la BAD\t3 h\nM4\tNormes de performance IFC\t3 h\nM5\tGestion des parties prenantes et mécanisme de plaintes\t2 h\nM6\tÉtude de cas et exercice pratique\t3 h\nTotal\t\t18 h\nPublic cible : consultants, bureaux d'études, responsables environnementaux, ONG, administrations et coordonnateurs de projets.\nLivrable pédagogique : matrice de conformité environnementale et sociale.",
+   "image": "assets/img/formations/ees-c03.jpg"
   },
   {
    "id": "mybkyfz2lncc",
@@ -974,7 +1037,8 @@
    "devise": "CAD",
    "session": "20 au 25 mars 2027",
    "desc": "Objectif : préparer les participants à prévenir les situations d'urgence et à appliquer les premières mesures de protection et d'intervention.\nModules\tContenu\tDurée\nM1\tIdentification des situations d'urgence\t2 h\nM2\tPrévention et lutte contre les incendies\t3 h\nM3\tPrincipes de premiers secours\t3 h\nM4\tÉvacuation et organisation des secours\t2 h\nM5\tSimulation pratique et évaluation\t2 h\nTotal\t\t12 h\nPublic cible : agents HSE, responsables de sites, chefs d'équipe, personnel industriel, entreprises BTP et minières.\nLivrable pédagogique : exercice de simulation d'urgence et fiche de conduite à tenir.",
-   "une": true
+   "une": true,
+   "image": "assets/img/formations/ees-c04.jpg"
   },
   {
    "id": "mybl1ap2mjh2",
@@ -985,7 +1049,8 @@
    "titre": "EES-SC01 – Audit HSE, diagnostic de conformité et mise en place ISO 45001",
    "rythme": "Tous les 3 mois",
    "categorie": "Énergie, environnement et santé-sécurité",
-   "desc": "Objectif général\nAccompagner les entreprises dans l'évaluation de leurs pratiques HSE et l'amélioration de leur système de management de la santé et sécurité au travail.\nContenu indicatif\n1.\tDiagnostic initial du système HSE.\n2.\tAnalyse des exigences réglementaires.\n3.\tIdentification des écarts et non-conformités.\n4.\tMéthodologie d'audit HSE.\n5.\tIntroduction aux exigences ISO 45001.\n6.\tÉlaboration d'un plan d'amélioration.\n7.\tSuivi des actions correctives.\nPublic cible : directions générales, responsables HSE, entreprises minières, industrielles et BTP.\nDurée : à déterminer selon les besoins du client."
+   "desc": "Objectif général\nAccompagner les entreprises dans l'évaluation de leurs pratiques HSE et l'amélioration de leur système de management de la santé et sécurité au travail.\nContenu indicatif\n1.\tDiagnostic initial du système HSE.\n2.\tAnalyse des exigences réglementaires.\n3.\tIdentification des écarts et non-conformités.\n4.\tMéthodologie d'audit HSE.\n5.\tIntroduction aux exigences ISO 45001.\n6.\tÉlaboration d'un plan d'amélioration.\n7.\tSuivi des actions correctives.\nPublic cible : directions générales, responsables HSE, entreprises minières, industrielles et BTP.\nDurée : à déterminer selon les besoins du client.",
+   "image": "assets/img/formations/ees-sc01.jpg"
   },
   {
    "id": "mybl4czy8s7d",
@@ -996,7 +1061,8 @@
    "titre": "EES-SC02 – Audit environnemental et mise en place d'un système ISO 14001",
    "rythme": "Tous les 3 mois",
    "categorie": "Énergie, environnement et santé-sécurité",
-   "desc": "Objectif général\nAccompagner les organisations dans l'évaluation de leurs performances environnementales et l'amélioration de leurs pratiques de management environnemental.\nContenu indicatif\n1.\tDiagnostic environnemental.\n2.\tIdentification des obligations réglementaires.\n3.\tAnalyse des aspects et impacts environnementaux.\n4.\tGestion des déchets et rejets.\n5.\tIntroduction aux exigences ISO 14001.\n6.\tÉlaboration d'un programme environnemental.\n7.\tSuivi des indicateurs et reporting.\nPublic cible : entreprises industrielles, sociétés minières, BTP, bureaux d'études et administrations.\nDurée : à déterminer selon le périmètre de la mission."
+   "desc": "Objectif général\nAccompagner les organisations dans l'évaluation de leurs performances environnementales et l'amélioration de leurs pratiques de management environnemental.\nContenu indicatif\n1.\tDiagnostic environnemental.\n2.\tIdentification des obligations réglementaires.\n3.\tAnalyse des aspects et impacts environnementaux.\n4.\tGestion des déchets et rejets.\n5.\tIntroduction aux exigences ISO 14001.\n6.\tÉlaboration d'un programme environnemental.\n7.\tSuivi des indicateurs et reporting.\nPublic cible : entreprises industrielles, sociétés minières, BTP, bureaux d'études et administrations.\nDurée : à déterminer selon le périmètre de la mission.",
+   "image": "assets/img/formations/ees-sc02.jpg"
   },
   {
    "id": "mybl669ity47",
@@ -1007,7 +1073,8 @@
    "titre": "EES-SC03 – Efficacité énergétique, audit énergétique et optimisation des installations industrielles",
    "rythme": "Tous les 3 mois",
    "categorie": "Énergie, environnement et santé-sécurité",
-   "desc": "Objectif général\nDévelopper les compétences nécessaires à l'analyse des consommations énergétiques et à l'identification des possibilités d'optimisation dans les installations industrielles et les bâtiments.\nContenu indicatif\n1.\tPrincipes de l'efficacité énergétique.\n2.\tAnalyse des factures et consommations électriques.\n3.\tDiagnostic des installations.\n4.\tIdentification des pertes énergétiques.\n5.\tOptimisation des équipements électriques.\n6.\tÉlaboration d'un plan d'économie d'énergie.\n7.\tÉvaluation des gains énergétiques et financiers.\nPublic cible : responsables techniques, ingénieurs électriciens, industriels, gestionnaires de bâtiments et bureaux d'études.\nDurée : à déterminer selon les besoins de l'entreprise."
+   "desc": "Objectif général\nDévelopper les compétences nécessaires à l'analyse des consommations énergétiques et à l'identification des possibilités d'optimisation dans les installations industrielles et les bâtiments.\nContenu indicatif\n1.\tPrincipes de l'efficacité énergétique.\n2.\tAnalyse des factures et consommations électriques.\n3.\tDiagnostic des installations.\n4.\tIdentification des pertes énergétiques.\n5.\tOptimisation des équipements électriques.\n6.\tÉlaboration d'un plan d'économie d'énergie.\n7.\tÉvaluation des gains énergétiques et financiers.\nPublic cible : responsables techniques, ingénieurs électriciens, industriels, gestionnaires de bâtiments et bureaux d'études.\nDurée : à déterminer selon les besoins de l'entreprise.",
+   "image": "assets/img/formations/ees-sc03.jpg"
   }
  ]
 }
