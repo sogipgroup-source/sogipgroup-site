@@ -292,7 +292,7 @@ ${intro ? `<div style="font-size:14px;line-height:1.6;color:#C9D6E6;margin-top:1
 <tr><td style="background:${NAVY};padding:22px 32px;text-align:center">
 <div style="color:#ffffff;font-weight:700;font-size:14px">SOGIP Group</div>
 <div style="color:${GOLD};font-size:11px;letter-spacing:2px;margin-top:4px">VISION • INNOVATION • RÉALISATION</div>
-<div style="color:#8FA3BD;font-size:12px;margin-top:10px;line-height:1.6">Bluezone, Dixinn · Conakry, Guinée<br>+224 620 52 12 49 · ${BOX}</div>
+<div style="color:#8FA3BD;font-size:12px;margin-top:10px;line-height:1.6">Bluezone, Dixinn · Conakry, Guinée<br>+224 614 99 00 78 · ${BOX}</div>
 </td></tr></table></td></tr></table></body></html>`;
 }
 function bouton(href, texte, plein) {
@@ -348,11 +348,11 @@ function mailClient(url, rec, lien, photo) {
 <p style="font-size:15px;line-height:1.7;margin:0 0 20px">Bonne nouvelle : votre annonce a été vérifiée et elle est maintenant <b>en ligne sur LeProprio</b>.</p>
 ${photo ? `<img src="${esc(photo)}" width="536" alt="" style="display:block;width:100%;height:auto;border-radius:12px;border:0;margin-bottom:18px">` : ''}
 <div style="background:${BG};border-radius:12px;padding:16px 18px;font-size:15px"><b>${esc(rec.titre || 'Votre annonce')}</b>${rec.quartier ? `<div style="color:${MUT};font-size:13.5px;margin-top:4px">${esc(rec.quartier)}</div>` : ''}</div>`;
-  const pied = bouton(lien, 'Voir mon annonce', true) + `<div style="font-size:13px;color:${MUT};line-height:1.6;margin-top:14px">Pour toute question ou modification, écrivez-nous sur WhatsApp au +224 620 52 12 49.<br>Merci de votre confiance,<br><b style="color:${INK}">L'équipe LeProprio · SOGIP Group</b></div>`;
+  const pied = bouton(lien, 'Voir mon annonce', true) + `<div style="font-size:13px;color:${MUT};line-height:1.6;margin-top:14px">Pour toute question ou modification, écrivez-nous sur WhatsApp au +224 614 99 00 78.<br>Merci de votre confiance,<br><b style="color:${INK}">L'équipe LeProprio · SOGIP Group</b></div>`;
   return cadre(url, { eyebrow: 'LeProprio · SOGIP Immobilier', titre: 'Votre annonce est en ligne', intro: '', corps, pied });
 }
 function echec(url) {
-  return new Response('<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Envoi impossible · SOGIP Group</title><body style="font-family:system-ui,sans-serif;max-width:520px;margin:15vh auto;padding:0 24px;text-align:center;color:#0B2545"><h1 style="font-size:1.4rem">Votre message n\'a pas pu être envoyé</h1><p>Merci de réessayer dans un instant, ou de nous écrire sur WhatsApp au <a href="https://wa.me/224620521249">+224 620 52 12 49</a>.</p><p><a href="' + url.origin + '/contact.html">Retour au formulaire</a></p></body></html>', { status: 502, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
+  return new Response('<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Envoi impossible · SOGIP Group</title><body style="font-family:system-ui,sans-serif;max-width:520px;margin:15vh auto;padding:0 24px;text-align:center;color:#0B2545"><h1 style="font-size:1.4rem">Votre message n\'a pas pu être envoyé</h1><p>Merci de réessayer dans un instant, ou de nous écrire sur WhatsApp au <a href="https://wa.me/224614990078">+224 614 99 00 78</a>.</p><p><a href="' + url.origin + '/contact.html">Retour au formulaire</a></p></body></html>', { status: 502, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
 }
 
 // ============ API admin : annonces reçues ============

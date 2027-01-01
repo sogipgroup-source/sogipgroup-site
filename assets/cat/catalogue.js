@@ -31,7 +31,7 @@ window.SGCatalogue=function(key,items){
   Promise.all(items.map(function(x){var s=(x.photos&&x.photos[0])||x.image;return B.kind==='form'?null:img(s)}))
  ]).then(function(R){
   var LOGO=R[2]?png(R[2]):null,LR=R[2]?R[2].naturalWidth/R[2].naturalHeight:3,GRP=R[3]?png(R[3]):null,GR=R[3]?R[3].naturalWidth/R[3].naturalHeight:3.2,IM=R[4];
-  var tel=ctc.telephone||'+224 620 52 12 49',mail=ctc.email||'sogipgroup@gmail.com',adr=ctc.adresse||'Conakry, Guinée',wa=ctc.whatsapp||'224620521249';
+  var tel=ctc.telephone||'+224 614 99 00 78',mail=ctc.email||'sogipgroup@gmail.com',adr=ctc.adresse||'Conakry, Guinée',wa=ctc.whatsapp||'224614990078';
   var url=location.origin.replace(/^https?:\/\//,'')+location.pathname.replace(/\.html$/,'');
   var d=new Date(),ed='Édition '+MOIS[d.getMonth()]+' '+d.getFullYear();
   function F(w,s,c){doc.setFont('O',w);doc.setFontSize(s);if(c)doc.setTextColor(c)}
