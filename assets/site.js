@@ -154,7 +154,7 @@ function attrs(root,en){var els=root.querySelectorAll?root.querySelectorAll('[pl
 function apply(root){var en=cur==='en';txt(root,function(n){one(n,en)});attrs(root,en)}
 function all(){var en=cur==='en';document.documentElement.lang=en?'en':'fr';document.title=en&&D&&D[nm(T0)]?D[nm(T0)]:T0;apply(document.body);
 [].forEach.call(document.querySelectorAll('.lang'),function(l){l.classList.toggle('en',en);[].forEach.call(l.querySelectorAll('button'),function(b){b.classList.toggle('on',b.getAttribute('data-lang')===cur)})})}
-function load(cb){if(D)return cb();fetch('assets/i18n-en.json?v=2701010045').then(function(r){return r.json()}).then(function(d){D=d;cb()}).catch(function(){D={};cb()})}
+function load(cb){if(D)return cb();fetch('assets/i18n-en.json?v=2701011040').then(function(r){return r.json()}).then(function(d){D=d;cb()}).catch(function(){D={};cb()})}
 function set(l){cur=l;try{localStorage.setItem(KEY,l)}catch(e){}if(l==='en')load(all);else all()}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.lang button');if(b){e.preventDefault();set(b.getAttribute('data-lang'))}});
 new MutationObserver(function(ms){if(cur!=='en'||!D)return;ms.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.nodeType===3)one(n,true);else if(n.nodeType===1)apply(n)})})}).observe(document.body,{childList:true,subtree:true});
