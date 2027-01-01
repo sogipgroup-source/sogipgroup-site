@@ -753,3 +753,52 @@ button.fimg{font:inherit;border:0;padding:0;width:calc(100% + 48px);text-align:l
 .uc[href^="sogip-academy"] .uim:not(.uim-v) img{object-position:50% 0}
 .uc[href^="sogip-academy"] .uim:not(.uim-v) .ubg{top:auto;bottom:12px}
 .uc[href^="sogip-academy"] .uim:not(.uim-v) .uf{display:none}
+/* ===== formations : fiche courte + fenêtre « En savoir plus » ===== */
+.fm p.fres{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:10px 0 0;font-size:14px;line-height:1.5}
+.fm .fbas{margin-top:auto;padding-top:16px}
+.fm .fbas .fpx{padding-top:14px;border-top:1px solid var(--line);margin-bottom:12px;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px}
+.fm .fbas .fpx .pr2{margin:0}
+.fbt{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fbt .btn{padding:12px 8px;font-size:14px;white-space:nowrap;width:100%}
+.btn.fplus{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
+.btn.fplus:hover{background:#EEF3FA}
+.fi-box{width:min(720px,100%);padding:0;display:flex;flex-direction:column;overflow:hidden}
+.fi-box .mo-x{z-index:3;background:#EEF3FA;box-shadow:0 0 0 7px #fff}
+.fi-box:focus{outline:none}
+.fi-sc{overflow:auto;-webkit-overflow-scrolling:touch;padding:30px 32px 26px}
+.fi-tg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-right:46px}
+.fi-tg .fstat{margin:0}
+.fi-box .mo-t{font-size:23px;line-height:1.25;margin:14px 0 16px}
+.fi-in{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin:0 0 20px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.fi-in div{background:#F8FAFD;padding:11px 14px}
+.fi-in div:first-child:nth-last-child(odd){grid-column:1/-1}
+.fi-in dt{font-size:12.5px;color:var(--mut)}
+.fi-in dd{margin:2px 0 0;font-size:15px;font-weight:600;color:var(--navy)}
+.fi-tx{font-size:15px;line-height:1.6;color:#33445C}
+.fi-tx h4{font-size:16px;color:var(--navy);margin:20px 0 6px}
+.fi-tx h4:first-child{margin-top:0}
+.fi-tx p{margin:0 0 8px}
+.fi-tx ul{margin:0 0 8px;padding:0 0 0 19px}
+.fi-tx li{margin:0 0 5px}
+.fi-tx li::marker{color:#C9972B}
+.fi-tx table{width:100%;border-collapse:collapse;margin:4px 0 12px}
+.fi-tx td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.fi-tx td:first-child{padding-left:0;font-weight:700;color:var(--navy);white-space:nowrap}
+.fi-tx td:last-child{padding-right:0;text-align:right;white-space:nowrap;font-weight:600;color:var(--navy)}
+.fi-tx .tot td{border-bottom:0}
+.fi-sc .fwa{display:inline-block;margin-top:16px}
+.fi-ft{flex:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 32px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff}
+.fi-ft .pr{font-family:Cinzel,serif;font-size:21px;color:var(--navy);white-space:nowrap}
+.fi-ft .pr2{display:block;font-size:13.5px;font-weight:700;color:var(--gold)}
+.fi-ft .btn{padding:14px 24px;font-size:15px}
+@media(max-width:680px){#m-fiche{padding:0;align-items:flex-end}.fi-box{border-radius:22px 22px 0 0;max-height:92vh;max-height:92dvh}.fi-sc{padding:24px 20px 20px}.fi-ft{padding:12px 20px calc(12px + env(safe-area-inset-bottom))}.fi-box .mo-t{font-size:20px}.fi-box .mo-x{right:14px;top:12px}}
+.frow{display:contents}
+@media(max-width:680px){
+.fdep{flex-direction:column;align-items:flex-start;gap:4px}
+.frow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -28px;padding:2px 28px 18px;scroll-padding-left:28px;scrollbar-width:none;min-width:0}
+.frow::-webkit-scrollbar{display:none}
+.frow .fm{flex:0 0 min(84%,330px);scroll-snap-align:start;padding:20px}
+.frow .fm .fimg{width:calc(100% + 40px)!important;margin:-20px -20px 16px}
+.frow .fm h3{font-size:16px;margin:12px 0 8px}
+.frow .fbt .btn{font-size:13.5px;padding:12px 4px}
+}
